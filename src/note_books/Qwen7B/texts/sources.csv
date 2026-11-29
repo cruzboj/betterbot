@@ -1,4 +1,29 @@
 text,source,how,where,part,url
+factual_gut_relativity,"Project Gutenberg #30155: Relativity: The Special and General Theory, A. Einstein (middle)",gutenberg,30155,0.5,https://www.gutenberg.org/ebooks/30155
+factual_gut_candle,"Project Gutenberg #14474: The Chemical History of a Candle, M. Faraday (middle)",gutenberg,14474,0.5,https://www.gutenberg.org/ebooks/14474
+factual_gut_origin_species,"Project Gutenberg #1228: On the Origin of Species, C. Darwin (middle)",gutenberg,1228,0.5,https://www.gutenberg.org/ebooks/1228
+factual_gut_outline_science,"Project Gutenberg #20417: The Outline of Science, J. A. Thomson (middle)",gutenberg,20417,0.5,https://www.gutenberg.org/ebooks/20417
+creative_gut_alice,"Project Gutenberg #11: Alice's Adventures in Wonderland, L. Carroll (middle)",gutenberg,11,0.5,https://www.gutenberg.org/ebooks/11
+creative_gut_sherlock,"Project Gutenberg #1661: The Adventures of Sherlock Holmes, A. C. Doyle (middle)",gutenberg,1661,0.5,https://www.gutenberg.org/ebooks/1661
+creative_gut_oz,"Project Gutenberg #55: The Wonderful Wizard of Oz, L. F. Baum (middle)",gutenberg,55,0.5,https://www.gutenberg.org/ebooks/55
+creative_gut_grimm,"Project Gutenberg #2591: Grimms' Fairy Tales, J. and W. Grimm (middle)",gutenberg,2591,0.5,https://www.gutenberg.org/ebooks/2591
+factual_wiki_wordnet,Wikipedia: WordNet (opening),wiki,en.wikipedia.org|WordNet,0.0,https://en.wikipedia.org/wiki/WordNet
+factual_wiki_photosynthesis,Wikipedia: Photosynthesis (opening),wiki,en.wikipedia.org|Photosynthesis,0.0,https://en.wikipedia.org/wiki/Photosynthesis
+factual_wiki_volcano,Wikipedia: Volcano (opening),wiki,en.wikipedia.org|Volcano,0.0,https://en.wikipedia.org/wiki/Volcano
+factual_wiki_mitochondrion,Wikipedia: Mitochondrion (opening),wiki,en.wikipedia.org|Mitochondrion,0.0,https://en.wikipedia.org/wiki/Mitochondrion
+factual_wiki_plate_tectonics,Wikipedia: Plate tectonics (opening),wiki,en.wikipedia.org|Plate tectonics,0.0,https://en.wikipedia.org/wiki/Plate_tectonics
+factual_wiki_black_hole,Wikipedia: Black hole (opening),wiki,en.wikipedia.org|Black hole,0.0,https://en.wikipedia.org/wiki/Black_hole
+factual_wiki_vaccine,Wikipedia: Vaccine (opening),wiki,en.wikipedia.org|Vaccine,0.0,https://en.wikipedia.org/wiki/Vaccine
+factual_wiki_copper,Wikipedia: Copper (opening),wiki,en.wikipedia.org|Copper,0.0,https://en.wikipedia.org/wiki/Copper
+creative_jokes_for_all_occasions,"Project Gutenberg #21084: Jokes For All Occasions, anonymous, 1922 (paragraphs from a third in)",gutenberg,21084,0.333,https://www.gutenberg.org/ebooks/21084
+creative_jokes_2,"Project Gutenberg #21084: Jokes For All Occasions, anonymous, 1922 (paragraphs from two thirds in)",gutenberg,21084,0.667,https://www.gutenberg.org/ebooks/21084
+creative_hp1,"Harry Potter and the Philosopher's Stone, J. K. Rowling (middle; copyrighted, from a local PDF by LCA-Yoav/extract_hp.py)",local,"LCA-Yoav/harrypotter.pdf, book 1",0.5,
+creative_hp2,"Harry Potter and the Chamber of Secrets, J. K. Rowling (middle; copyrighted, from a local PDF by LCA-Yoav/extract_hp.py)",local,"LCA-Yoav/harrypotter.pdf, book 2",0.5,
+creative_hp3,"Harry Potter and the Prisoner of Azkaban, J. K. Rowling (middle; copyrighted, from a local PDF by LCA-Yoav/extract_hp.py)",local,"LCA-Yoav/harrypotter.pdf, book 3",0.5,
+creative_hp4,"Harry Potter and the Goblet of Fire, J. K. Rowling (middle; copyrighted, from a local PDF by LCA-Yoav/extract_hp.py)",local,"LCA-Yoav/harrypotter.pdf, book 4",0.5,
+creative_hp5,"Harry Potter and the Order of the Phoenix, J. K. Rowling (middle; copyrighted, from a local PDF by LCA-Yoav/extract_hp.py)",local,"LCA-Yoav/harrypotter.pdf, book 5",0.5,
+creative_hp6,"Harry Potter and the Half-Blood Prince, J. K. Rowling (middle; copyrighted, from a local PDF by LCA-Yoav/extract_hp.py)",local,"LCA-Yoav/harrypotter.pdf, book 6",0.5,
+creative_hp7,"Harry Potter and the Deathly Hallows, J. K. Rowling (middle; copyrighted, from a local PDF by LCA-Yoav/extract_hp.py)",local,"LCA-Yoav/harrypotter.pdf, book 7",0.5,
 factual_wiki_coral_reef,Wikipedia: Coral reef (opening),wiki,en.wikipedia.org|Coral reef,0.0,https://en.wikipedia.org/wiki/Coral_reef
 factual_wiki_antibiotic,Wikipedia: Antibiotic (opening),wiki,en.wikipedia.org|Antibiotic,0.0,https://en.wikipedia.org/wiki/Antibiotic
 factual_simplewiki_earthquake,Simple English Wikipedia: Earthquake,wiki,simple.wikipedia.org|Earthquake,0.0,https://simple.wikipedia.org/wiki/Earthquake
