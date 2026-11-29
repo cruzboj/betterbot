@@ -1,0 +1,36 @@
+text,source,how,where,part,url
+factual_wiki_coral_reef,Wikipedia: Coral reef (opening),wiki,en.wikipedia.org|Coral reef,0.0,https://en.wikipedia.org/wiki/Coral_reef
+factual_wiki_antibiotic,Wikipedia: Antibiotic (opening),wiki,en.wikipedia.org|Antibiotic,0.0,https://en.wikipedia.org/wiki/Antibiotic
+factual_simplewiki_earthquake,Simple English Wikipedia: Earthquake,wiki,simple.wikipedia.org|Earthquake,0.0,https://simple.wikipedia.org/wiki/Earthquake
+factual_simplewiki_roman_empire,Simple English Wikipedia: Roman Empire,wiki,simple.wikipedia.org|Roman Empire,0.0,https://simple.wikipedia.org/wiki/Roman_Empire
+factual_simplewiki_ancient_egypt,Simple English Wikipedia: Ancient Egypt,wiki,simple.wikipedia.org|Ancient Egypt,0.0,https://simple.wikipedia.org/wiki/Ancient_Egypt
+factual_wikinews_arecibo,Wikinews: Budget cuts threaten to close Arecibo,wiki,"en.wikinews.org|Searching for asteroids, extraterrestrial life a little more rocky: Budget cuts threaten to close Arecibo, world's largest radio telescope",0.0,"https://en.wikinews.org/wiki/Searching_for_asteroids,_extraterrestrial_life_a_little_more_rocky:_Budget_cuts_threaten_to_close_Arecibo,_world's_largest_radio_telescope"
+factual_wikinews_stardust,Wikinews: Exclusive: David Anderson talks about the Stardust@home project,wiki,en.wikinews.org|Exclusive: David Anderson talks about the Stardust@home project,0.0,https://en.wikinews.org/wiki/Exclusive:_David_Anderson_talks_about_the_Stardust@home_project
+factual_wikinews_prs,"Wikinews: Interview: PRS, the UK's music royalty collection society",wiki,"en.wikinews.org|Interview: PRS, the UK's music royalty collection society",0.0,"https://en.wikinews.org/wiki/Interview:_PRS,_the_UK's_music_royalty_collection_society"
+factual_wikibooks_nervous_system,Wikibooks: Human Physiology/The Nervous System,wiki,en.wikibooks.org|Human Physiology/The Nervous System,0.0,https://en.wikibooks.org/wiki/Human_Physiology/The_Nervous_System
+factual_wikibooks_cardiovascular,Wikibooks: Human Physiology/The cardiovascular system,wiki,en.wikibooks.org|Human Physiology/The cardiovascular system,0.0,https://en.wikibooks.org/wiki/Human_Physiology/The_cardiovascular_system
+factual_brit1911_glacier,1911 Encyclopaedia Britannica: Glacier (Wikisource),wiki,en.wikisource.org|1911 Encyclopædia Britannica/Glacier,0.0,https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Glacier
+factual_brit1911_telescope,1911 Encyclopaedia Britannica: Telescope (Wikisource),wiki,en.wikisource.org|1911 Encyclopædia Britannica/Telescope,0.0,https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Telescope
+factual_brit1911_coal,1911 Encyclopaedia Britannica: Coal (Wikisource),wiki,en.wikisource.org|1911 Encyclopædia Britannica/Coal,0.0,https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Coal
+factual_gov_nasa_sun,NASA: Sun facts,html,https://science.nasa.gov/sun/facts/,0.0,https://science.nasa.gov/sun/facts/
+factual_gov_nws_lightning,US National Weather Service: Understanding lightning (from the first sentence after 3% of the page),html,https://www.weather.gov/safety/lightning-science-overview,0.03,https://www.weather.gov/safety/lightning-science-overview
+factual_gut_beagle,"Project Gutenberg #944: The Voyage of the Beagle, C. Darwin (middle)",gutenberg,944,0.5,https://www.gutenberg.org/ebooks/944
+factual_gut_gibbon,"Project Gutenberg #731: Decline and Fall of the Roman Empire vol. 1, E. Gibbon (middle)",gutenberg,731,0.5,https://www.gutenberg.org/ebooks/731
+factual_gut_fabre_spider,"Project Gutenberg #1887: The Life of the Spider, J.-H. Fabre (middle)",gutenberg,1887,0.5,https://www.gutenberg.org/ebooks/1887
+creative_gut_poe,Project Gutenberg #2147: Works of Poe vol. 1 (middle),gutenberg,2147,0.5,https://www.gutenberg.org/ebooks/2147
+creative_gut_aesop,Project Gutenberg #11339: Aesop's Fables (middle),gutenberg,11339,0.5,https://www.gutenberg.org/ebooks/11339
+creative_gut_ohenry,"Project Gutenberg #2776: The Four Million, O. Henry (middle)",gutenberg,2776,0.5,https://www.gutenberg.org/ebooks/2776
+creative_gut_austen,"Project Gutenberg #1342: Pride and Prejudice, J. Austen (middle)",gutenberg,1342,0.5,https://www.gutenberg.org/ebooks/1342
+creative_gut_kipling,"Project Gutenberg #236: The Jungle Book, R. Kipling (middle)",gutenberg,236,0.5,https://www.gutenberg.org/ebooks/236
+creative_gut_andersen,Project Gutenberg #1597: Andersen's Fairy Tales (middle),gutenberg,1597,0.5,https://www.gutenberg.org/ebooks/1597
+creative_gut_chekhov,"Project Gutenberg #13415: Stories, A. Chekhov (middle)",gutenberg,13415,0.5,https://www.gutenberg.org/ebooks/13415
+creative_gut_twain,"Project Gutenberg #74: Tom Sawyer, M. Twain (middle)",gutenberg,74,0.5,https://www.gutenberg.org/ebooks/74
+creative_poem_whitman,"Project Gutenberg #1322: Leaves of Grass, W. Whitman (middle)",gutenberg,1322,0.5,https://www.gutenberg.org/ebooks/1322
+creative_poem_dickinson,"Project Gutenberg #12242: Poems, E. Dickinson (middle)",gutenberg,12242,0.5,https://www.gutenberg.org/ebooks/12242
+creative_poem_raven,"Project Gutenberg #1065: The Raven, E. A. Poe",gutenberg,1065,0.0,https://www.gutenberg.org/ebooks/1065
+creative_play_hamlet,"Project Gutenberg #1524: Hamlet, W. Shakespeare (middle)",gutenberg,1524,0.5,https://www.gutenberg.org/ebooks/1524
+creative_play_earnest,"Project Gutenberg #844: The Importance of Being Earnest, O. Wilde (middle)",gutenberg,844,0.5,https://www.gutenberg.org/ebooks/844
+creative_modern_doctorow_magic_kingdom,"Project Gutenberg #8086: Down and Out in the Magic Kingdom, C. Doctorow, 2003, CC BY-NC-SA (middle)",gutenberg,8086,0.5,https://www.gutenberg.org/ebooks/8086
+creative_modern_doctorow_little_brother,"Project Gutenberg #30142: Little Brother, C. Doctorow, 2008, CC BY-NC-SA (middle)",gutenberg,30142,0.5,https://www.gutenberg.org/ebooks/30142
+creative_modern_doctorow_eastern_standard_tribe,"Eastern Standard Tribe, C. Doctorow, 2004, CC BY-NC-SA (craphound.com; middle)",html,https://craphound.com/est/Cory_Doctorow_-_Eastern_Standard_Tribe.html,0.5,https://craphound.com/est/Cory_Doctorow_-_Eastern_Standard_Tribe.html
+creative_modern_stross_accelerando,"Accelerando, C. Stross, 2005, CC BY-NC-ND (antipope.org; middle)",html,http://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando.html,0.5,http://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando.html

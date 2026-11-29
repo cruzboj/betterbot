@@ -1,0 +1,11 @@
+text,source,how,where,part,url
+factual_wiki_jupiter,Wikipedia: Jupiter (opening),wiki,en.wikipedia.org|Jupiter,0.0,https://en.wikipedia.org/wiki/Jupiter
+factual_wiki_great_wall,Wikipedia: Great Wall of China (opening),wiki,en.wikipedia.org|Great Wall of China,0.0,https://en.wikipedia.org/wiki/Great_Wall_of_China
+factual_simplewiki_mount_everest,Simple English Wikipedia: Mount Everest,wiki,simple.wikipedia.org|Mount Everest,0.0,https://simple.wikipedia.org/wiki/Mount_Everest
+factual_brit1911_lighthouse,1911 Encyclopaedia Britannica: Lighthouse (Wikisource),wiki,en.wikisource.org|1911 Encyclopædia Britannica/Lighthouse,0.0,https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Lighthouse
+factual_gut_wells_history,"H. G. Wells, A Short History of the World (Gutenberg 35461)",gutenberg,35461,0.3,https://www.gutenberg.org/ebooks/35461
+creative_gut_wilde_happy_prince,"Oscar Wilde, The Happy Prince and Other Tales (Gutenberg 902)",gutenberg,902,0.1,https://www.gutenberg.org/ebooks/902
+creative_gut_london_call_wild,"Jack London, The Call of the Wild (Gutenberg 215)",gutenberg,215,0.5,https://www.gutenberg.org/ebooks/215
+creative_gut_stevenson_jekyll,"R. L. Stevenson, Strange Case of Dr Jekyll and Mr Hyde (Gutenberg 43)",gutenberg,43,0.5,https://www.gutenberg.org/ebooks/43
+creative_gut_montgomery_anne,"L. M. Montgomery, Anne of Green Gables (Gutenberg 45)",gutenberg,45,0.5,https://www.gutenberg.org/ebooks/45
+creative_gut_burnett_secret_garden,"F. H. Burnett, The Secret Garden (Gutenberg 113)",gutenberg,113,0.5,https://www.gutenberg.org/ebooks/113
