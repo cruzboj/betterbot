@@ -1,0 +1,26 @@
+text,kind,points,strongest wave (waves over text),strongest wave period (words),strongest wave power share,fast share,total power
+creative_gut_alice,creative,225,57,3.9,0.04,0.493,0.01177
+creative_gut_grimm,creative,239,67,3.6,0.046,0.506,0.01131
+creative_gut_oz,creative,243,13,18.7,0.054,0.528,0.01044
+creative_gut_sherlock,creative,245,38,6.4,0.035,0.458,0.01205
+creative_hp1,creative,271,8,33.9,0.067,0.401,0.01322
+creative_hp2,creative,316,28,11.3,0.027,0.438,0.01258
+creative_hp3,creative,301,73,4.1,0.027,0.448,0.01338
+creative_hp4,creative,294,11,26.7,0.043,0.395,0.01464
+creative_hp5,creative,278,18,15.4,0.084,0.433,0.01428
+creative_hp6,creative,273,23,11.9,0.034,0.488,0.01555
+creative_hp7,creative,256,13,19.7,0.039,0.478,0.01389
+creative_jokes_2,creative,215,17,12.6,0.046,0.527,0.0119
+creative_jokes_for_all_occasions,creative,303,112,2.7,0.047,0.535,0.01513
+factual_gut_candle,factual,241,4,60.2,0.034,0.486,0.01253
+factual_gut_origin_species,factual,292,113,2.6,0.036,0.496,0.01294
+factual_gut_outline_science,factual,297,88,3.4,0.029,0.411,0.01119
+factual_gut_relativity,factual,281,66,4.3,0.029,0.478,0.01082
+factual_wiki_black_hole,factual,374,101,3.7,0.031,0.426,0.01472
+factual_wiki_copper,factual,379,185,2.0,0.04,0.484,0.01347
+factual_wiki_mitochondrion,factual,386,89,4.3,0.03,0.378,0.01506
+factual_wiki_photosynthesis,factual,402,191,2.1,0.023,0.431,0.0143
+factual_wiki_plate_tectonics,factual,385,32,12.0,0.037,0.436,0.01557
+factual_wiki_vaccine,factual,351,90,3.9,0.049,0.448,0.01611
+factual_wiki_volcano,factual,369,3,123.0,0.029,0.42,0.01319
+factual_wiki_wordnet,factual,345,52,6.6,0.035,0.397,0.01267

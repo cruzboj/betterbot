@@ -245,7 +245,8 @@ def load_tables(names, model_name, words_dir=WORDS_DIR, tokens_dir=TOKENS_DIR):
     word_tables = {}
     token_tables = {}
     for name in names:
-        word_table = pd.read_csv(words_dir / f"{name}.csv")
+        # converters: keep the word as written, so a real word like "None" or "NA" isn't read as missing
+        word_table = pd.read_csv(words_dir / f"{name}.csv", converters={"word": str})
         word_tables[name] = add_guess_signals(word_table, tokenizer, embeddings)
         token_tables[name] = pd.read_csv(tokens_dir / f"{name}.csv")
     return word_tables, token_tables
