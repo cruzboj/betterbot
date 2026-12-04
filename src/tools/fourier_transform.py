@@ -14,6 +14,8 @@ np.fft.rfft is the fast algorithm (FFT) for the DFT of a real curve: same number
     band_powers        mean power density in equal frequency bands: a fixed-length fingerprint of a spectrum,
                        comparable across curves of any length (used to cluster texts by their spectra)
     spectrum_table     one row per text: strongest wave, fast share, total power
+    write_csv          table.to_csv, retried briefly when Windows has the file locked (Docker bind mount)
+    save_fourier       one measurement's curves -> its Fourier CSVs (spectra, summary, bands) in one folder
     waveform           test signals: sine, square, triangle, sawtooth, pulse, chirp, ... at a chosen frequency
     plot_fourier       one curve: the curve with its smoothed trend, and its spectrum with the top waves marked
     plot_spectra       several curves' spectra on one graph, on a frequency axis so any lengths line up
@@ -35,6 +37,11 @@ The curve's average level is left out of the spectrum (the k = 0 term): it is th
     plot_fourier(waveform("square", frequency=0.05), title="square wave")
     plot_spectra({name: signal_curve(load_word_table(name)) for name in names})
 """
+import re
+import shutil
+import time
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -252,6 +259,47 @@ def band_powers(curve, bands=DEFAULT_BANDS, column="mean_cos", log=True):
         known = ~np.isnan(result)
         result = np.interp(np.arange(bands), np.flatnonzero(known), result[known])
     return np.log10(result + 1e-12) if log else result
+
+
+def file_name(measurement):
+    """A measurement name as a file/folder name: 'GloVe distance, top 5 guesses' -> 'glove_distance_top_5_guesses'."""
+    return re.sub(r"_+", "_", "".join(ch if ch.isalnum() else "_" for ch in measurement.lower())).strip("_")
+
+
+def write_csv(table, path, tries=5):
+    """table.to_csv, retried briefly: on a Docker bind mount of a Windows folder, a file that another program
+    (antivirus, an editor's indexer) has open for a moment fails with OSError 22."""
+    for attempt in range(tries):
+        try:
+            table.to_csv(path, index=False)
+            return
+        except OSError:
+            if attempt == tries - 1:
+                raise
+            time.sleep(0.5 * (attempt + 1))
+
+
+def save_fourier(curves, folder, measurement, bands=DEFAULT_BANDS, prefix=""):
+    """The Fourier results of one measurement's curves ({text name: curve}), saved in `folder`:
+        <measurement>/<prefix><text>.csv   each text's spectrum (fourier_transform)
+        <measurement>__summary.csv         one row per text (spectrum_table)
+        <measurement>__bands.csv           one row per text: text, kind, band_00 .. (band_powers)
+    The measurement's old files are replaced. Returns the bands table."""
+    folder = Path(folder)
+    name = file_name(measurement)
+    spectra = folder / name
+    if spectra.exists():
+        shutil.rmtree(spectra)
+    spectra.mkdir(parents=True)
+    for text, curve in curves.items():
+        write_csv(fourier_transform(curve), spectra / f"{prefix}{text}.csv")
+    write_csv(spectrum_table(curves), folder / f"{name}__summary.csv")
+    table = pd.DataFrame([band_powers(curve, bands=bands) for curve in curves.values()],
+                         columns=[f"band_{index:02d}" for index in range(bands)])
+    table.insert(0, "kind", [_kind(text) for text in curves])
+    table.insert(0, "text", list(curves))
+    write_csv(table, folder / f"{name}__bands.csv")
+    return table
 
 
 def spectrum_table(curves, length=None, column="mean_cos"):

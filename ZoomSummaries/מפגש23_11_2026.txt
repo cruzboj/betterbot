@@ -1,4 +1,4 @@
-﻿לבדוק בוורדנט think וthinking[X]
+﻿לבדוק בוורדנט think וthinking[X] #no need
 
 
 לבדוק LCA לפי ווקטורים ולא לפי מילים[?]
@@ -12,4 +12,4 @@ from analysis.cluster import cluster,
 curve = curves_of()
 cluster(curve)
 
-לייצר 6 טקסטים עם הזיות בעזרת אוטומציה
+לייצר 6 טקסטים עם הזיות בעזרת אוטומציה 

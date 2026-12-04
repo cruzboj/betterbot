@@ -9,17 +9,23 @@ Two families:
     model confidence  LM-Polygraph's token uncertainty values (surprisal, entropy, ...), read either at each
                       measured noun/verb or at every token of the text
 
+Plus BERT mean cosine (time axis "bert"): how alike the model's top 5 guesses are in BERT word vectors, at every
+non-stop word. It comes from its own run (src/note_books/cosine_similarity.ipynb -> src/Results_CSV/cosine), not
+from the word/token tables, so curves_of reads it from those CSVs.
+
 To add a signal: put its value in a column of the word table (see add_guess_signals) or token table
 (see lca_core.LCAMeter), then add one Signal(...) to SIGNALS. It then goes through the same classification
 and tests as every other signal.
 """
 from dataclasses import dataclass
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
 
-from config.qwen_config import EXCLUDED_TEXTS, LIKELY_SHARE, LIKELY_SHARE_SWEEP, TOKENS_DIR, WORDS_DIR
+from config.qwen_config import (COSINE_DIR, EXCLUDED_TEXTS, LIKELY_SHARE, LIKELY_SHARE_SWEEP, MODEL_NAME,
+                                TOKENS_DIR, WORDS_DIR)
 import re
 
 import nltk
@@ -32,7 +38,8 @@ class Signal:
     key: str          # short id, also the column name in the word/token table
     name: str         # readable name used in figures and tables
     family: str       # "guess meaning" or "model confidence"
-    time_axis: str    # "word" = one value per measured noun/verb, "token" = one value per token
+    time_axis: str    # "word" = one value per measured noun/verb, "token" = one value per token,
+                      # "bert" = one value per non-stop word of the BERT cosine run (src/Results_CSV/cosine)
     column: str       # the table column holding the value
     how: str          # one sentence: how the value is computed
 
@@ -118,6 +125,9 @@ def _build_signal_list():
             signals.append(Signal(key=f"{column}_per_{time_axis}", name=f"{value_name} per {time_axis}",
                                   family="model confidence", time_axis=time_axis, column=column,
                                   how=f"{value_how}, {where}"))
+    signals.append(Signal(key="bert_mean_cos", name="BERT mean cosine", family="guess meaning", time_axis="bert",
+                          column="mean_cos", how="mean cosine similarity in BERT word vectors over every pair of "
+                                                 "the model's top 5 guesses, at every non-stop word"))
     return signals
 
 
@@ -312,8 +322,27 @@ def signal_by_key(key):
     raise KeyError(key)
 
 
+def cosine_path(name, cosine_dir=COSINE_DIR):
+    """The BERT cosine CSV of a text (written by src/note_books/cosine_similarity.ipynb)."""
+    return Path(cosine_dir) / f"{MODEL_NAME.replace('/', '_')}__{name}.csv"
+
+
+def load_cosine_table(name, cosine_dir=COSINE_DIR):
+    """A text's BERT cosine table (only empty cells are missing, so a word like 'None' stays a word)."""
+    path = cosine_path(name, cosine_dir)
+    if not path.exists():
+        raise FileNotFoundError(f"no BERT cosine CSV for {name} ({path}): run src/note_books/cosine_similarity.ipynb")
+    return pd.read_csv(path, keep_default_na=False, na_values=[""])
+
+
 def curves_of(signal, names, word_tables, token_tables):
     """The curve of `signal` for each text in `names` (same order)."""
+    if signal.time_axis == "bert":
+        curves = []
+        for name in names:
+            values = pd.to_numeric(load_cosine_table(name)[signal.column], errors="coerce").to_numpy(dtype=float)
+            curves.append(values[~np.isnan(values)])
+        return curves
     if signal.time_axis == "word":
         tables = word_tables
     else:

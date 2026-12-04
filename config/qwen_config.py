@@ -15,6 +15,7 @@ WORDS_DIR = RUN_DIR / "words"                   # one row per measured noun/verb
 TOKENS_DIR = RUN_DIR / "tokens"                 # one row per token
 FIGURES_DIR = HERE / "results" / "figures"      # what notebook 02 saves
 TABLES_DIR = HERE / "results" / "tables"
+COSINE_DIR = REPO_ROOT / "src" / "Results_CSV" / "cosine"   # what cosine_similarity.ipynb saves (BERT cosine per text)
 
 # ------------------------------------------------------------------------------------------
 # model run (notebook 01)
