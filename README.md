@@ -26,3 +26,18 @@ uv add --index https://download.pytorch.org/whl/cu130 torch torchvision torchaud
 
 
 in figure file , i want to create the subject & date it was created
+
+run all prob 
+```
+docker exec -it betterbot_container python -m src.run_prob
+```
+
+check GPU process commend
+```
+docker exec betterbot_container nvidia-smi
+```
+
+kill process (PID) commend
+```
+docker exec betterbot_container sh -c "kill <PID>"
+```
