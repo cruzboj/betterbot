@@ -294,31 +294,32 @@ def _word_stats(model, ids, t, log_probs_row, pos, vocab_word, boundary, k=K, to
             "candidates": " ".join(cands), "cand_mass": sum(cands.values()),
             "candidate_probs": " ".join(f"{p:.6g}" for p in cands.values())}
 
+# words that end with "." but never end a sentence (titles and short forms), lowercase, without the "."
+ABBREVIATIONS = {"mr", "mrs", "ms", "dr", "prof", "rev", "st", "jr", "sr", "mt", "gen", "col", "capt", "lt", "sgt",
+                 "vs", "fig", "no", "c", "ca", "approx"}
+
+
 def _check_special_symbols(target_symbols: str, next_word: str = "") -> bool:
+    """Does the word `target_symbols` end a sentence? (`next_word` is the word after it.)"""
     cleaned_word = target_symbols.rstrip('"\')]}')
     if not cleaned_word:
         return False
-        
+
     last_symbol = cleaned_word[-1]
     if last_symbol in ("!", "?"):
         return True
-        
-    last_symbol = cleaned_word[-1] if cleaned_word else ""
 
     if last_symbol == ".":
-        lower_word = cleaned_word.lower()
-
-
-        if re.fullmatch(r"(?:[A-Za-z]\.){2,}", cleaned_word):
-            return False
-
         stem = cleaned_word[:-1]
+        if stem.lower() in ABBREVIATIONS:                       # "Mr." / "Dr." / "c." never end a sentence
+            return False
+        if re.fullmatch(r"(?:[A-Za-z]\.){2,}", cleaned_word):   # "U.S." / "e.g."
+            return False
         if len(stem) <= 2 and stem.isalpha() and stem[0].isupper():
-            if next_word and next_word[0].isupper():
+            if next_word and next_word[0].isupper():            # an initial: "J. Smith"
                 return False
-
         return True
-       
+
     return False
 
 # for running this file directly (all texts in TEXTS_DIR -> one CSV each in OUT_DIR):

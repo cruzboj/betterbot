@@ -10,7 +10,7 @@ Two families:
                       measured noun/verb or at every token of the text
 
 To add a signal: put its value in a column of the word table (see add_guess_signals) or token table
-(see lca_core.LCAMeter), then add one Signal(...) to SIGNALS. It then goes through the same classification
+(see src/run_prob.py), then add one Signal(...) to SIGNALS. It then goes through the same classification
 and tests as every other signal.
 """
 from dataclasses import dataclass
@@ -19,12 +19,14 @@ import numpy as np
 import pandas as pd
 
 
-from config.qwen_config import EXCLUDED_TEXTS, LIKELY_SHARE, LIKELY_SHARE_SWEEP, TOKENS_DIR, WORDS_DIR
+from config.paths import PROB_RUN_TOKENS_DIR, PROB_RUN_WORDS_DIR
+from config.qwen_config import EXCLUDED_TEXTS, LIKELY_SHARE, LIKELY_SHARE_SWEEP
 import re
 
 import nltk
-from lca_core import (POS, STOP, base_lemma, content_words, embedding_distance, embedding_spread, glove_distance,
-                      glove_spread, kind, lca, load_token_embeddings)
+from src.tools.embeddings import (embedding_distance, embedding_spread, glove_distance, glove_spread,
+                                  load_token_embeddings)
+from src.tools.wordnet import POS, STOP, base_lemma, content_words, lca
 
 
 @dataclass(frozen=True)
@@ -216,7 +218,7 @@ def add_guess_signals(word_table, tokenizer, embeddings):
 def all_text_names():
     """Every text the model was run on (sorted file names without .csv)."""
     names = []
-    for path in sorted(WORDS_DIR.glob("*.csv")):
+    for path in sorted(PROB_RUN_WORDS_DIR.glob("*.csv")):
         names.append(path.stem)
     return names
 
@@ -230,6 +232,13 @@ def dataset_names():
     return kept
 
 
+def kind(text_name):
+    """'factual' or 'creative', from the text's file-name prefix."""
+    if text_name.startswith("factual"):
+        return "factual"
+    return "creative"
+
+
 def kinds_of(names):
     """'factual' / 'creative' for each text name, as a numpy array."""
     kinds = []
@@ -238,7 +247,7 @@ def kinds_of(names):
     return np.array(kinds)
 
 
-def load_tables(names, model_name, words_dir=WORDS_DIR, tokens_dir=TOKENS_DIR):
+def load_tables(names, model_name, words_dir=PROB_RUN_WORDS_DIR, tokens_dir=PROB_RUN_TOKENS_DIR):
     """({name: word table with guess signals}, {name: token table}) for the given texts
     (by default the real texts' run; the hallucinated texts' run is passed in by notebook 04)."""
     tokenizer, embeddings = load_token_embeddings(model_name)
