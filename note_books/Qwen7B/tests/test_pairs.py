@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from analysis.pairs import pair_table, percentile_range, two_signal_curve, typical_distance
+from src.tools.pairs import pair_table, percentile_range, two_signal_curve, typical_distance
 
 PLACES = np.array([0., 1., 2., 10., 12., 13.])
 KINDS = ["factual", "factual", "factual", "creative", "creative", "creative"]

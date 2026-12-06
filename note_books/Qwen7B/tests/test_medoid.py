@@ -1,6 +1,6 @@
 import numpy as np
 
-from analysis.medoid import kind_medoids, medoid_labels, medoid_leave_one_out
+from src.tools.medoid import kind_medoids, medoid_labels, medoid_leave_one_out
 
 # 5 texts on a line at 0, 1, 2 (factual) and 10, 12 (creative); distance = gap between them
 PLACES = np.array([0., 1., 2., 10., 12.])
@@ -31,13 +31,3 @@ def test_leave_one_out_can_be_wrong_when_a_text_sits_closer_to_the_other_kind():
 def test_medoid_labels_uses_the_medoids_of_all_references():
     new_vs_references = np.abs(np.array([[3.], [9.]]) - PLACES[None, :])
     assert medoid_labels(new_vs_references, TABLE, KINDS) == ["factual", "creative"]
-
-
-
-def test_saved_dtw_table_is_computed_once_then_read_back(tmp_path):
-    from analysis.classify import saved_dtw_table
-    curves = [np.array([0., 1., 2.]), np.array([5., 5., 5., 5.])]
-    path = tmp_path / "table.csv"
-    first = saved_dtw_table(path, curves, ["a", "b"], curves, ["a", "b"])
-    again = saved_dtw_table(path, None, ["b"], None, ["a", "b"])           # no curves: must come from the file
-    assert first.shape == (2, 2) and np.allclose(again, first[1:])

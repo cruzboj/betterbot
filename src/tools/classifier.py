@@ -1,5 +1,5 @@
 """Per-text results of the chosen classifier: nearest medoid on one distance table (e.g. the signal pair).
-A text gets the kind whose medoid is closer (a tie goes to factual, as in analysis/medoid.py)."""
+A text gets the kind whose medoid is closer (a tie goes to factual, as in src/tools/medoid.py)."""
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 
