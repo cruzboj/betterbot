@@ -1,0 +1,16 @@
+batch,gen_passage_id,seed_passage_id,expression,novel,meaningful,pragmatic,gen_source,ppl,median_smallest,percent_smallest,median_dclm_smallest,percent_dclm_smallest,annotator_id
+11,12838_gpt5,12838,"The world, kindly, held her up.",1,,,gpt5,118692.64398603029,0.0,0.75,0.5,0.5,15
+11,706_gpt5,706,"Cruise Ship on a wrist that had never been near water,",1,,,gpt5,87219.06833989614,292.0,0.1111111111111111,372.5,0.125,15
+11,11660_gpt5,11660,a bus coughed in the street below.,1,,,gpt5,111865.46258383853,295.0,0.2,8.5,0.5,21
+11,706_claude,706,looking like a man who'd accidentally run over your cat,1,,,claude,3063.262657248033,466.0,0.125,24.5,0.16666666666666666,8
+11,11680_claude,11680,high and hostile,1,,,claude,744.5899891205652,15.0,0.0,238.0,0.0,21
+11,706_claude,706,"""You were,"" Horace said quietly. ""Before.""",1,,,claude,8687.459398136407,5580.0,0.2,82.5,0.25,15
+11,706_gpt5,706,"my actual mother, had a voice that was all apology and a throat that said no sugar at all.",1,,,gpt5,638736.8562612559,312.0,0.17647058823529413,14.0,0.25,21
+11,14062_claude,14062,which was not quite a room but a space that existed between intentions,1,,,claude,680929.2159020022,1280.0,0.09090909090909091,985.5,0.1,21
+11,14062_claude,14062, a space that existed between intention,1,,,claude,66719.60711611422,691.5,0.25,593.0,0.3333333333333333,8
+11,706_gpt5,706,glancing at the hallway as if an explanation had legs,1,,,gpt5,157818.50470168464,173.0,0.125,47706.0,0.125,21
+11,12838_claude,12838,"at men's feet, at God's feet, always prostrate, always giving",1,,,claude,37488.645224428954,1212.0,0.1111111111111111,0.0,0.625,3
+11,706_gpt5,706,it were a passport stamped MOM + ME,1,,,gpt5,1045707.9630820918,432678.0,0.14285714285714285,480.5,0.3333333333333333,15
+11,11680_gpt5,11680,the sugar packets had been folded and refolded by other hands,1,,,gpt5,29508.52813533588,82.0,0.1111111111111111,74.5,0.375,15
+11,706_gpt5,706,voice like a stapler,1,,,gpt5,3772.356556820428,0.0,0.0,0.0,0.0,21
+11,11660_claude,11660,it had no conscience,1,,,claude,29585.264666350737,0.0,0.0,255.0,0.0,21

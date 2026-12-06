@@ -47,3 +47,9 @@ FOURIER_FIGURES_DIR = FIGURES_DIR / "fourier"                               # no
 MANUAL_FIGURES_DIR = FIGURES_DIR / "manual"                                 # notebook 06
 SCORE_FIGURES_DIR = FIGURES_DIR / "score"                                   # notebook 10
 MEDOID_FIGURES_DIR = FIGURES_DIR / "medoid"                                 # notebook 07
+
+# ---- dataset --------
+DATASET_DIR = DATA_DIR / "dataset"                                          # the dataset of all texts, with metadata .csv
+FRONTIER_DATASET_DIR = DATASET_DIR / "frontier_study"                       # the frontier_study dataset
+MAIN_STUDY_DIR = DATASET_DIR / "main_study"                                 # the main_study dataset
+WITH_EXPRS_DIR = DATASET_DIR / "with_expressions"                                   # the with_expressions dataset

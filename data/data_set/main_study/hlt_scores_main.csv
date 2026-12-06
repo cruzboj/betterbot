@@ -1,0 +1,241 @@
+batch,gen_passage_id,seed_passage_id,expression,novel,meaningful,pragmatic,gen_source,ppl,median_smallest,percent_smallest,median_dclm_smallest,percent_dclm_smallest,annotator_id
+1,17303_olmo1,17303,the cabin creaking and groan as it braced itself against the assault,1,,,olmo1,11152.597846008368,7.0,0.4,182.0,0.3333333333333333,9
+8,1305_human,1305,Hers was the first car ever to sit in the Grieveses’ yard overnight.,1,,,human,126724.09053066386,52214993.0,0.08333333333333333,18812119.0,0.08333333333333333,15
+6,15096_human,15096,"Then he opened a small, crumpled pouch of tobacco and began to roll a cigarette.",1,,,human,188.76013756048,65424.0,0.07142857142857142,71938.0,0.07692307692307693,18
+9,3619_olmo2,3619,every hum from her lips a sutura that held our family together.,1,,,olmo2,102320.66128643736,10598.0,0.09090909090909091,3453.0,0.2,16
+7,706_human,706,initiated a habit,1,,,human,2037.629528975055,0.0,0.0,123.0,0.0,2
+10,12432_human,12432,path through a five-hundred-year-old landscape that had since vanished.,1,,,human,7561.321450723372,7588.0,0.125,2064707.5,0.125,11
+8,3388_human,3388,the nature of these reading classes has come to loosely straddle Greek language and philosophy.,1,,,human,193968.12260840405,31515.5,0.14285714285714285,988.0,0.15384615384615385,6
+4,16204_human,16204,little tower at the entrance to the base,1,,,human,616.9083066735099,62.0,0.25,22.0,0.5,26
+8,2421_human,2421,but I have to say I’ve never seen one as ugly as yo,1,,,human,3788.9619673504208,6175.0,0.09090909090909091,2139.0,0.1111111111111111,5
+8,14062_olmo2,14062,sagging banners of fading celebrity,1,,,olmo2,103703.40696644397,955.5,0.25,3.0,0.3333333333333333,5
+3,14520_human,14520, the young husband remained unable to tell her that he didn’t want children and should never have married her. The divorce was done by mail,1,,,human,154.04832035635457,127.0,0.08695652173913043,39.0,0.05,25
+1,17745_olmo1,17745,danced through her mind,1,,,olmo1,731.464387346183,3.0,0.0,2652.0,0.0,9
+9,11660_olmo2,11660,the sharp edges of remembrance worn smooth by the river of days,1,,,olmo2,6472.067031679927,41263.0,0.09090909090909091,40601.0,0.1,23
+1,18137_human,18137,he had seen one dancing on a wing of the plane,1,,,human,4986.269605090809,1919.0,0.1111111111111111,3516.5,0.25,9
+1,17303_olmo1,17303,a small wooden nest perched on the edge of a dense forest.,1,,,olmo1,1856.24561413003,1043.5,0.2,390264.5,0.1,20
+2,17745_human,17745,"the clouds, signalling, she thought, winter’s end",1,,,human,682580.5146001818,29.0,0.16666666666666666,7675.0,0.16666666666666666,15
+3,16641_olmo1,16641,"the wind howled through our cabin, a cold chorus to my lonely birth.",1,,,olmo1,1967255.7454364095,2.0,0.45454545454545453,0.0,0.7,23
+8,14062_olmo2,14062,the invisible tug of the social web that had ensnared him,1,,,olmo2,171650.36470162997,44.0,0.1111111111111111,0.0,0.5714285714285714,5
+4,15471_human,15471,"That’s a good expression: I had it coming. You had it coming. He, she, or they had it coming. We all have it coming.",1,,,human,22694.669453708957,597.0,0.1,1074.0,0.19047619047619047,14
+7,706_human,706,Coke seemed a harbinger of a dazzling new space-age life,1,,,human,31625.608757514972,14179.0,0.1111111111111111,8307.5,0.25,22
+4,15471_human,15471,"You had it coming. He, she, or they had it coming. We all have it coming",1,,,human,2939.8506186662594,1081.0,0.07692307692307693,1878.0,0.15384615384615385,26
+1,18090_olmo1,18090,her uniform flowing like a tidal wave of navy blue,1,,,olmo1,106964.29024096068,208.5,0.25,69880.5,0.125,9
+7,14691_human,14691,"Rauschenberg had done the same shit, better, sixty years ago. Garver had done the same shit, better, twenty years ago.",1,,,human,360674.13045013393,21549.0,0.15384615384615385,19.5,0.35714285714285715,22
+7,706_human,706,"Wild, scary, uncontrolled",1,,,human,414.0685639340089,39.0,0.5,0.0,0.0,2
+4,16704_olmo1,16704,his small sack of seeds,1,,,olmo1,2852.170927012282,6.0,0.3333333333333333,0.0,0.0,14
+4,13365_olmo1,13365,a mask of comfort,1,,,olmo1,65214.32502350632,0.0,0.0,31.0,0.0,26
+9,13061_olmo2,13061,a city that whispered secrets with its breezy rue and whose streets were steeped in stories both sweet and woeful.,1,,,olmo2,225069.1719626661,8279.0,0.05263157894736842,563338.0,0.05263157894736842,23
+7,706_human,706,harbinger of a dazzling new space-age life,1,,,human,15325.64140487576,9832.5,0.16666666666666666,15303.0,0.4,24
+10,12432_human,12432,this was a path through a five-hundred-year-old landscape that had since vanished,1,,,human,56963.03340591934,45090.0,0.09090909090909091,2797962.0,0.09090909090909091,12
+5,12042_human,12042,as if we weren’t hurtling toward the oblivion we had seen in the gaping mouths of boys with guns,1,,,human,20692.389454962984,18411.0,0.05555555555555555,11.5,0.3125,1
+6,15349_olmo2,15349,as predictable as the relentless Harmattan winds that howled through the streets every dry season.,1,,,olmo2,9343.535735653295,16640.5,0.07142857142857142,2892.0,0.07692307692307693,18
+4,16641_human,16641,"which is, indisputably, the best and most beautiful part, the Blackfeet Reservation",1,,,human,97354.95514849116,0.0,0.6666666666666666,65.0,0.3333333333333333,3
+1,17745_olmo1,17745,the road stretched out like a snake,1,,,olmo1,314.2011076997123,34.5,0.25,0.0,0.0,9
+9,11660_olmo2,11660,"ts waters now seemed treacherous, its depths a mirror to the unknowable chasm between life and what lay beyond.",1,,,olmo2,49293.71970439388,6026.5,0.1111111111111111,2110.0,0.11764705882352941,23
+9,7644_olmo2,7644,"It was a renaissance, painted in the palette of life, orchestrated by the tails of shelties, and directed by the invisible strings of fate.",1,,,olmo2,35191.41763228749,38246.5,0.13636363636363635,11074.5,0.18181818181818182,23
+6,11549_human,11549,"There were so many people you would never meet. Most, in fact.",1,,,human,24270.156697913586,1798.0,0.2,566694.0,0.1,18
+9,12432_olmo2,12432,"my father, a man whose Anabaptist roots ran as deep as the roots of the old black walnut tree that shaded our modest front yard",1,,,olmo2,67349.75050013186,65190.5,0.041666666666666664,6527.0,0.043478260869565216,23
+5,12011_human,12011, an aluminum container as big around as a baby’s hea,1,,,human,18023.747324963806,5966.0,0.1111111111111111,35.5,0.3333333333333333,4
+5,11549_olmo1,11549,But his fingers struggled to open the lock screen as the pressure around him increased once more.,1,,,olmo1,205809.31429812303,40.0,0.13333333333333333,443.0,0.14285714285714285,4
+7,14319_olmo2,14319,persistent rat in a corn crib,1,,,olmo2,4314.95620615196,37922.0,0.2,1698.0,0.3333333333333333,2
+7,11601_human,11601,"I sucked on her tit as if I were the little calf that Jacinta the cow had just dropped, and Olga had to cover her mouth so she wouldn’t wake Father and Mother.",1,,,human,30939.88555511054,25849.5,0.03125,35675.0,0.12903225806451613,2
+10,3619_human,3619,Here was the weirdness,1,,,human,11005.24772942098,0.0,0.0,0.0,0.0,11
+7,11601_human,11601,"The perimeter is our heritage, a reminder of our triumph over the world.",1,,,human,2068.2082610547977,109.0,0.09090909090909091,682.5,0.1,2
+10,3619_human,3619,or breathed,1,,,human,812.8428435212811,8585.0,0.0,77967.0,0.0,12
+7,11601_human,11601,"If we are ever tempted to see what there is outside the colony, the obedience collar reminds us where we belong: at a distance of forty yards from the perimeter the current is a mere tickle, but as we approach the magnetic field the shocks become more intense, more compelling",1,,,human,8333333333.333333,93186.0,0.02040816326530612,70145.5,0.0625,2
+7,11601_human,11601,"Because strait is the gate, and narrow is the way which leadeth unto life, and few there be that find it.",1,,,human,1.9232459291470512,189.0,0.0,89.0,0.0,22
+3,14248_human,14248,first taping a piece of paper to the glass that read: “Still works.”,1,,,human,91036.85972822685,373.0,0.2727272727272727,213136.0,0.09090909090909091,25
+3,13191_olmo1,13191, voice as cold as ston,1,,,olmo1,5745.407469350455,9.0,0.3333333333333333,161.0,0.0,23
+6,12838_olmo2,12838,learning from the silent spaces between arguments and the echo of regret that lingered in the halls of their old home,1,,,olmo2,71579.11285789587,653.0,0.10526315789473684,293.5,0.1111111111111111,18
+6,8444_olmo2,8444,"He found himself strangely proud, too, of Veronica.",1,,,olmo2,2643.429662702947,24.5,0.5,1110.0,0.16666666666666666,18
+9,3619_olmo2,3619,"a faraway home that was both wild and warm, chaotic and beautiful.",1,,,olmo2,84478.08535578346,43.0,0.3,16.0,0.3333333333333333,16
+4,13365_olmo1,13365,walls of the therapist's office melted like dreamscapes,1,,,olmo1,22286.077647668277,446.0,0.14285714285714285,10341.0,0.3333333333333333,26
+4,16641_human,16641,wakes up after a long weekend of terror only to rediscover its morals,1,,,human,30709.716183928078,65.0,0.09090909090909091,31219.0,0.09090909090909091,26
+4,14248_olmo1,14248,the speaker's voice swelled and dipped.,1,,,olmo1,1656.8790213995035,1.0,0.5,552.5,0.25,14
+5,15349_human,15349,"It told us either that we could resume playing outside (if he was entering his quarters), or that we should run for our dear lives (if he was stepping out).",1,,,human,275772.4096534282,40.0,0.25925925925925924,29840.0,0.07407407407407407,4
+2,17303_human,17303,rattling crescendos,1,,,human,39.296480413249434,18.0,0.0,178.0,0.0,10
+1,18137_human,18137,But the shapes persisted,1,,,human,10264.406431674855,8947.0,0.3333333333333333,2482.0,0.5,9
+6,15349_olmo2,15349,tiptoed past the snoring forms of his cousins and through the creaking door.,1,,,olmo2,27852.56418565274,10430.5,0.08333333333333333,0.0,0.6666666666666666,18
+8,3388_human,3388,"γῇ κεῖται γυνή.
+
+A woman lies on the ground.
+
+χιὼν ἐπὶ δειρῄ.
+
+Snow in throat.
+
+ῥύπος ἐπὶ βλεφάροις.
+
+Earth in eyes.
+
+“What’s ",1,,,human,2600409.663244383,12998636.0,0.05,415610464.0,0.05,15
+9,13061_olmo2,13061,her eyes as puffy as the gray clouds outside.,1,,,olmo2,5710.197430965828,46.0,0.14285714285714285,195.0,0.16666666666666666,23
+1,17303_olmo1,17303,the terror of the storm outside couldn't reach them yet,1,,,olmo1,150593.97156879326,47.0,0.375,143.0,0.14285714285714285,9
+3,16204_olmo1,16204,"and
+
+""Thank you,""",1,,,olmo1,424.7804361033923,80.0,0.0,36791.0,0.0,25
+1,17142_human,17142,"his heart was full of tiny wood shavings,",1,,,human,229.43401828996178,2.0,0.2,3.5,0.25,20
+1,18090_olmo1,18090,"ever-changing, seemed to herald the inevitable",1,,,olmo1,8129.4351116400185,1242.0,0.2,535447.0,0.2,9
+5,15096_olmo1,15096,"a connection growing, deepening as we poured over pages, books, and newspaper clippings.",1,,,olmo1,302085.97568803903,2.0,0.36363636363636365,1172.0,0.09090909090909091,1
+3,13365_human,13365,non-negative voices were not necessarily a positive thing.,1,,,human,208538.8399231131,46411.0,0.14285714285714285,19401548.0,0.14285714285714285,7
+3,16316_olmo1,16316,", even though she had been absent for far too long.",1,,,olmo1,206.5132923119235,46.0,0.14285714285714285,5.0,0.3333333333333333,25
+1,16897_human,16897,It’s probably one of those situations other people find instantly comprehensible,1,,,human,12069.392283669556,146.0,0.2222222222222222,154140.0,0.1111111111111111,9
+3,13191_olmo1,13191,MieczyŚ felt a part of him slowly crumble,1,,,olmo1,2354759.304535123,9420129.5,0.125,2115165951.5,0.125,23
+5,12042_human,12042,"goddammit, forever late",1,,,human,69557.37070844897,15.5,0.5,3912.5,0.5,4
+7,14062_human,14062,desk clerk sits behind a grille eating a tongue sandwich,1,,,human,28561.387777119202,2684.0,0.1111111111111111,1608.0,0.25,2
+7,14062_human,14062,"preferably white themselves,",1,,,human,3277.9026739651054,0.0,0.0,0.0,0.0,2
+3,16204_olmo1,16204,she'd have to wait for the snowflakes to come at their own pace.,1,,,olmo1,5272.142176758623,1054.0,0.09090909090909091,6194.0,0.1,7
+7,11601_human,11601,He can be the nightjar flying across the sky or a reflection on the surface of the river.,1,,,human,51416.20672006918,390313.0,0.058823529411764705,1481408.0,0.0625,2
+9,3619_olmo2,3619, The man could sniff out news about the DR from a mile away; his ears twitched like a dog's the moment a reporter mentioned Santo Domingo,1,,,olmo2,154044.037026255,41.0,0.25,21.0,0.2608695652173913,23
+10,15377_olmo2,15377,seemed to hover above us,1,,,olmo2,2636.2612169260847,0.0,0.0,84.0,0.0,12
+1,17303_olmo1,17303,"Her figure, immobile, like a ghostly presence in the dark",1,,,olmo1,70268.2405492079,6977.0,0.1111111111111111,24928.5,0.125,20
+1,17338_olmo1,17338,her tea cold,1,,,olmo1,2302791.4269385505,0.0,0.0,390.0,0.0,9
+1,16897_human,16897,no especially intense focus,1,,,human,23482.624116620023,0.5,0.5,0.0,0.0,20
+1,18037_olmo1,18037,The memory brought a lump to his throat,1,,,olmo1,159.79150148783293,87.0,0.16666666666666666,1.0,0.0,9
+2,18090_human,18090,"There were others, unhinged, timid, or with whiskers—crushed by father, crushed by mother",1,,,human,659629.2156087146,16484545.5,0.08333333333333333,822915196.0,0.08333333333333333,10
+6,12838_olmo2,12838,Years folded into decades,1,,,olmo2,11.627414502450808,11.0,0.0,2.0,0.0,18
+5,12838_human,12838,Alisa belonged to the rare breed of people who know with perfect certainty what they want and what they don’t want under any circumstances.,1,,,human,33698.1742697166,40556.0,0.045454545454545456,150.5,0.047619047619047616,4
+7,706_human,706,"slurped, nor slurred.",1,,,human,13534.919197184772,105.5,0.5,0.0,0.0,2
+2,18090_human,18090,accumulating linen and silver,1,,,human,60966.20394891055,21543.0,0.3333333333333333,1.0,0.0,15
+8,11601_olmo2,11601,harbored doubts about the myths that wove themselves through the fabric of daily life.,1,,,olmo2,763.7250810847489,879.5,0.08333333333333333,563.0,0.09090909090909091,6
+8,11601_olmo2,11601,The narrow path that wound through Sanctum Hollow was both a road and a philosophy,1,,,olmo2,466844.1806848625,99237.0,0.14285714285714285,20336.0,0.23076923076923078,6
+4,15471_human,15471,"My quietness, I mean",1,,,human,9105.04757394829,0.0,1.0,0.0,0.0,26
+2,18090_human,18090,beady tangles,1,,,human,59124.80770670174,0.0,0.0,1.0,0.0,10
+4,16704_olmo1,16704,hazy mystery,1,,,olmo1,18728.079644222547,4.0,0.0,1440.0,0.0,26
+7,14062_human,14062,fairly steady work doing sadomasochistic accessories,1,,,human,54936.57947651001,1462.0,0.4,255.5,0.5,2
+4,15471_human,15471,"Even when you’re here, you’re not here",1,,,human,4.429490978037457,18.0,0.0,61.0,0.0,26
+7,14691_human,14691,before it had become necessary,1,,,human,9604.96343341864,0.0,0.0,49.0,0.0,2
+1,18137_human,18137,at once distant from other people and in touch with the deep roots of something shared,1,,,human,2499170.119858134,290.5,0.07142857142857142,4141.0,0.07692307692307693,9
+9,4440_human,4440,Often enough he sees a lime-green vehicle like a gleaming lozenge,1,,,human,168354.38712688794,6699.0,0.1,913.0,0.2222222222222222,8
+9,3619_olmo2,3619," The living room was our battleground, the small TV on a stand that towered over us like the Colossus of Rhodes, though crumbling at the knees from overuse",1,,,olmo2,46134.101382716355,238.5,0.23076923076923078,21917.5,0.038461538461538464,23
+6,8444_olmo2,8444,A laughter that now he feared belonged to Gregor alone.,1,,,olmo2,85905.3550856358,10224.0,0.1111111111111111,826.0,0.125,18
+1,17809_human,17809,told the story of this suffering to some close female friends and noted their expressions of rapt fascination,1,,,human,163662.9341972745,0.0,0.8,14.0,0.0,9
+1,17809_human,17809,"“Stupidity may kill you, but pain never has.”",1,,,human,5613.83336580674,0.0,1.0,14.0,0.0,9
+4,15471_human,15471,she’d hooked up with a sort of invalid.,1,,,human,5899.825677397153,0.0,0.75,208.0,0.25,26
+2,17745_human,17745,"Standing behind a cowshed then would be Frank as a grown man, sucking the sweet slowly and carefully until the chocolate was all gone and the desiccated coconut formed a hard,",1,,,human,265850.6508055627,20246.0,0.06666666666666667,11316.0,0.06896551724137931,15
+4,16641_human,16641,such is the concern that we might steal the whole country right out from under them.,1,,,human,108849.10378388397,339.0,0.07142857142857142,56.0,0.4166666666666667,14
+5,4796_olmo1,4796,"hungry eyes, their tiny, grasping hands, already searching for new targets.",1,,,olmo1,95764.15503344049,915.5,0.1,8.0,0.375,1
+7,14062_human,14062,sinister organisms,1,,,human,1036.1556384657242,4.0,0.0,52.0,0.0,2
+7,14062_human,14062,she found fairly steady work doing sadomasochistic accessories for a private club in the Village,1,,,human,427897.3252154148,15275.5,0.14285714285714285,1277.0,0.23076923076923078,22
+4,14520_olmo1,14520,Tears pricked her eyes,1,,,olmo1,37.23702288569779,319.0,0.0,2964.0,0.0,26
+4,14248_olmo1,14248,speaker's voice swelled and dipped,1,,,olmo1,961.8878467089837,0.0,0.6666666666666666,546.0,0.3333333333333333,26
+7,11680_human,11680,blurry gape of light.,1,,,human,69473.39857335907,1774.0,0.3333333333333333,2.5,0.5,2
+7,706_human,706,blue table,1,,,human,35678.288305493006,3622.0,0.0,76942.0,0.0,2
+4,16425_olmo1,16425,a lamb trapped in a flock of wolves,1,,,olmo1,4425.502497569751,9520.0,0.14285714285714285,43.0,0.25,14
+2,17745_human,17745,"with my dead brother lying there, inches from our heads.",1,,,human,703981.5680570721,34.0,0.125,31.0,0.14285714285714285,13
+6,4796_human,4796,"rubbery, alive",1,,,human,1170.1913175832472,0.0,0.0,8.0,0.0,3
+3,13191_olmo1,13191,to make peace with the taste,1,,,olmo1,2187.6784906886246,710.0,0.3333333333333333,0.0,0.0,7
+1,17142_human,17142,his heart was full of tiny wood shavings,1,,,human,229.43401828996178,2.0,0.2,3.5,0.25,9
+7,706_human,706,"Coke, gosh.",1,,,human,13169.241284303747,0.0,0.0,1.0,0.0,2
+7,14691_human,14691,raised hell,1,,,human,728.9070108498191,1794.0,0.0,83061.0,0.0,2
+1,16897_human,16897,"while standing in other corners, watching other people move similar furniture around similar indoor spaces",1,,,human,2899538.152528166,0.0,0.6153846153846154,40.0,0.3076923076923077,20
+1,17338_olmo1,17338,canvases inverted on the ground,1,,,olmo1,124064.78779454262,99903.0,0.25,118066640.0,0.25,9
+10,11660_human,11660,A third of a person’s life died before he went to his grave.,1,,,human,4040.893301004087,8588.0,0.09090909090909091,30480.0,0.2,12
+8,1305_human,1305, She offered to teach my mother to drive the car. She offered her cigarettes,1,,,human,15831.717018894204,1213.5,0.08333333333333333,931.0,0.09090909090909091,5
+1,16897_human,16897,lifting the tables with heftier motions of their arms and shoulders,1,,,human,153746.21947182753,12362.5,0.1,6264566.0,0.1,9
+1,18037_olmo1,18037,I'mIrish,1,,,olmo1,73.33403583187547,16.0,0.0,18.0,0.0,9
+7,14062_human,14062,floorbound forms,1,,,human,19686829.448928233,0.0,0.0,0.0,0.0,2
+10,13061_human,13061,mostly broke legs in Pigalle or crashed rental cars,1,,,human,95367.70835946177,0.0,0.8571428571428571,9.0,0.42857142857142855,11
+10,13263_olmo2,13263,"The gesture was small, but it was a gesture",1,,,olmo2,1296.9389100979124,1841.0,0.14285714285714285,21.0,0.25,11
+7,706_human,706,some urgency,1,,,human,1848.4697406810285,730.0,0.0,174215.0,0.0,2
+1,16897_human,16897,"pretty low, like actually very low.",1,,,human,203649.70296611908,8.5,0.25,0.0,1.0,9
+6,4796_human,4796,A new calendar.,1,,,human,1261.0733245283525,2299.0,0.0,6267.0,0.0,18
+1,17303_olmo1,17303,as it braced itself against the assault,1,,,olmo1,6122.186816277769,3.0,0.4,109.0,0.3333333333333333,20
+7,1305_olmo2,1305,earnestness at odds with the futility,1,,,olmo2,1394.4010177185367,4052.5,0.25,0.0,0.0,2
+3,14520_human,14520,Every single person in the state seemed to know that antique thirty-foot oak beams now sold for three thousand dollars.,1,,,human,3.137833706644976,72157.0,0.0,39.0,0.0,7
+6,4796_human,4796,A new calendar.,1,,,human,1261.0733245283525,2299.0,0.0,6267.0,0.0,19
+10,3619_human,3619,super-sensational murders,1,,,human,3866.4581614536355,0.0,0.0,0.0,0.0,11
+7,11601_human,11601,"the obedience collar reminds us where we belong: at a distance of forty yards from the perimeter the current is a mere tickle, but as we approach the magnetic field the shocks become more intense",1,,,human,206960.6577744181,91654.5,0.029411764705882353,16908.0,0.06060606060606061,24
+3,16425_human,16425,I would already have it.,1,,,human,159.64247351286264,24.0,0.0,823.0,0.0,25
+7,14415_olmo2,14415," ""Billiards,"" for his love of the game and the smoky haze of the poolrooms where he'd spent his formative year",1,,,olmo2,26662.42882353343,14383.5,0.1111111111111111,1938615.5,0.05555555555555555,24
+3,16204_olmo1,16204,"Now armed with direction,",1,,,olmo1,40849.388064463215,0.0,0.0,1.0,0.0,7
+2,17338_human,17338,each time he saw a tree being felled this question of verticality had suggested itself to him,1,,,human,110566.39808026188,111.0,0.26666666666666666,26232.0,0.13333333333333333,10
+7,706_human,706,That’s on us,1,,,human,92.81643596489698,1485.0,0.0,6983.0,0.0,2
+2,16897_olmo1,16897,their heads bowed in apology,1,,,olmo1,328.4581240881366,5.0,0.5,0.0,0.0,10
+6,4796_human,4796,What is it?,1,,,human,74.85285914619507,10993475.0,0.0,14079102.0,0.0,18
+1,17142_human,17142,my father’s face was purplish green and he could no longer speak,1,,,human,121242.87355463034,269.0,0.2,855.0,0.1111111111111111,9
+7,14691_human,14691,"after his wife had left, be it noted.",1,,,human,41389.5254255798,1823.0,0.16666666666666666,39.0,0.2,22
+7,706_human,706,"Coke, gosh.",1,,,human,13169.241284303747,0.0,0.0,1.0,0.0,22
+4,16425_olmo1,16425,with a sheepish smile,1,,,olmo1,150.26361370857222,34.0,0.0,31929.0,0.0,26
+2,16897_olmo1,16897,"she paused, watching the men push, lift, and tug at chunky wooden objects",1,,,olmo1,95758.93788426905,2.0,0.36363636363636365,483.0,0.18181818181818182,10
+10,13263_olmo2,13263,"The gesture was small, but it was a gesture.",1,,,olmo2,1296.9389100979124,1841.0,0.14285714285714285,21.0,0.25,12
+2,17338_human,17338,"He had spent a great deal of time observing the activities of the local foresters, and each time he saw a tree being felled this question of verticality had suggested itself to him",1,,,human,51915.85407823796,280.0,0.22580645161290322,68250.0,0.06451612903225806,15
+4,16641_human,16641,. . genuine . . .,1,,,human,16.466695929934904,596097.0,0.0,99718408.0,0.0,26
+7,706_human,706,subjected to the memories of a person entirely unknown to me.,1,,,human,10085.691319218433,9734.0,0.1111111111111111,128.0,0.14285714285714285,24
+2,17338_human,17338,between the anecdotal nature of representation and the disengagement of abstraction,1,,,human,5515.6822328165445,15.0,0.1111111111111111,1470.0,0.25,10
+7,706_human,706,Being,1,,,human,5.3617798166016515,47374285.0,0.0,125516956.0,0.0,2
+7,14691_human,14691,blank doors,1,,,human,313195.0153382458,47.0,0.0,1904.0,0.0,2
+1,16897_human,16897,while standing in other corners,1,,,human,29329.985111052076,0.5,0.5,0.0,0.0,9
+5,11549_olmo1,11549,the soft thud of Kevin's own breath,1,,,olmo1,21194.215441348744,0.0,0.6,304.0,0.4,1
+3,13365_human,13365,If he’d wanted to get into a conversation with Lady Greensleeves,1,,,human,2395.2041738758858,333.0,0.1111111111111111,840492.0,0.1111111111111111,23
+6,11549_human,11549,The letters got smaller and smaller as they neared the edge of the paper.,1,,,human,13223.292487400007,665.5,0.08333333333333333,292.0,0.1,3
+9,11660_olmo2,11660,sharp edges of remembrance worn smooth by the river of days,1,,,olmo2,12581.065709963223,39700.5,0.1,36955.0,0.1111111111111111,8
+9,13316_human,13316,and the stench of a fart.,1,,,human,205.89975513689802,964.0,0.3333333333333333,3.0,0.0,23
+9,3619_olmo2,3619,I was the quiet canvas on which the colors of their passions splashed,1,,,olmo2,22561.77682422034,135401.0,0.08333333333333333,121597.0,0.18181818181818182,16
+2,18090_human,18090,as no child’s will do.,1,,,human,46710.0870849824,0.0,1.0,83.0,0.3333333333333333,15
+4,16425_olmo1,16425,lamb trapped in a flock of wolves,1,,,olmo1,7092.348510282617,9371.5,0.16666666666666666,27.0,0.3333333333333333,26
+1,16897_human,16897,a door opens—not the main town-hall door but a smaller fire-exit door at the side,1,,,human,1723834.7833603434,77485027.0,0.09090909090909091,2148388.5,0.21428571428571427,20
+1,17303_olmo1,17303,stains creeping up the walls,1,,,olmo1,1756.3224845181505,3.5,0.5,0.0,0.0,9
+5,8444_human,8444,"Even her delft-blue irises were dotted, if you looked, with tan specks of melanin.",1,,,human,6.576141202964565,313.0,0.15384615384615385,114370.0,0.07692307692307693,1
+4,16316_human,16316,By accident or design,1,,,human,236.39892666352432,834.0,0.0,8194.0,0.0,26
+4,13365_olmo1,13365,stepping out of the room.,1,,,olmo1,60.52182779117549,53.0,0.0,12227.0,0.0,26
+9,11660_olmo2,11660,"The numbers danced before his eyes, forming patterns that seemed to reflect the very ebb and flow of life itself – a cycle as predictable as it was relentless.",1,,,olmo2,42137.851189627,453.0,0.07407407407407407,81781.0,0.037037037037037035,23
+9,13316_human,13316,and the shops sold them to sick people for still higher prices,1,,,human,106993.0873920651,29.5,0.1,51.0,0.3333333333333333,8
+4,14520_olmo1,14520,taking in the home she'd made since his departure,1,,,olmo1,46160.52766637726,47.0,0.14285714285714285,133.5,0.16666666666666666,26
+1,17303_olmo1,17303,"immobile, like a ghostly presence in the dark.",1,,,olmo1,3935.21606968304,12.0,0.2,4818.0,0.2,9
+1,17338_olmo1,17338,"the forest took hold, its quiet, its beauty and its chaos",1,,,olmo1,10396.843164176647,6.0,0.3333333333333333,854.0,0.1111111111111111,9
+3,15471_olmo1,15471,the candle flickering its last breath as he disappeared into the night.,1,,,olmo1,18880.545942409466,112.0,0.2,48.5,0.5,23
+9,3619_olmo2,3619,"I was the quiet canvas on which the colors of their passions splashed,",1,,,olmo2,22561.77682422034,135401.0,0.08333333333333333,121597.0,0.18181818181818182,23
+6,15031_human,15031,two women in full-body tents and a third wearing headgear similar in style to a nun’s,1,,,human,119031.54445582068,111990.0,0.13333333333333333,1318.5,0.21428571428571427,3
+1,17745_olmo1,17745,a treasure trove of hope,1,,,olmo1,48.715787507812514,4.0,0.0,19.0,0.0,9
+7,706_human,706,"Cheers, kiddo, she’d slur. Seed the day.",1,,,human,2491244.460534357,8.0,0.3333333333333333,261.0,0.16666666666666666,22
+3,16704_human,16704,knowing that he wouldn’t.,1,,,human,8.821360295547505,35.0,0.0,14781.0,0.0,25
+9,11660_olmo2,11660,where the air still carried the whispers of the departed,1,,,olmo2,21379.458292411473,1418.5,0.125,18.5,0.16666666666666666,23
+7,14062_human,14062,factoidal data generated by the guests,1,,,human,635.2480848429698,35087.0,0.2,35.0,0.0,2
+8,14319_human,14319,His anti-theft precautions were two big mirrors angled from the ceiling and his old mother on a stool at the back.,1,,,human,51818.60063112497,67018.0,0.05,85225.0,0.05263157894736842,15
+9,12432_olmo2,12432,after the dishes were washed and the house stilled,1,,,olmo2,1062.7782292714835,298024.5,0.125,871.0,0.2,16
+3,14248_human,14248,the bright red of their hind wings vivid against the pavement’s gray,1,,,human,38604.56031309623,410.0,0.09090909090909091,8033.5,0.1,7
+3,13365_human,13365,so dark you could barely distinguish iris from pupil.,1,,,human,67.33159467485639,3598.0,0.125,2.0,0.4,23
+5,11549_olmo1,11549,"strange, seemingly",1,,,olmo1,86.13386952206815,12.0,0.0,15489.0,0.0,1
+2,18090_human,18090,"The sounds and smell of ocean made speech unworthy, or required a language greater than they knew.",1,,,human,327524.63195945555,3.0,0.4,1.0,0.0,15
+7,11680_human,11680,"o one ever looks at those kinds of pictures again, she said, but Paul disagreed.",1,,,human,300374.2119842449,413.0,0.23076923076923078,222.0,0.3333333333333333,24
+10,4440_olmo2,4440,Memories wrapped around him like a scratchy woolen shawl.,1,,,olmo2,16300.913985790565,168.0,0.14285714285714285,2.0,0.16666666666666666,12
+9,11660_olmo2,11660,now shuffled through his days like a ghost among the living,1,,,olmo2,2444.2531923867014,58.0,0.1111111111111111,79.0,0.2857142857142857,23
+7,14062_human,14062,fairly steady work doing sadomasochistic accessories for a private club in the Village.,1,,,human,334703.8076974125,15275.5,0.16666666666666666,25139.0,0.2727272727272727,24
+3,15471_olmo1,15471,to bottle the laughter that escaped her lips every time she spoke.,1,,,olmo1,31318.78675378843,100.5,0.1,684.0,0.1111111111111111,23
+2,17303_human,17303,"With the wind baffled by the walls,",1,,,human,11133.05111803748,754.0,0.2,182889.0,0.2,15
+4,16204_human,16204,head had been hidden in the opening of the rusty stove,1,,,human,12245.68155869011,22.5,0.125,15.0,0.14285714285714285,26
+1,17757_human,17757,his eyes would wander into space,1,,,human,36744.44940729087,9.0,0.25,54.0,0.0,9
+3,13191_olmo1,13191,the menacing bowl of czernina soup,1,,,olmo1,12304.19216414108,1.0,0.4,14.0,0.25,23
+7,1305_olmo2,1305,breached only by the hum of a small fan,1,,,olmo2,25449.0503441124,13.0,0.5,423.0,0.2,2
+10,13316_olmo2,13316,gentle heart that you will find the strength,1,,,olmo2,7462.610229355034,235.0,0.2,7592.5,0.25,11
+9,3619_olmo2,3619,"living in the States felt like growing up in the eye of the storm, the center calm but so dang close to the rage.",1,,,olmo2,69088.75783853566,1121.0,0.18181818181818182,196236.0,0.045454545454545456,23
+9,3619_olmo2,3619," Her presence was a tranquil sea, cool and unaffected as she stitched patterns into worn sheets",1,,,olmo2,61948.0649473511,9.0,0.42857142857142855,2553.0,0.14285714285714285,23
+6,11549_human,11549,Open by appointment.,1,,,human,1391.5644314586568,1711.0,0.0,2984.0,0.0,19
+2,17338_human,17338,"He had spent a great deal of time observing the activities of the local foresters, and each time he saw a tree being felled this question of verticality had suggested itself to him.",1,,,human,51915.85407823796,280.0,0.22580645161290322,68250.0,0.06451612903225806,13
+7,14691_human,14691,salt-of-the-earthers,1,,,human,128.15888007265485,0.0,0.0,224.0,0.0,2
+9,13316_human,13316,Precious Auntie was born in a town called Mouth of the Mountain,1,,,human,246657.3710320046,3752.5,0.1,143.0,0.1,16
+1,17809_human,17809,These spies at the window,1,,,human,19713.517311203912,76.0,0.3333333333333333,0.0,0.0,9
+2,18090_human,18090,"with whiskers—crushed by father, crushed by mother",1,,,human,317057.82382224844,24425058.0,0.16666666666666666,522850744.0,0.16666666666666666,15
+7,706_human,706,"known, geologically",1,,,human,273.73338753496085,3.0,0.0,75.0,0.0,2
+6,11549_human,11549,"a figure of a stork, with a pink ribbon around its neck.",1,,,human,2556.573938656438,351.5,0.1,23.0,0.25,19
+7,706_human,706,Seed the day,1,,,human,642.8343449690155,28.0,0.0,57.0,0.0,2
+5,12011_human,12011,"as big around as a baby’s head,",1,,,human,212.27638102562412,16.0,0.25,70.0,0.0,1
+4,16204_human,16204,"his long, soot-stained nose",1,,,human,8265.742159390575,0.0,0.6666666666666666,0.0,0.6666666666666666,14
+5,4796_olmo1,4796,They didn't wait long.,1,,,olmo1,54.00406660627626,105.0,0.0,1402.0,0.0,4
+4,16204_human,16204,automatically covered her mouth with her white-gloved hand,1,,,human,1249.629113480798,1.0,0.4,484.0,0.2,26
+9,11660_olmo2,11660,depths a mirror to the unknowable chasm between life and what lay beyond,1,,,olmo2,3076.1203131901393,13162.5,0.08333333333333333,178.0,0.2,8
+4,15471_human,15471,that she’d hooked up with a sort of invalid.,1,,,human,3972.9935773617462,3279.0,0.14285714285714285,391.0,0.2,3
+10,15377_olmo2,15377,tinny jingles of plastic cash registers,1,,,olmo2,54570.04446977506,213.0,0.2,111.0,0.5,11
+9,13316_human,13316,"That’s the bottom of the heart, where blood gathers.",1,,,human,37.579104935488935,30238.0,0.14285714285714285,13.0,0.0,16
+6,15096_human,15096,Anybody who’s not a complete idiot knows that there should be only one cherry per drink and that the cherry’s only there so that it can be removed.,1,,,human,15941.95926009795,102078.0,0.037037037037037035,502810.0,0.11538461538461539,18
+10,15377_olmo2,15377,Her heels clicked on the floor like the ticking of an angry clock.,1,,,olmo2,3768.247293323449,1011.0,0.09090909090909091,2.0,0.375,12
+1,17757_human,17757,the innocent air of a cherub and an easy smile,1,,,human,31651.910831109417,0.0,0.5714285714285714,54.0,0.0,9
+9,3619_olmo2,3619,"My folks, though, they were caught in their own Dominican cyclone, news clippings and radio bulletins their gusts, and our little brick-rowhouse the eye",1,,,olmo2,474032.5247242906,2686.0,0.2608695652173913,295846.0,0.13043478260869565,23
+3,16704_human,16704,"Two years later, he left the settlement.",1,,,human,369.10783924491983,2.0,0.3333333333333333,678.0,0.3333333333333333,25
+5,11549_olmo1,11549,determination to discover,1,,,olmo1,30.212019780983248,27.0,0.0,7880.0,0.0,1
+1,17338_olmo1,17338,his paintbrush a guide,1,,,olmo1,7801.892785148268,0.0,1.0,3101.5,0.5,9
+4,16641_human,16641,his indians,1,,,human,10920.406365329338,2.0,0.0,786.0,0.0,26
+8,14319_human,14319,Theo wanted to slap the taste out of her mouth.,1,,,human,418.3343199542707,83.0,0.14285714285714285,556.0,0.14285714285714285,5
+4,13365_olmo1,13365,a mask of comfort that concealed her disinterest,1,,,olmo1,90584.20303104391,5.5,0.16666666666666666,4700.5,0.3333333333333333,14

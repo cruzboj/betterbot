@@ -1,0 +1,678 @@
+gen_passage_id,expression,note,annotator_id
+18037_olmo1,suggested a mind hardened by the weight of authority,,21
+18037_olmo1,The man felt as vulnerable as a mouse before a fierce cat,,21
+18037_olmo1,the man couldn't help but think that his father's eyes lay hidden behind this same aggressive demeanor,,21
+18037_olmo1,making his heart heavy as lead,,21
+17303_olmo1,reminding him of each autumn when,,21
+17338_olmo1,her eyes understanding the turmoil within,,21
+17338_olmo1,and his work became the talk of the town,,21
+17338_olmo1,the cabin's warmth began to shift,,21
+17338_olmo1,her fingers that tended to his fire,,21
+17338_olmo1,that spoke most loudly to D,,21
+17338_olmo1,all seeped into the colors of every brushstroke,,21
+17338_olmo1,a statement of freedom in a world of conformity,,21
+17338_olmo1,and where the spirit of art lived on,,21
+17745_olmo1,their thoughts a mixed collection of grief,,21
+17745_olmo1,and a faint hope for a new beginning,,21
+17745_olmo1,as if begging to be released from the shackles of sorrow,,21
+17745_olmo1,Timmy took the sweet from the tractor,,21
+17745_olmo1,the words a mixture of laughter and melancholy,,21
+17745_olmo1,"""
+
+The windshield sprinks danced in the rearview",,21
+17745_olmo1,a glistening reminder of the winter's end,,21
+17745_olmo1,The gentle glow inspired Sarah to reflect on her life,,21
+17745_olmo1,and the meaning it held in the context of her shared,,21
+17745_olmo1,where our childhoods began and our adult lives came to an end,,21
+17745_olmo1,a fitting atmosphere that masked the horrors and the joy of their past,,21
+17745_olmo1,a treasure that defies the ravages of time and death,,21
+17745_olmo1,loving spirit that shines with all the brightness of the sun,,21
+17757_human,so that you had to cough to bring him back to reality,,21
+18090_olmo1,her unrelenting embrace suffocating their very being,,21
+18090_olmo1,the sole refuge from the oppressive weight,,21
+18090_olmo1,The clock on their lives ticked away,,21
+18090_olmo1,each conversation veering towards the talk of linen and silver,,21
+18090_olmo1,the weight of waiting and the burden of expectations laid upon their shoulders,,21
+18090_olmo1,a gentle soul lost within the narrow confines of a woman's place in their village,,21
+18090_olmo1,and the struggle in their own souls to break free of the chains of custom,,21
+18090_olmo1,though their footsteps followed the beach below their school,,21
+18090_olmo1,their minds yearned for a life beyond the waiting,,21
+17809_human,rough-faced man to hold my legs,,21
+17809_human,it looked like an oversized ear pick,,21
+17809_human,have you got a hold on him,,21
+18137_human,or surreal fish swimming through the air,,21
+17142_human,with something like the muscle memory of a carpenter,,21
+18090_olmo1,the sole refuge from the oppressive weight,"Awkwardly worded, almost bloated. The repition of the word ""oppressive"" when it was used in the previous sentence gives a stutter-effect that flags the reader's attention in a bad way.",9
+18090_olmo1,a gentle soul lost within the narrow confines of a woman's place in their village,"This fragment feels like it goes on for too long, like too many clauses pressed together. With the first half of the sentence in mind, this edit might be cleaner. ""Their hearts ached for Dora. She was a gentle soul trapped by their village's narrow definition of a woman's place."" By clipping and combining some of the clauses, there is a more streamlined read.",9
+17142_human,which in L------- would be placed by hand,There are so many clauses in this sentence that the root point is getting lost.,9
+17757_human,since it was hard to believe that he went there only to read the sports pages,"The wording in the middle to the end of this fragment feels clunky and awkward. ""there only to read"" feels stiff when the rest of the passage's language has been chatty and informal.",9
+17338_olmo1,the cabin's warmth began to shift,"Possibly because this sentence has been clipped into so many smaller clauses, this fragment feels too blunt and formal for the emotional shift it is attempting to describe.",9
+17338_olmo1,that spoke most loudly to D,"The phrasing is awkward. ""Most loudly"" feels unedited.",9
+17338_olmo1,a symbol of the destruction of order,"The double use of ""of"" in such close contact trips the fragment up. Read aloud it sounds like a skip or mistake to have ""of the destruction of.""",9
+16897_human,if you happened to be writing a computer program to maximize process efficiency,The wording is very stiff here,9
+16897_human,and he even seems to see her smiling to herself,"The inclusion of ""even seems to"" slows down the sentence and muddles it. Just, ""and he sees her smiling to herself,"" is cleaner and clearer.",9
+17745_olmo1,leaving him standing alone at the side of the road,"This fragment feels disjointed and awkwardly worded. It's attempting to describe a single figure on the side of the road. But opening the fragment with ""leaving"" focuses on Sarah and her action, then moving back to the image, ""standing alone at the side of the road"" and it feels like it goes on for too long. Cutting ""standing"" would offer a much cleaner description.",9
+17745_olmo1,"""
+
+The windshield sprinks danced in the rearview","Unclear if ""windshield sprinks"" is referring to windshield wipers. If they are, ""danced"" feels like an incongruous action to liken them to. The mismatch of ""danced"" to the general swiping motion is without effect, and doesn't conjure a new image, only muddles the sentence.",9
+17745_olmo1,and the meaning it held in the context of her shared,"The language here is awkward. ""held in the context"" feels to formal for the lyric tone of the passage.",9
+17745_olmo1,yet also a tender reminder of the love that lingered,"starting this fragment with ""yet also"" feels too formal for the lush, lyrical language immediately following. There is a jarring contrast that is not used to any particular effect.",9
+18037_olmo1,the sound of the train station in the background growing louder as each moment passed,"There is an awkwardness here due to how the sentence is arranged. It feels like this fragment's description rambles on for too long. A cleaner version would have been, including the first half of the sentence: ""For a time, they stood in silence. As each moment passed, the sound of the strain station grew louder in the background.""",9
+18037_olmo1,the man couldn't help but think that his father's eyes lay hidden behind this same aggressive demeanor,"The sentence fragment collapses the current, with the Polizei officer, and the past, with the man's father, but does so without signalling in any clear way to the reader that time is compressing to make the comparison. ""His fatehr's eyes lay hidden behind this same,"" suggests the father is in the present with the man, and that the man is not describing the Polizei officer. 
+
+The flow is also off, further muddying the sentence. Cleaning up the description would not only offer greater clarity but also provide a sentence with great flow. For example, with the first fragment of the sentence not highlighted, ""As he did, the man was reminded of how his father's eyes also hid behind that same, aggressive demeanor."" Incorporating ""reminded"" moves the reader into memory.",9
+17303_olmo1,but he held his position at the entrance,"The language here is awkward. ""Position"" feels formal when the rest of the language for the passage takes a more familiar, insulated tone.",9
+17303_olmo1,compounded by the knowledge that there were no engineers nearby,"The language here is awkward--stiffer than the rest of the passage. ""compounded by the knowledge"" sounds like a different narrator than one who would say, ""ghostly presence in the dark.""",9
+17303_olmo1,before anyone could arrive to offer their services,"Unnecessary to repeat that no one will be arriving to fix the sealings, and strangely vague in referring to the repair people as ""anyone."" Feels like it's attempting to allude to a mysterious arrival of whoever will come to fix the sealings.",9
+18137_human,the shapes grew more apparent,The language is too formal for the didactic tone of the rest of the passage.,9
+18137_human,he had begun to suspect that these shapes were not separate at all,"This fragment is attempting to juggle mainatining the narrator's adherence to the recounting of an unreliable Fletcher's account and actually conveying what Fletcher said. Having to insert ""he began to suspect"" bloats the fragment. ""That these shapes were not separate at all"" feels clunky and like a poor description of what is eventually explained in greater detail. The addition of ""at all"" at the end of this fragment again, bloats.",9
+16897_human,The men are saying things to one another like,"While the phrase makes sense, the flow could be improved.",20
+16897_human,and he even seems to see her smiling to herself,The flow could be improved.,20
+17338_olmo1,that spoke most loudly to D,,20
+17303_olmo1,a toddler nestled in the safety of their warm bed,The clause makes sense but it does not flow naturally from the previous clause.,20
+18090_olmo1,the sole refuge from the oppressive weight,"Upon a second review, I see that this expression could use a better flow. In its present formulation, it does sound a bit awkward.",20
+18090_olmo1,The clock on their lives ticked away,"Upon a second review, this clause is awkward/not flowing naturally because it is written in plural, whereas the preceding sentence was in singular.",20
+18090_olmo1,each conversation veering towards the talk of linen and silver,"Upon second review, this expression lacks clarity and isn't clearly linked to the preceding one.",20
+18090_olmo1,the weight of waiting and the burden of expectations laid upon their shoulders,"Upon second review, it is not clear how this expression is tied to the preceding, hence the lack of coherence.",20
+18090_olmo1,a gentle soul lost within the narrow confines of a woman's place in their village,Upon second review: The flow could be improved - 'within narrow confines' is awkward phrasing.,20
+18090_olmo1,and the struggle in their own souls to break free of the chains of custom,Upon second review: 'break free of the chains of custom' sounds awkward.,20
+18090_olmo1,though their footsteps followed the beach below their school,"Upon second review: While the reader can guess what is being communicated here, the expression doesn't clearly communicate what the characters are doing, leading to an unusual flow of words.",20
+17338_human,for despite the world’s approval of him D had been angered and hurt by it and could not bring himself to forgive it,"This is tricky, because the author has not made it easy to trace the correct antecedent of ""it"" (and a comma after ""him"" would helped). The correct antecedent is unclear--""city""? ""world""? And readers are easily confused by multiple possibilities.",13
+16897_olmo1,the air heavy with malevolent vibes,"Awkward word to describe ""vibes.""",13
+16897_olmo1,Her presence seemed to lift the atmosphere,Vague wording.,13
+16897_olmo1,As the chess club members filed back into the room,Wasn't told they had left the room.,13
+16897_olmo1,drawn to the warm glow of interaction that seemed to swirling around Sarah,"Grammatically wrong with verb tense; also, I don't get how a ""warm glow of interaction"" swirls around an individual person.",13
+16897_olmo1,and challenged one another for games of chess,"The wording doesn't confuse me, but I'd replace ""for"" with ""to"".",13
+16897_olmo1,and Ivan knew that his corner had just become a place of magic,"As a reader, I'm getting tired of being told that it's a place of magic. I'd like to be shown. As an editor, I'd suggest adding some dialogue to enhance the evolving vibe in the room.",13
+17303_human,He footed off his shoes,"I've never heard anyone use the expression ""footed off his shoes.""",13
+17303_human,Pulsed with the crashing wind,"Fragment with no clear subject. (It's the rain, I presume, but it doesn't say that.)",13
+17303_human,With the wind baffled by the walls,"I am baffled by the use of ""baffled"" here. In American English, that is not a common usage at all.",13
+17303_human,the spat of the rain seemed even louder as it thrashed the low metal roof,Louder than what? Or louder than before? Or louder than it would have sounded otherwise?,13
+17303_human,the child who was at once a present fundamental fact but,"In isolation and in context, this is a misadventure of poor word choice, punctuation, and structure.",13
+17303_human,even though she was walking now,Nothing in this long fragment flows naturally.,13
+17303_human,The wool won’t dry properly,"Doesn't seem like ""tiny drops of wet mist"" would do that much damage.",13
+17142_olmo1,the mother and son sat beside their stricken father,"Context aside, this passage makes sense. The problem is, the ""father"" presumably is not father to them both.",13
+17142_olmo1,a young woman with a warmth that radiated from her,"The passage makes logical sense our of context, but her body language, as described, does not say radiating warmth.",13
+17142_olmo1,His once vibrant spirit faded,"Editing notes to make this clearer: I would hyphenate ""once-vibrant,"" and I would write ""had faded,"" as I doubt it happened in that instant.",13
+17142_olmo1,turned to ash in their palms,Vague. His spirit turned to ash? In whose palms? The author has not indicated that they are holding his hands.,13
+17142_olmo1,a result of their hereditary curse,"Intriguing but vague. I presume we'll learn more? Whose hereditary curse? Not the husband and the wife, who are not genetically linked.",13
+17142_olmo1,as the doctor worked tirelessly to keep him alive,"What's going on here? Are they still in the car? Last I knew the doctor was driving the car. Then again, I didn't think that made sense either.",13
+17142_olmo1,"""Precise like the carves of an ancient jade","I think you need to change ""carves"" to ""carvings"" to keep the reader from being confused.",13
+17142_olmo1,her eyes filled with the pain of a thousand years,"Why a thousand years? Is that a Chinese thing? Without more context, the reader may be lost.",13
+17142_olmo1,her tiny engine of life beating within their hearts,"As an editor, I would have to ask the author how to make this duality--one tiny engine of life beating within two hearts--understandable to the reader.",13
+17142_olmo1,their love rose above the odds,"Whose love? The father's and the doctor's. If there is more context, the author hasn't given it. Were the father and the doctor previously acquainted?",13
+17142_olmo1,and they escaped the curse of their ancestors,"Still lacking context. Whose ancestors, besides the father's?",13
+17757_olmo1,the only sounds being the rustling of newspapers and the quiet murmurs from the visitors,"Does not flow naturally from context. The previous clause was about C's lack of worry, but we've been given no reason to believe sound has anything to do with it.",13
+17757_olmo1,knowing she was the reason the young man came every day,"This doesn't make contextual sense because Cervino whispered to his wife about another beautiful ""she"" who hasn't been introduced in the narrative. ... Or ... could it be the young man's own wife? Still unacceptably confusing as written.",13
+18090_human,bleared by an occasional medusa,"I happen to know what Medusa's hair looked like, so I get the image, but it's clumsy, and ""bleared"" is not the best word choice.",13
+18090_human,as no child’s will do,Is she not a child? I still don't get the point.,13
+18090_human,The sounds and smell of ocean made speech unworthy,Is the author saying the sounds of nature render the speech of mere mortals inferior? I'm not convinced.,13
+18090_human,lingered in unusual ignorance,This fragment makes no sense at all.,13
+18090_human,on arms inertly linked,I don't think the author meant to say that Dora was marching them on their arms.,13
+18090_human,or unthinkingly set aside,Unthinkingly set aside by whom? One of many pieces of missing context.,13
+17809_olmo1,but it might damage the child's brain,"This does not make sense. He is addressing the ""young one,"" and he would not shift into third person, nor would he be likely to scare her any further.",13
+17809_olmo1,and I was carted back to the farm,"Too much context left out for the reader to understand what's going on. Just like that, she's carted back to the farm? What about the leg surgery? No post-op? Is this story from 1800 or something?",13
+17809_olmo1,My mind haunted by that surgery,"This does not get resolved by a subject (there is none), so the whole long fragment is confusing to read.",13
+17809_olmo1,and the doctor's words still echoing in my ears,See above.,13
+17809_olmo1,it might damage the child's brain,"Fragment, comma splice, and the unlikelihood of the doctor shifting the third person to give her a chilling warning. And the pick line is never explained (I know what it is). A typical reader would not be able to fill in the blanks.",13
+17809_olmo1,The doctor's ear pick had not ruined my life,Was it ever suggested that it had ruined her life?,13
+17809_olmo1,and I would never forget his sacrifice,"What sacrifice? As for the girl's reaction to reading about it, I get that she's learning more about that day, but the average reader still doesn't know enough to empathize.",13
+17745_human,If she had meaning for him,"I'm certain this makes sense in the broader context of the book/story, but within this passage, I'm not sure - if there is a dead brother in the car, and they're driving this dead brother across county lines, presumably she does have meaning to Frank.",10
+17757_olmo1,the only sounds being the rustling of newspapers and the quiet murmurs from the visitors,"We're missing a third sound here - the clippers ""buzzing gently"" from the first sentence of the paragraph.",10
+17757_olmo1,He would wait until the man had left and then whisper to her,"This paragraph makes almost no sense. He is whispering ""she's beautiful"" to his own wife? After the man (the customer) has left?",10
+17757_olmo1,knowing she was the reason the young man came every day,The man was coming in daily even before Cerviño's wife arrived in town.,10
+17757_olmo1,almost without Cerviño's knowledge,,10
+17757_olmo1,never suspecting the young man's true feelings,,10
+17757_olmo1,Cerviño's wife had disappeared,,10
+17757_olmo1,It was a reminder that beauty could be both a blessing and a curse,Unclear to me if this incident is actually a reminder of this.,10
+17757_olmo1,wondering where he had gone and what had happened to the French woman who had stolen his heart,No sense to be found in this paragraph.,10
+17757_olmo1,He would never forget the unintended consequences of her beauty,,10
+17142_olmo1,the mother and son sat beside their stricken father,"Deliberated about this one, but the language is imprecise; the man is presumably not father to both of them (i.e. ""the mother and son sat beside their stricken husband and father"") but generally I'd understand this sentence. Marking it 'none of the above' regardless.",10
+17142_olmo1,a young woman with a warmth that radiated from her,"While I don't know how emergency medicine works in Beijing, I'm not sure why a doctor is in an ambulance at all; likewise, we later learn that he is her father, also, but this is needlessly obscured from the first few paragraphs. Further, is she really radiating warmth while her father dies in the back of her(?) ambulance?",10
+17142_olmo1,as the doctor worked tirelessly to keep him alive,"The doctor is driving, right? See ""her hands tight on the wheel"" in paragraph 2.",10
+17142_olmo1,Her fingers moved like a carpenter,Unsure if I'm to ascribe this action to driving (?) or to some act of medicine.,10
+17142_olmo1,guiding the filter with a precision that defied the odds,"I'm not sure what the ""filter"" is in this sentence. A car filter? A medical device? And is she not still driving?",10
+17142_olmo1,her body a canvas for the rhythm of life and death,We're mixing our metaphors here to the point of this making very little actual sense.,10
+17142_olmo1,her tiny engine of life beating within their hearts,So abstract as to make little sense at all.,10
+18090_human,bleared by an occasional medusa,"I suspect this may be an Irish/English expression I don't know, but I'm just not sure what this would mean?",10
+18090_human,as no child’s will do,Is she not a child?,10
+18090_human,lingered in unusual ignorance,What lingered? The children lingered?,10
+18090_human,on arms inertly linked,"Dora marched them *on* arms inertly linked? Again, this may be a dialect thing.",10
+17809_olmo1,but it might damage the child's brain,"The ""it"" here is probably meant to be anesthesia, but it reads like ""pain"" is the ""it"" instead.",10
+17809_olmo1,where I spent weeks limping on a broken leg,How did an ear pick in the stomach result in this broken leg?,10
+17809_olmo1,it might damage the child's brain,See comment above.,10
+17809_olmo1,But I never allowed myself to dwell on them either,,10
+17809_olmo1,The doctor's ear pick had not ruined my life,How did we reach a question of life-ruining?,10
+17809_olmo1,and I would never forget his sacrifice,What sacrifice?,10
+18137_olmo1,It was then that he beheld the being that stretched from one wall to another,"Unclear what the walls may be, in this case, if he is stumbling home (and thus,  presumably, outside).",10
+18137_olmo1,and Fletcher tried to shake the feeling as he made his way home,"Which night - the original night that begins in paragraph 1, or the night where he stumbled home from the library?",10
+17757_olmo1,He would wait until the man had left and then whisper to her,"Confusing; this seems like he should be saying it to the man when the wife is gone, but instead he's saying it to the wife when the young man is gone?",15
+17757_olmo1,never suspecting the young man's true feelings,"""almost without Cervino's knowledge"" contradicts this",15
+17757_olmo1,It was a reminder that beauty could be both a blessing and a curse,"Doesn't quite make sense; the man isn't cursed by her beauty, but by his own desire. Also doesn't make sense for beauty to be a curse for the wife since nothing happens to her, she just leaves town",15
+17757_olmo1,one that Cerviño would never forget,I thought Cervino didn't realize the young man's attraction?,15
+17757_olmo1,wondering where he had gone and what had happened to the French woman who had stolen his heart,"Even more confusing...is there a second man? The subjects here are all over the place. Why would he think of his own wife as ""the French woman who had stolen his heart?""",15
+17757_olmo1,He would never forget the unintended consequences of her beauty,,15
+16897_olmo1,the air heavy with malevolent vibes,Malevolent vibes feels non sequitur and an awkward mix of tones.,15
+16897_olmo1,her keys jingly in hand,Awkward phrasing,15
+16897_olmo1,as the men vied to impress her with their brute strength,,15
+16897_olmo1,Introducing herself as the new club volunteer,,15
+16897_olmo1,watched as she deftly maneuvered the chairs and tables,,15
+16897_olmo1,Her presence seemed to lift the atmosphere,Would be much more interesting with her pov or details about how this happened,15
+16897_olmo1,dusty corner was now a cosy nest of chairs surrounding a polished wood table,"Again, details about why Sarah produced this effect beyond her mere existence as a woman would go a long way.",15
+16897_olmo1,Sarah's influence had been magical,This passage in general feels like a man writing a woman. It's possible to write a male gaze in an interesting way but this is standard to a boring degree.,15
+16897_olmo1,and Ivan felt drawn to her,,15
+16897_olmo1,As the chess club members filed back into the room,,15
+16897_olmo1,drawn to the warm glow of interaction that seemed to swirling around Sarah,"Redundant to previous sentences; we continue to get no unique or interesting details about Ivan, Sarah or the men!",15
+16897_olmo1,As they all sat down amid the rearranged furniture,,15
+16897_olmo1,the men's spirits lifted,Redundant,15
+16897_olmo1,and challenged one another for games of chess,Not clear how this is at all different from what they do when there's no women around.,15
+16897_olmo1,and Ivan knew that his corner had just become a place of magic,Each paragraph has more or less ended with Sarah being mysterious or magical or making the room one of the two things without clarifying how or why...,15
+17142_olmo1,turned to ash in their palms,Spirit is already immaterial so it doesn't make sense for it to turn into ash,15
+17142_olmo1,guiding the filter with a precision that defied the odds,Not clear what the filter is or how she was guiding it precisely,15
+17142_olmo1,her body a canvas for the rhythm of life and death,,15
+17809_olmo1,but it might damage the child's brain,"Why wouldn't he just say ""it might damage your brain"" (apart from it being creepy, but this isn't any less creepy or weird)? The object wording here is awkward.",15
+17809_olmo1,it might damage the child's brain,Not the exact wording of the quote which appears only a few paragraphs up,15
+17809_olmo1,and I would never forget his sacrifice,This doesn't address the ominous/creepy tone of the doctor's words,15
+18090_human,lingered in unusual ignorance,"This reads awkwardly since the subject is unclear --- ""their bodies"" ""unimaginable life"" or Grace & Caro themselves?",15
+18090_human,the threesome was beginning to irk them,"Subject-object awkwardness here, as well as confusion about what ""threesome"" refers to --- sex act or Dora-Grace-Caro as a group. The former has no in-text evidence and the latter gets confusing with who ""them"" might be here if so.",15
+18037_human,The sudden shift in the rooms when my father came home from work,We don't learn what ends up happening with the cop,15
+17338_human,to swallow the poison and be altered by it,,15
+17303_human,He footed off his shoes,Footed isn't a verb that makes sense here or I've ever seen used,15
+14520_human,Our friend Danni’s young husband had been intending,,23
+13365_human,Kiss Me Deadly red lipstick,,23
+13365_human,there was a certain kind of person,,23
+15471_olmo1,The author sat at the small dining table,,23
+16425_human,My husband never had insomnia,,23
+16316_olmo1,Viscountess Marguerite Abelard sat at the small,,23
+16204_olmo1,the base is divided into separate units,,23
+16204_olmo1,your son may be in one of our neighbors,"should be ""neighbour's""",23
+16204_olmo1,feeling a part of her leave,"This is a bit odd - in theory, I would consider this as novel, but in the context of the following ""and"" appearing to be cut off, I don't think it make sense.",23
+13191_olmo1,MieczyŚ sat at the small,,23
+13191_olmo1,The texture of raw blood,,23
+13191_olmo1,and chunks of pig liver was simply unfathomable,,23
+13191_olmo1,""" his eyes spoke of patience and understanding","The natural flow here is interrupted because one excepts a dialogue tag here, some way to indicate speech; instead it moves directly into body language, which seems strange given the format of the dialogue. However, this still makes sense on its own.",7
+13191_olmo1,like a thread unraveling from an ancient tapestry,"On the other hand, one might say that it doesn't make sense contextually because of the jarring difference between ""crumble"" and ""unraveling.""",7
+16204_olmo1,your son may be in one of our neighbors,This phrase feels unclear to me and has a grammatical issue (comma splice).,25
+16204_olmo1,she stepped into the air-conditioned building,"For this to make sense, it should be clarified whether the ""air-conditioned building"" was the commander's office.",25
+16204_olmo1,and her request for information courteously,misplaced commas,25
+16204_olmo1,and she begged for enlightenment,"""Enlightenment"" feels like an odd word choice here.",25
+16641_olmo1,shattered like the fragments of my unborn dreams,"This is a simile that doesn't make sense, because saying that dreams are like dreams is redundant",25
+13191_olmo1,"""
+
+Tadzie's voice joined theirs","The word ""theirs"" doesn't work here because Brzego was the only person speaking previously",25
+13191_olmo1,like a thread unraveling from an ancient tapestry,I can't quite tell what the emotional implication of this simile is.,25
+13191_olmo1,""" he whispered through his lips","For concision, this phrase can end after ""he whispered,"" as ""through his lips"" is redundant",25
+13365_olmo1,revealing her tattered soul,Not quite clear how the walls of the room vanishing would reveal someone's soul,3
+13365_olmo1,a ghost of a therapist,"In this context, her behavior doesn't seem ""ghostlike""",3
+13365_olmo1,The dark words whispered in Wendy's head mocked her,,3
+13365_olmo1,but the words dissipated into an empty silence,"She doesn't say anything (seemingly), so no words can dissipate",3
+13365_olmo1,a bartering of Wendy's agony for Mrs,"Doesn't seem like an equal exchange, so it's an awkward comparison",3
+13365_olmo1,Wendy's mind became an echo,"Unclear how her mind can be echoing while simultaneously being an ""empty chamber""",3
+13365_olmo1,free of the whispers that never had to exist,,3
+13365_olmo1,and Wendy took a step forward,"Confusing choreography, as she is (technically) still sitting",3
+14248_olmo1,The man sat alone on the crowded commuter train,,3
+14248_olmo1,his ears consumed by the voice message playing on his phone,"""his ears consumed"" is awkward juxtaposition (since ""consumed"" isn't typically used with hearing)",3
+14248_olmo1,the man saw bits and pieces of him spread out across his seat companions,"Confusing in context because the man is envisioning ""the voice on his phone,"" but the voice is describing a third person, not himself",3
+14248_olmo1,He listened for descriptions of the caller's appearance,"Again, confusing, because the voice/the caller are the same, and the voice is using third-person",3
+14248_olmo1,"""but maybe that's just because he's standing","Again, confusing because it's unclear if the caller is referring to himself or a third-party, and the man is listening for descriptions of the caller. Also, this description is concrete, despite the fact that the paragraph states earlier ""there was nothing concrete.""",3
+14248_olmo1,""" and the man wondered if the caller looked like that tall friend from college","Again, confusing because of the use of third-person",3
+14248_olmo1,It didn't matter if he'd never met the man from the message because the speaker had never truly existed,"How and why this speaker ""never truly existed"" is not explained",3
+14248_olmo1,The voice had simply been an abstract concept,Voices are not abstract,3
+14248_olmo1,an abstraction of what people might sound like,"This could make sense in certain contexts (e.g., AI voice generation), but it's not clear what it's referring to here, and the use of the plural (""people"") is confusing in context, since the voice is a single person",3
+14248_olmo1,his mind racing with all the details they would have shared on the train ride together,"""They"" doesn't have a referent here",3
+14248_olmo1,the music of a voice that would never be silenced,Not clear why the voice wouldn't be silenced since the message has a beginning and an end; the concept/importance of silence hasn't been introduced yet,3
+14248_olmo1,and the people he might have met if he'd stayed on that train for just a little longer,"Makes sense grammatically, but it's not clear why he would've met anyone if he had stayed on the train",3
+16704_olmo1,his voice echoing through the desolate land,Unclear how a murmur could echo,3
+16704_olmo1,shrouded in mist and whispers of the unseen,"""Whispers of the unseen"" sounds awkward (because of the mixture of ""shrouded,"" ""whispers"" and ""unseen"" -- moving from visual to hearing to visual again) and it's unclear what it means",3
+16704_olmo1,Others who'd walked these treacherous paths had found solace in the solitude,"This is a little bit confusing because it directly follows the suggestion that Tongsu is literally climbing with other people; it would've made enough sense of the sentence simply stated ""Others before him had walked these treacherous paths,"" but the juxtaposition of ""far from alone"" with ""found solace in the solitude"" reads clunkily again",3
+16704_olmo1,the shared experiences of struggle and perseverance,"""Solace in the solitude"" and ""shared experiences of struggle"" contradict each other, or at least don't work together to create a clear, cohesive portrait of these ""others""",3
+16704_olmo1,He would make use of his lost toe and his patch to protect his single remaining eye from the constant battles of his journey,"in the first paragraph, it's implied that Tongsu only has one toe (it states ""his remaining toe""); it's not clear how his lost toe or his eye patch could protect his remaining eye, either",3
+14520_olmo1,and Danni felt the weight of so much time slipping away,"Mixed metaphor; ""weight"" doesn't ""slip away""",3
+14520_olmo1,the thing that had made them so deeply connected,"Directly contradicts this idea in the previous phrase that ""having a family"" was the one thing that had driven them apart",3
+16425_olmo1,as I unwrapped my sixth slice,"Slices of frozen pizza are not usually wrapped, so this is confusing",3
+16425_olmo1,the store's announcements echoed through the speakers,"Presumably, the narrator bought frozen pizzas from the store and took them home, so it doesn't make sense that she'd be eating a slice, at night (when stores are usually closed), in the store",3
+16425_olmo1,navigating the unfamiliar path to the exit,"Unclear how the narrator could navigate an ""unfamiliar"" path, or why they would be unfamiliar with the exit to their grocery store",3
+16425_olmo1,My brain couldn't decide whether to run or freeze,Grammatically incorrect; sounds like the brain is freezing/running,3
+16425_olmo1,who used to live close to Lake Erie,Suddenly shift in the narrative; this paragraph sounds like it belongs in another story,3
+16425_olmo1,I returned the frozen pizzas,"You can't return frozen pizzas to the grocery store, unless they're moldy",3
+16425_olmo1,which now looked more like puffy snowballs than a meal,Inaccurate description of frozen pizzas; unsure how they could look like puffy snowballs,3
+16425_olmo1,it's best to stick to a routine,"Technically the frozen pizzas are a routine, so unsure what this is referring to",3
+16425_olmo1,who built a world of love and stability far from the shores of their homeland,Unclear what relevance this has to the narrative,3
+14248_olmo1,the man saw bits and pieces of him spread out across his seat companions,,26
+14248_olmo1,He listened for descriptions of the caller's appearance,,26
+14520_olmo1,the one thing that had driven them apart,,26
+14520_olmo1,the thing that had made them so deeply connected,,26
+13365_olmo1,but the words dissipated into an empty silence,"I think the words should be spoken before they can dissipate. Maybe something like ""never formed"" would be better.",26
+13365_olmo1,a vast and empty chamber,mixed metaphor... cant be both an echo and an empty chamber,26
+13191_human,as if sentenced to torture,Not contextual because of the action of picking of a spoon isn't quite something someone would usually do when sentenced to torture,26
+13191_human,Emil would be rolling his eyes,"Doesn't make sense contextually, because the person picking up the spoon is Mieczys, but the person saying the food is delicious is Emil.",26
+13191_human,that he could not disappoint his two favorite people,"We don't know who the two favorite people are because we have the father, Miecys, Emil, and Jozef as characters that have been introduced in the passage so far. The father could be Emil, but we don't yet know that for sure.",26
+13191_human,because they were serving him this dish out of love,"We still aren't completely sure who ""they"" are.",26
+13365_olmo1,revealing her tattered soul,,14
+13365_olmo1,The dark words whispered in Wendy's head mocked her,,14
+13365_olmo1,but the words dissipated into an empty silence,,14
+13365_olmo1,searching for a comfort that was no longer there,The comfort wasn't there to begin with.,14
+13365_olmo1,even in the vacuum of Mrs,,14
+13365_olmo1,was a consolation in itself,,14
+13365_olmo1,Wendy's mind became an echo,,14
+13365_olmo1,the Voice in her Head was silenced,,14
+13365_olmo1,free of the whispers that never had to exist,,14
+13365_olmo1,and Wendy took a step forward,"This doesn't make sense because Wendy, in the story, is still seated. The writer never had her stand up, before walking.",14
+16316_human,Stuart was perhaps using her,,14
+16316_human,They didn’t pity you,,14
+16316_human,When Lionel retired from the concierge desk,,14
+16316_human,she introduced herself to his replacement as the Viscountess Marguerite Abelard,,14
+16316_human,and why wouldn’t he believe her,,14
+16316_human,High expectations and a lack of remorse,,14
+16316_human,Margaret wrote Vincent a note and burned it,,14
+16316_human,She drank earlier in the day,,14
+16316_human,She found reasons to be across the city or across the world,,14
+16316_human,But wasn’t her work here mostly finished,,14
+16704_olmo1,Tongsu wandered through the barren landscape,,14
+16704_olmo1,his eye-patch hidden beneath a frayed bandana,,14
+16704_olmo1,his remaining toe stretched uncomfortably beneath his worn-out boots,,14
+16704_olmo1,The repurposed Army truck he'd joined several other refugees on had finally broken down,,14
+16704_olmo1,his voice echoing through the desolate land,How can his voice echo if he's murmuring?,14
+16704_olmo1,now clouded with pain and loss,,14
+16704_olmo1,the air thicker with the scent of pine and the soft crunch of dried leaves beneath his feet,,14
+16704_olmo1,but it held secrets in its very soul,,14
+16704_olmo1,shrouded in mist and whispers of the unseen,,14
+16704_olmo1,Others who'd walked these treacherous paths had found solace in the solitude,,14
+16704_olmo1,the shared experiences of struggle and perseverance,,14
+16704_olmo1,They would be a means to restore balance,,14
+16704_olmo1,A testament to the resilience of humanity,,14
+16704_olmo1,Tongsu knew that life in the settlement,,14
+16704_olmo1,had provided him with a sense of belonging,,14
+16704_olmo1,they would uncover new avenues of renewal,,14
+16704_olmo1,He would make use of his lost toe and his patch to protect his single remaining eye from the constant battles of his journey,,14
+15471_human,I had enough noise in the Hussars,,14
+15471_human,But they say the quiet ones are the worst,,14
+15471_human,it means a bomb will go off,,14
+15471_human,“I was in the Hussars in Iraq,,14
+15471_human,and then things would get noisy,,14
+16425_olmo1,I remember that bizarre week like it was yesterday,,14
+16425_olmo1,My husband's unusual sleep schedule had left me delirious,,14
+16425_olmo1,and I believed seven frozen pizzas would be a fantastic solution for all our meals,,14
+16425_olmo1,as I unwrapped my sixth slice,,14
+16425_olmo1,the store's announcements echoed through the speakers,,14
+16425_olmo1,except these wolves were pizza boxes,,14
+16425_olmo1,The store's interior began to blur,,14
+16425_olmo1,navigating the unfamiliar path to the exit,,14
+16425_olmo1,a stranger lunged towards me,,14
+16425_olmo1,and his eyes had a hungry glint,,14
+16425_olmo1,who used to live close to Lake Erie,,14
+16425_olmo1,had a fascinating tale of immigration,,14
+16425_olmo1,and my insomnia had eased,,14
+16425_olmo1,I returned the frozen pizzas,,14
+16425_olmo1,which now looked more like puffy snowballs than a meal,,14
+16425_olmo1,it's best to stick to a routine,,14
+14520_olmo1,worn dining table in their apartment,"What is a dining table? A dining ROOM table? Or simply a table? The phrase, as it currently exists, sounds awkward.",14
+14520_olmo1,a ritual to pour out her thoughts and feelings onto the aged pages,"What makes a page aged? The passage of decades? Centuries? The qualifier, without other information, sounds strange here.",14
+14520_olmo1,and their future behind,"Odd phrasing: ""their future behind.""",14
+14520_olmo1,when they had kissed goodnight for days before he left without a word to meet friends in Vermont,,14
+14520_olmo1,and Danni felt the weight of so much time slipping away,"""The weight so much time slipping away"" seems like a mixed metaphor.",14
+14520_olmo1,the one thing that had driven them apart,,14
+14520_olmo1,the thing that had made them so deeply connected,,14
+16204_human,and his eyelids have a double fold,,14
+16204_human,her smile gone cold,,14
+16204_human,she’d worried that she would miss the snow,,14
+16204_human,Sunbeams shone like spikes of ice above the parade ground,,14
+16204_human,glinting like bayonets affixed on rifle barrels,,14
+14248_olmo1,but as the message unfolded,,14
+14248_olmo1,the man saw bits and pieces of him spread out across his seat companions,,14
+14248_olmo1,He listened for descriptions of the caller's appearance,Why would the caller describe his own appearance? This seems unusual or unprepared for.,14
+14248_olmo1,"""but maybe that's just because he's standing",,14
+14248_olmo1,""" and the man wondered if the caller looked like that tall friend from college",,14
+14248_olmo1,not like that guy from work,,14
+14248_olmo1,the one who always brushes it back when he talks,,14
+14248_olmo1,""" The man's neighbor shifted uncomfortably",,14
+14248_olmo1,"""so he speaks with a musicality you may not hear in other people's messages",,14
+14248_olmo1,the man looked up and around the crowded train car,,14
+14248_olmo1,comparing his imaginary man with the people sitting near him,,14
+14248_olmo1,He compared their clothes,You can't compare an unseen voice with seen clothes and gestures.,14
+14248_olmo1,It didn't matter if he'd never met the man from the message because the speaker had never truly existed,,14
+14248_olmo1,The voice had simply been an abstract concept,,14
+14248_olmo1,an abstraction of what people might sound like,,14
+14248_olmo1,his mind racing with all the details they would have shared on the train ride together,,14
+14248_olmo1,and he smiled at the thought of it all,,14
+14248_olmo1,the music of a voice that would never be silenced,,14
+14248_olmo1,and the people he might have met if he'd stayed on that train for just a little longer,,14
+12011_human,The ring was embedded in a wad of cotton batting that was stiff and discolored,This sentence seems a little awkward.,17
+12838_human,she inherited from her mother had cooled off all Alisa’s passionate impulses,This clause is a little awkward and not clear.,17
+12838_human,she was always passionately in love and suffered spectacularly,In love with what or who? This is not clear.,17
+12838_human,She was always ready to bring to her new lover’s feet everything she owned,Why would she bring things to her lover's feet? This doesn't seem to make sense contextually.,17
+12838_human,thereby inflicting the deadly blow,"Martha's already dead, so her last lover can't inflict a deadly blow.",17
+11549_olmo1,The dimly lit inside was filled with an array of curious items,"It might be difficult to see an array of ""curious items"" when the inside is dimly lit. In addition to this, there might be a better word for ""inside"", like interior.",17
+11549_olmo1,like they were suffocating the air around them,"""Strange energy"" should not be able to suffocate air. Suffocating is the act of cutting off air from a being.",17
+11549_olmo1,of the cursed objects that roamed the land,"I'm not sure how cursed objects roam the land. Roaming refers to a being traveling, not stationary objects.",17
+12042_human,which they lorded over us,"The phrase ""lorded over"" usually refers to a sense of superiority, but I don't quite see that sense in this sentence. Maybe he is making fun of them? It is hard to tell, considering the sentence is extremely long and awkward.",17
+12042_human,or quietly muttering to ourselves that we were late,"""Quietly muttering"" seems contradictory when compared to the previous clause.",17
+12042_human,forever late and waiting,This seems redundant when compared to the rest of the sentence.,17
+12042_human,or else shouted back that when everyone is late no one is late,"This needs quotations around ""when everyone is late no one is late,""",17
+8444_human,all but blood-pressureless,"""Blood-pressureless"" isn't a term.",17
+15349_human,the sound of that door was a cat’s meow to a family of mice,This metaphor doesn't seem to convey what the author is trying to say.,17
+15318_olmo1,which broke me as she whispered,This seems contradictory in the context of the rest of the sentence. Broke usually refers to sadness.,17
+4796_olmo1,had taken in Eileen's unsuspecting humanity,"""Humanity"" doesn't seem like the correct word choice. Humanity implies helping other fellow humans.",17
+4796_olmo1,It was a feeling as if a thousand mosquitoes had come to pay their respects,This doesn't make sense. Why and to whom would mosquitoes pay their respects?,17
+4796_olmo1,she felt a part of herself die,This metaphor seems extreme.,17
+15031_olmo1,with its sweet smile and delicately carved features,"""Carved features"" is not a typical term of praise. Usually ""sculpted"" is used as a compliment to someone's physique.",17
+11549_olmo1,neatly stacked and arranged on shelves,Nice use of imagery,1
+11549_olmo1,like they were suffocating the air around them,"""Suffocating the air"" doesn't work.  Air doesn't suffocate.  People and animals suffocate from a lack of air.",1
+11549_olmo1,the weight of the objects in the shop pressing down on him,"The objects physically are not ""on"" him. It seems to reflect a mood or pressure caused by the cursed objects.",1
+11549_olmo1,of the cursed objects that roamed the land,Objects do not roam.  Is this a use of personification or just awkward?,1
+11549_olmo1,reminding himself that there must be a reasonable explanation,,1
+11549_olmo1,he felt something else as well,,1
+11549_olmo1,the weight of the objects in the shop pressing down on him,"This is confusing. The previous figurative depiction of the objects feeling ""heavy"" works, but why would they be ""pressing down on him""? The direction feels odd.",4
+11549_olmo1,of the cursed objects that roamed the land,"This doesn't make sense and has been phrased poorly. Objects don't ""roam"" as such.",4
+11549_olmo1,the lights flickered back on as the objects seemed to relax their hold on the air around them,"The flow from the previous sentence feels slightly strange. I understand that the heaviness of the object is connected to the lights, but the structure of this sentence contradicts the increased heaviness of the sentence before it (it seems to suggest, through its construction, that the objects were beginning to ""relax their hold"" which caused the lights to flicker back on, but in the previous sentence they are heavier than ever.",4
+11549_olmo1,no going back to the life he once had,"Why would Kevin know this? Why would the strangeness or ""heaviness"" of the objects indicate that Kevin's life has been transformed?",4
+12042_human,our host would have been horrified to see us standing at his front door an hour and a half before anyone else,Slightly odd wording. My understanding is that Hajji Hotak is also the host. The referent here makes it sound like they are different people.,4
+12042_human,behind his mailbox or beneath the basketball hoop,Difficult to imagine how this functions spatially.,4
+12042_human,Most of our black-bearded,"The use of ""our"" here feels a bit odd. It makes more sense in relationship to the elders (they are old compared to the ""we"", but here the ""black-beareded, balding gentlemen"" feel like they would comprise the ""we"").",4
+15096_olmo1,considering research held no fascination for me,"This is odd. A reporter would also, by profession, conduct research, no? Something feels amiss.",4
+15096_olmo1,how quaint it must be to indulge in the labyrinths of research,"This is confusing. Is the narrator being ironic? Again, as a reporter, research would be a necessary part of his profession.",4
+15096_olmo1,It seemed absurd to believe that research,"Makes senes that the narrator would believe this re: a play, but seems inconsistent with his work as a reporter",4
+15096_olmo1,an arduous process I shun,ditto,4
+15096_olmo1,"The man named me ""Giovanni","Strange phrasing here. Giovanni is the narrator's name. The man would be calling him Giovanni, not naming him.",4
+15096_olmo1,deepening as we poured over pages,Has there been a temporal jump? It seems now that the narrator is assisting Klaus with the research having just a moment prior been skeptical to its importance.,4
+15096_olmo1,Klaus wrote the plays I enriched under my pen name,This is confusing. Why is a pen name necessary? Why one so similar to the narrator's name?,4
+15096_olmo1,The result was a play that captivated our audience and won us acclaim,Just prior it is suggested that they write multiple plays. But the result is just one play? Something is amiss.,4
+15031_olmo1,James noticed the absence of roaring business,"Strange to negatively rephrase the former ""quiet afternoon"". Unnecessary to me, but others may disagree.",4
+15031_olmo1,As James observed the poorly designed clothes on Ahmed's body,"I think ""poorly designed"" here is intended to indicate ""ill-fitting"" or something of that nature.",4
+15031_olmo1,a warm glance reaching his eyes,"The ""he"" here could refer to either James or Ahmed and so is confusing.",4
+15031_olmo1,"""Would you mind introducing yourself properly","This is a strange question to ask someone, from my vantage point.",4
+15031_olmo1,displaying a set of pearly whites,Phrase feels ominous in a context which I suspect it isn't intended to be so.,4
+15318_olmo1,the strong voice I fondly recalled,"The relationship between the ""curious little minds"" and the ""strong voice"" is not immediately clear to me as a comparison.",4
+15318_olmo1,My time with Lila's family was fleeting,"There seems to be some confusion here as to whether Lila's family is related to Ruth. At times it feels apparent (the ""granddaughters""), but at other times it feels very unclear.",4
+8444_human,” Lisa innocently told her husband,"Unclear why this question would need to the modifier ""innocently""?",4
+8444_human,hesitant in the face of his ready assertion,Her follow-up here doesn't suggest hesitance. She reiterates her same point.,4
+8444_human,where an elongated pink-tinged pallor had been revealed to him,"There's something confusing about the way Veronica's ""elongated pink-tinged pallor"" is revealed to him as a reason for Veronica's being an ""indoor person"" (couldn't pink-tinged also refer to sunburn, for instance? The logic doesn't feel as clear-cut as suggested.",4
+8444_human,Even her delft-blue irises were dotted,"""delft-blue irises"" doesn't exactly make sense. It seems like it is referring to a kind of blue Dutch pottery? But this doesn't necessarily seem to refer to a particular shade of blue? It's an odd adjective.",4
+8444_human,as if locking the sense of his words into an iron case,"This analogy feels slightly off. Perhaps because words are for communication, the image of locking them into an iron case feels counterintuitive even as it technically makes sense.",4
+4796_olmo1,but never did she imagine they would pay her a visit in this,"Using the word ""this"" to refer to a period of time can be grammatically OK, but here it is relatively confusing.",4
+4796_olmo1,the leeches were having none of it,"What is it that they are ""having none of""? Very confusing use of the idiom.",4
+4796_olmo1,had taken in Eileen's unsuspecting humanity,"The phrase ""unsuspecting humanity"" trips me up. It makes sense in general, but in this context it is unclear to me its relevance to the leeches, which would presumably be interested in sucking the blood of any animal (or mammal, depending on the type of leech).",4
+4796_olmo1,her sleep broken by loud,"If this is intended to be the sound of the leeches, it is not particularly plausible that they would make so much noise.",4
+4796_olmo1,their tiny arms stretching out,,4
+4796_olmo1,these leaches were hungry,leeches misspelled,4
+15349_human,the sound of that door was a cat’s meow to a family of mice,"This metaphor doesn't exactly match with the explanation that follows. If the door is like a ""cat's meow to a family of mice"" then it doesn't exactly follow that there could be a positive form for it.",4
+12011_human,which was sold at the candy store in front of the station,Reference to the station doesn't make senes. What station? Why is it being referred to?,4
+12011_human,and pale-blue chips of ice,Ice isn't pale blue? Confusing as it neither function as metaphor nor as a reference.,4
+12011_human,or even seen the real thing,This is confusing. How would the description be so evocative if the narrator had never seen the ice cream?,4
+12011_human,I had only glimpsed the plastic sample displayed on top of the freezer,"This is also confusing. It refers to the ""plastic sample"" as though this is a regular facet of stores which sell ice cream; however, I have never seen this.",4
+12011_human,I would set the ring on my pencil case or hold it up to the fluorescent light or even try it on for just a moment,"A bit confusing. If the ring is so precious to the narrator's mother that they must look at it in secret, it feels slightly strange that they would ""set the ring on my pencil case""",4
+12011_human,as it dangled from my hand,"Difficult to picture a ring dangling, exactly, unless the ring were truly massive in size.",4
+12838_human,By the time life was brought to perfection,"The use of passive voice here (""was brought"") is confusing.",4
+12838_human,The last costly touch was a small bathtub,What makes the bathtub costly?,4
+12838_human,to the point of the psych wards,A bit of a strange phrasing. It feels like paraphrase in a moment where more context would be helpful.,4
+12838_human,She was always ready to bring to her new lover’s feet everything she owned,"This expression also feels slightly odd, as though it is using an idiom that isn't familiar to me (which may be the case—""to bring to her new lover's feet""?)",4
+12838_human,thereby inflicting the deadly blow,"Strange phrasing (""Deadly blow"")",4
+12838_human,They unloaded a mountain of flowers on the closed coffin,"""Mountain of flowers"" creates an atmosphere of exaggeration I don't think the text is aiming for, especially given the matter-of-fact way it depicts Martha's suicide.",4
+12838_human,insignificant affairs that put her on a par with her peers in life experience,"This feels contradictory with what has come before it. If her asceticism results in ""rare, insignificant affairs"" how are they on par with the life experiences' of others (presumably who experience passion and love)?",4
+12042_olmo2,the crunching of rocks underfoot an audacious accompaniment to their self-conscious tardiness,"there seems to be some poetic striving towards interiority description, but it's unclear how that would look or feel in how their lateness is associated in an ""audacious"" way with the sound of the crunching of rocks",18
+12042_olmo2,playfully elbowed the narrator,"So, the ""narrator,"" unless they are referring to themselves in third-person, is not the one narrating the story",18
+12042_olmo2,exchanging greetings and embracing friends,what men beside the grandson would this embracing be permitted?,18
+11549_human,as he passed a sign with the village’s name,"wrong tense -- ""he passed"" and ""Kevin thought now"" are denoting different times, adding confusion",18
+11549_human,He went up to a window where a small sheet of paper with some handwriting on it had been affixed,"Unclear, in the context of the passage, if Kevin is pulling up to this in his car or has stepped out",18
+11549_human,Shoulder to shoulder they sat,"Incorrect clause and use of comma, should be ""Shoulder to shoulder, they sat staring out...""",18
+11549_human,staring out empty-eyed at the road,see previous comment,18
+11549_human,Two Madam Blå colanders,Unclear whether these are also in the shop window,18
+11549_human,There were so many people you would never meet,Unclear whether this is third-person indirect discourse (and thus belongs to the character) or if this is the narrator's interjection. Stumbles for this reason,18
+15096_human,and couldn’t count on many people,a little too redundant (previous clause makes things clear),18
+15096_human,a name among theatre buffs and writer friends,isn't this implied crowd for recognition?,18
+15096_human,I’ve never been part of the in-crowd,when is Klaus saying this? In the same conversation or different time and place?,18
+15096_human,All you can do is be happy that way,The narrator doesn't seem to agree with this,18
+12838_olmo2,a mix of her European and Asian ancestry,seems unnecessary,18
+12838_olmo2,tossing about in the throes of passionate tumult,unnecessary when the previous tempest clause achieves the exact same effect,18
+12838_olmo2,a woman both vivid and tormented,unnecessary - established for a third time the same effect,18
+12838_olmo2,dedicating herself instead to moments of tranquility and personal fulfillment,Unnecessary when previous clause achieves same effect,18
+12838_olmo2,She avoided the entanglements that ensnared others,What would these be? Unclear,18
+12838_olmo2,choosing instead the steady company of solitude,unnecessary - previous clauses explain this -- veers towards redundancy,18
+12838_olmo2,she watched as the aged tiles were replaced,"I get the idea that the tub might need the tile taken out, but there's a sense of vagueness in ""who"" is doing the installment (especially with the passive voice of the previous sentence)",18
+15318_human,The girls took no interest in the goings on outside,The next clause does a better and more concise job explaining the girls' attention,18
+15318_human,too close within my reach,isn't it established they're beyond her reach?,18
+15318_human,disappearing from one room and reappearing in another,"redundant from clause ""leah passed between the rooms""",18
+15318_human,it wrapped the house in warmth,"with the period, it gives the suggestion of a complete thought when it's unclear how the unlit fireplace gave warmth until next sentence",18
+12011_olmo2,which I often imagined as a confectionery delight,"It's not quite clear how how ""opal"" or ""starry night"", in this sentence, links to a ""confectionery delight""",18
+12011_olmo2,"a flavor called ""Starry Night","""flavor"" for ring doesn't give quite the best description",18
+12011_olmo2,a symbol of the distance yet to be spanned,unclear what distance is being referred to,18
+12011_olmo2,of forgotten dreams and uncharted constellations,too vague to know what dreams and constellations (while linked by association with Starry Night) are being referred to,18
+12011_olmo2,The light from the crack under the door cast long shadows on my face,How would the narrator be able to perceive the shadows without a mirror?,18
+12011_olmo2,The ring remained my unobtainable treasure,unclear how the reader should see it as unobtainable in a literal sense when the ring is currently being obtained by the narrator,18
+12011_olmo2,a snug embrace of identity,Too vague what identity is being referred to in the context of the passage,18
+12011_olmo2,I dreamed of the day when the ring would lose its icy impersonality and reveal its true flavor,"it hasn't been impersonal at all, according to the narrator",18
+12011_olmo2,the Starry Night ice cream,the literal interpretation of flavor seems hallucinatory,18
+15349_olmo2,save for the faint hum of a generator somewhere beyond the mud walls,how is the generator contrary to the town asleep?,18
+15349_olmo2,He slipped back into the modest,what makes air modest?,18
+15349_olmo2,hands betraying a nervous edge as he reached for the bread - stale,better if the clause indicated more clearly that they were shaking,18
+15349_olmo2,forgotten in the rush of his nocturnal adventure,"unclear what is forgotten in this sentence (the edge, the hands, the bread, etc.)",18
+15349_olmo2,He presented it to Uncle Usama,Handing him stale bread? Is it cut? Prepare in any way?,18
+15349_olmo2,you know I do not tolerate such indifference under my roof,Is indifference the best word? Not indolence or idleness?,18
+15349_olmo2,understanding that this was akin to a thousand lashes,is this metaphorical or literal?,18
+15349_olmo2,The morning air was cooler in his lungs as he stepped into it,unclear if the air being decribed is what exists around him that he's breathing or the air already in his lungs,18
+8444_olmo2,He had come to say hello,the flow seems to be disrupted as it's unclear who he is saying hello to and if this is his stoop/house,18
+8444_olmo2,the way their affair had unfolded with all the inevitability of a Greek tragedy,"flow disrupted -- ""their"" at first is assumed to be Les and Gregor since those were the two names most recently referenced",18
+8444_olmo2,his broad shoulders moving with an ease that had always irked Les,is it the broadness or the ease that irks les?,18
+8444_olmo2,a lump of inadequacy in his throat,"""lump of inadequacy"" seems too abstract -- it's clear that he feels inadequate, but it feels poorly represented as something physically lodged in his throat",18
+8444_olmo2,his actions as swift and sure as his words had never been,"in what ways is Gregor's words ""not swift and sure""?",18
+8444_olmo2,his face set in a stony grimace as he summoned emergency services,summoning through a phone call? Could be better phrasing and image for clarity,18
+8444_olmo2,the man he'd loathed for stealing Veronica's heart had now saved her life,Feels a little redundant - we as readers already know the situation that unfolded,18
+8444_olmo2,a resilience he would never possess,how are we supposed to know the context for this judgement beyond his inaction? In what ways has Les showed a lack of resilience?,18
+4796_human,"”
+
+There is something on her nose and cheeks",is this being yelled aloud or a thought or something someone else is saying?,18
+4796_human,Yet she recognizes these bloodsucking slugs,unnecessary - clear she recognizes them from having reference to them and the previous paragraph's reaction,18
+15031_human,he wants to exchange a few words with Ahmed in the proper manner,"A little redundant -- already explained with wanting to ""make the young man's acquaintance""",18
+15031_human,the sleeves of his shirt are too short,doesn't this expose more skin?,18
+12838_olmo2,stirring sugar into her cup,"It is difficult to tell what the word ""mother's"" means in this context. It could refer to Alisa's hair being like her mother's or Alisa's hair being characteristic of mothers in general. A rephrase saying she has hair ""just like her mother's"" may make more sense.",19
+11549_human,with soft pools of light,"The ""too"" separating this phrase from the previous one does not read very smoothly. A verb indicating what the lampposts are doing, like ""casting"" instead of the ""too"" would provide more movement and interest to the phrase instead of it feeling passive.",19
+11549_human,There were so many people you would never meet,"This phrase, while novel and thought-provoking, has no lead up in the passage, thus, it feels stuck-in and out of place.",19
+8444_olmo2,slumped on the stoop outside her apartment with a glass of pinot grigio in hand,"The inclusion of ""her apartment"" in this sentence makes it sound like Les is the ""her"" in question. Using Victoria's name here would eliminate that confusion.",19
+12838_olmo2,much like the quiet pages in a book hardly anyone bothers to open,"Book pages aren't usually described as ""ordinary,"" and it's unclear what this simile means (though it's not grammatically incorrect)",3
+12838_olmo2,a mix of her European and Asian ancestry,"Odd expression, clunky to describe ""eyes"" as a mix of ancestry without mentioning any specific features (color, shape, etc)",3
+12042_olmo2,playfully elbowed the narrator,"The narrator is referred to in the third-person, which is odd/unclear",3
+12042_olmo2,they caught glimpses of an elaborate table spread,"""they"" has an unclear referent here, especially since there are so many individuals referenced",3
+12011_olmo2,"a flavor called ""Starry Night","I'd expect that this clause would describe the kind of ""confectionary delight,"" since that's a rather broad category. Since it's unclear what kind of dessert this clause is describing and there's no preposition (like ""of""), just an em-dash, this sentence sounds awkward and imprecise. It doesn't help that ""Starry Night"" isn't a specific flavor, either",3
+12011_olmo2,a symbol of the distance yet to be spanned,Unclear what metaphorical distance this is referring to,3
+12011_olmo2,its flavor an enigmatic balance between sharp and creamy,"""Sharp"" isn't a typical description of ice cream, and it's unclear what it's supposed to mean in this context",3
+12011_olmo2,The light from the crack under the door cast long shadows on my face,"Light from under a door wouldn't shine onto someone's face, and the light would need to come into contact with an object to cast a shadow (e.g. light coming through the trees cast a shadow ...)",3
+12011_olmo2,I dreamed of the day when the ring would lose its icy impersonality and reveal its true flavor,"Doesn't make sense contextually because the passage has already identified the ring with the Starry Night flavor, so it's unclear why it would need to ""reveal"" that flavor",3
+15349_olmo2,his voice like the rattle of ancient chains,"An odd pairing that doesn't quite fit with the previous clause (rattling isn't necessarily ""gruff"" and I associate this description with raspiness/hoarseness instead)",3
+15349_olmo2,a grimace curled Uncle Usama's face,"Missing a preposition, ""circled on"" or ""face curled with"" makes more sense",3
+3388_olmo2,an enigma veiled in concentration,,2
+3388_olmo2,echoing past epics and forgotten philosophies,,2
+3388_olmo2,Εἰρηνικῶς καὶ τεθραμμένως,"Can't tell without knowing translation, but makes sense to include.",2
+3388_olmo2,"""Ἀλλὰ τί ἐκεῖνα εἶναι",Can't tell w/o translation,2
+3388_olmo2,Η αντιμετώπιση των ερωτήσεων,Can't tell w/o translation.,2
+14319_olmo2,The transaction was silent but charged with a silent acknowledgment that left her palms sweaty and her conscience protesting with the strength of a mother bear,"Clunky, repetitive, does not flow well out of previous sentence because it adds nothing significant.",22
+14319_olmo2,wishing fervently that water could cleanse her conscience as easily as it did the physical evidence of her transgressions,"Does not make sense, as the previous sentence claims that there are no stains on her hands, and therefore no 'physical evidence'.",22
+11680_human,All these towns where there was nothing to do but walk up and down the sidewalks and go in and out of small stores,"While this sentence could make sense in a number of contexts, and the sentiment it attempts to convey is understadable, it feels out of place as a paragraph opener as no subject or narrator has yet been established.",22
+11680_human,The river didn’t look so wide from here,"As the river is the only location established, 'here' does not make sense, especially given the third person narration.",22
+11680_human,It was satisfying to have the whiff of rural knowledge,"While it could technically be considered a thin-stretched metaphor, and could make sense in some other context, 'whiff' feels very out of place here.",22
+1305_olmo2,her small hands moving with an earnestness at odds with the futility of her task,"Too convoluted and without way to visualize action, given that the reader cannot picture what she is doing or why.",22
+1305_olmo2,the understatement rich with an unvoiced inventory of sorrows,Extremely akward.,22
+1305_olmo2,imbuing it with the briskness of her personality,,22
+1305_olmo2,her carefully modulated voice and brisk efficiency a stark opposition to the gentler tones of defeat that normally rang through the rooms,Very awkward.,22
+14062_human,The mask lady was coming up for a fitting,"""Mask lady"" is very vague. This vagueness is purposeless and does not create intrigue, because ""mask lady"" suggests that Clyde/the narrator is also unfamiliar with her.",22
+3388_olmo2,Εἰρηνικῶς καὶ τεθραμμένως,"Placement does not make sense; it is not properly structurally suggested that this is an excerpt from what the student is reading, and it flows directly into the next sentence without explanation or acknowledgement.",22
+3388_olmo2,Η αντιμετώπιση των ερωτήσεων,Same as above; there is no context for this excerpt.,22
+3388_olmo2,was met with a serene composure,Does not flow naturally without adequate context; we do not 'who' was met.,22
+706_human,Like a drink that bites you back,,22
+14691_human,and “anymore” was putting it kindly,"Doesn't make much contextual sense; something like 'most days' would work, but 'anymore' does not make contextual sense.",22
+1305_olmo2,the understatement rich with an unvoiced inventory of sorrows,,24
+14691_human,sumacs ten feet high,"In terms of logic and flow, more aspects of the garden should follow the colon, not just the sumacs.",24
+14691_human,but by Jesus he’d given them an ear for irony,,24
+14415_olmo2,the butcher assured her,"It doesn't flow logically. When is the butcher doing this assuring? I thought she was just making the list now, but is she at the store? Unclear, illogical.",24
+14062_human,all catalogued and dossiered up to their eyeballs,"""Up to their eyeballs"" isn't used correctly here",24
+14062_human,The mask lady was coming up for a fitting,,24
+14062_human,sinister organisms with gullets and feeding grooves,"""feeding grooves"" doesn't make sense",24
+14062_human,once a well-known costume designer,"Doesn't really flow: perhaps start a new sentence, as here it seems like ""once a well-known costume designer"" is referring to the antecedent booots rather than Tanya.",24
+14062_human,living in a room in a sad hotel off Times Square,The flow of these successive clauses is not natural and the antecedents/what is being referred to and modified is unclear,24
+14062_human,to do masks for special occasions,,24
+14062_human,as always with a female in the room,,24
+14062_human,and lacking an atmosphere of sociable cheer,"who is lacking? the men? the woman? the room? Atmosphere should refer to the room, but the antecedent isn't clear.",24
+3388_olmo2,Such dedication to philology,"Doesn't make sense as subject to the predicate noun breed: perhaps, such a student with a dedication to philology, he realized, was a rare breed.",24
+3388_olmo2,her demeanor proclaimed,Doesn't really flow here because I feel like I need to know what Enteleia means in order to know what her demeanor is.,24
+3388_olmo2,even when they broke the sacred silence,"I do not know who the antecedent of ""they"" is.",24
+706_human,“We possibly skipped a step,"This passage could benefit from more context to help flow and reader comprehension. I get that it is fragmentary and largely internal monologue with external interjections, but the flow is not there.",24
+706_human,“The one of asking your permission,,24
+706_human,If a Coke was on the blue table,"What is the blue table? I feel like in order for this to flow, the blue table has to be something previously referred to in the story/passage, or the ""blue"" should be cut.",24
+14319_olmo2,The transaction was silent but charged with a silent acknowledgment that left her palms sweaty and her conscience protesting with the strength of a mother bear,"It does not flow with the phrase ""silent acknowledgement"": silent acknowledgement of what? on whose part? It is unclear and something that I stumbled over, as a reader.",24
+14319_olmo2,unfurled her apron and went about her business,"Where is Elaine? Was she following Keita? The staging is unclear, and therefore the sentence doesn't flow with the rest of the paragraph, and I as a reader am left confused.",24
+11680_human,All these towns where there was nothing to do but walk up and down the sidewalks and go in and out of small stores,,24
+11680_human,They walked all the way to the river,"doesn't make a whole lot of sense contextually as I don't know the antecedent of the pronoun ""they""--who is they referring to?",24
+11680_human,They stepped out on the rocks,,24
+11680_human,There were bee boxes stacked in a field,Where? When was this? Doesn't make sense contextually.,24
+11680_human,This was represented by the blue rubber bracelet he wore on his wrist until Kate made fun of it and he stopped wearing it,"It doesnt have great flow, would be better without he passive: ""this was represented by""",24
+14691_olmo2,all bearing the unmistakable but fading signature strokes of a man once celebrated,Signature strokes of a man once celebrated? This is a distinction as a generality that also is not necessarily intuitive. I have no idea what that would look like,5
+14691_olmo2,he was just the old guy on the edge of town,Doesn't make sense contextually since he's previously described as being spoken of with reverence,5
+11601_olmo2,a malevolent force lingering in the whispering wildlands beyond their modest village,Unclear whether the force is the devil that they are discussing or something else,5
+11601_olmo2,embodying the rigid and suffocating life they led,Overwrought and tautological—mixing metaphors (road and suffocation),5
+11601_olmo2,was to invite the infernal abyss upon oneself,This even further confuses the mixed metaphor,5
+11601_olmo2,as she stitched the frayed edges of cloaks and the ragged seams of fear,"are the ragged seams embedded in the cloak? they're an abstraction, so it confuses the point to intermingle them with description of the cloak",5
+11601_olmo2,eyes now milky and foretelling,,5
+11601_olmo2,Could there not be a world beyond these walls,"Contextually doesn't make sense—there is an infernal abyss, that is a world unto itself",5
+11601_olmo2,cloaked in night's mantle,"This is like saying ""cloaked in night's cloak""",5
+11601_olmo2,The air would taste different,"What does ""wild and untamed air"" taste like?",5
+11680_olmo2,laughter floating to them on the warm breeze,Whose laughter? his? or the dog's?,5
+11680_olmo2,the pavement buckling beneath their steps – a town that time had almost forgotten,Not sure why the last clause follows from the previous,5
+14062_olmo2,a scene that DeLillo might immortalize with his incisive eye,"What? Is this referencing Don DeLillo, and out of nowhere?",5
+14319_human,plastic music-class recorders,A little awkward,5
+14319_human,powder puffs with powder that smelled like fairy feet,What do fairies smell like?,5
+14319_human,fake hair hanging off tracks,At odds with the list otherwise which doesn't specify position of objects—creates an awkward elaboration,5
+14319_human,but she put those back,"When you finger something you haven't usually actually picked it up, so there would be nothing to put back",5
+14415_human,If Louis does not drink the ginger ale,,5
+14415_human,or eat the Niçoise olives,,5
+14415_human,or if he finishes the broccoli soup,,5
+706_olmo2,might have accidentally bestowed some,,5
+706_olmo2,the memory tangy and vivid,,5
+706_olmo2,you beamed nostalgia into my brain,,5
+706_olmo2,memories of illicit Cokes,,5
+706_olmo2,because ‘sharing is caring’,,5
+706_olmo2,doubt crept in like smoke,,5
+706_olmo2,what if some parts of these alien memories belong now,,5
+3388_human,though they believe in beautiful objects,,5
+3388_human,everything was upside down like this,,5
+3388_human,he considered that he himself was awake and not dreaming,"""he himself"" is tautology",5
+3388_human,and waits for her lips and tongue to stir into motion,how do lips stir?,5
+3388_human,Waits for the first sound to spring from them,incomplete sentence at odds with style otherwise but still makes sense,5
+3388_human,γῇ κεῖται γυνή,,5
+3388_human,χιὼν ἐπὶ δειρῄ,,5
+3388_human,ῥύπος ἐπὶ βλεφάροις,,5
+3388_human,She musters all her strength and looks at the young man’s eyes as though into the depths of ice,strange turn of phrase,5
+1305_human,and a nurse came in to manage it,Manage what? their dying or their death?,5
+1305_human,marcelled hair the color of brass candlesticks,,5
+1305_human,a mouth shaped by lipstick beyond its own stingy outlines,the lipstick's or the mouth's?,5
+1305_human,a dark-green coupé,coupe,5
+1305_human,Flora started into the great house cleaning again,,5
+11601_olmo2,as she stitched the frayed edges of cloaks and the ragged seams of fear,"This doesn't make complete sense on its own because of the abstract noun ""fear"" which ends the clause and because ""ragged seams of fear"" is more abstract than ""edges of cloaks."" It does not function well as a good parallelism because of the difference between the concrete and the abstract in the first and second object respectively.",6
+11601_olmo2,Olga's skepticism thrived amidst the cautionary whispers,"I would not say that this makes sense on its own because there is no clear object (skepticism towards what?) indicated here. But I would associate ""skepticism"" with ""cautionary whispers"" because one usually infers skepticism as stemming from caution.",6
+11601_olmo2,"""The Devil dances beyond","This sentence is a bit too vague to make complete and logical sense on its own. It also does not make sense contextually because it is rather general even though it names a specific ""Devil"" who has not been mentioned before. It is also unclear what the beyond is exactly referring to although one can presume it is life after death or ""the unknown.""",6
+11601_olmo2,The narrow way is our shield,"Although it makes sense contextually, given the previous mention of the ""narrow path,"" it remains unclear what it is shielding the characters from and how. Due to the lack of specificity, it is hard to draw complete sense from this sentence.",6
+11601_olmo2,cloaked in night's mantle,,6
+11680_olmo2,laughter floating to them on the warm breeze,,6
+14415_human,some way to pay Emily back for all her kindness,"It does not make full sense contextually because Emily has not been introduced before, so the mention of her character is a bit jarring.",6
+14415_human,The trick was to coördinate the bringing of these items into our fridge with Louis coming for lunch,This sentence is a bit long and awkward and doesn't flow naturally even though it makes sense.,6
+706_olmo2,because ‘sharing is caring’,,6
+3388_human,γῇ κεῖται γυνή,,6
+3388_human,χιὼν ἐπὶ δειρῄ,,6
+3388_human,ῥύπος ἐπὶ βλεφάροις,,6
+3388_human,Perhaps because the students are especially unfocussed today,,15
+11601_olmo2,as she stitched the frayed edges of cloaks and the ragged seams of fear,"It's unclear whose fear this is referencing. How does stitching the cloaks also stitch the seams of fear? The metaphor also infers a wider body which is cohered by ""the seams"", but this too is not really mentioned.",15
+14691_olmo2,a sound half-melancholy,Half melancholy half resigned feels like a more awkward way to say melancholy and resigned.,15
+14415_human,I know what I will serve at a dinner party a month away,,15
+14415_human,we will have to have rice with parsley and butter with dinner,,15
+3619_olmo2,"""Voy a irte meter",quotation mark,23
+3507_human,Downstairs the news is on,comma?,8
+3507_human,that always peps them up,not clear who 'them' is,8
+3507_human,the days of the week whisk by like panties,what is the simile? not good,8
+3507_human,or on those lately arrived,,8
+13061_olmo2,where the Eiffel Tower's shadow often danced upon the cobblestones at dusk,,8
+13061_olmo2,a place where the echoes of loss often lingered longer than the laughter,,8
+13061_olmo2,A young woman named Lisa stood weeping at his door,How does he know her name?,8
+13061_olmo2,fate had sealed her end in unexpected quiet,,8
+13061_olmo2,Eva Glasper should not be unattended,should this be spoken?,8
+13061_olmo2,even when their life ended,,8
+13061_olmo2,and keeping quiet promises,Unless he's insinuating something sinister?,8
+13263_human,We’d been warned against the Sunset because of the cold and fog that often settled there,,8
+12432_olmo2,rain-pocked streets of our small town,"""In... the streets"" feels awkward",8
+12432_olmo2,it almost resembled an obligation,,8
+12432_olmo2,not the frothy kind found in frivolous indulgences,,8
+12432_olmo2,but the sturdy kind that holds up under life's ceaseless,"""sturdy (joy)"" isn't great",8
+12432_olmo2,much like the skies that blanketed our town in a perpetual,,8
+12432_olmo2,in my father's schema,,8
+12432_olmo2,furry mirrors reflecting back the tenderness and attentiveness owed to life's every inhabitant,the end of the sentence is a jumble,8
+12432_olmo2,I had begun to notice the fatigue that marbled my own reflection,'marbled' the 'reflection' is awkward,8
+12432_olmo2,this too is part of it,,8
+13316_human,Now nothing was left of the waterways but cracked gullies and the stench of a fart,Tone is off,8
+13316_human,and beggar ghosts,the ghosts of beggars,8
+11660_olmo2,In the humble streets of the shtetl,"""in the...streets"" makes this phrase awkward",8
+11660_olmo2,her specter as vivid as the day she left this earth,specter doesn't really line up with 'realm of dreams',8
+11660_olmo2,ensnared by the grip of a cruel winter,Isn't clear,8
+11660_olmo2,He eschewed the river that had once beckoned him with its siren song – its waters now seemed treacherous,This seems to treat a metaphor as real? I'm not clear what this river is.,8
+11660_olmo2,the counting of meager coins,the coins aren't meager themselves,8
+4440_human,She looks at him in their old wordless communication that says what words cannot,awkward phrasing,8
+4440_human,but he is familiar with this angular approach,,8
+4440_human,he knows that even in the most profound ocean depths there is life,,8
+4440_human,knows he is loved again,,8
+4440_human,But he is afraid and the wound of the destroyed garden still aches,"I'm not sure if it makes sense, if it's referring to stuff I don't know about the world",8
+7644_olmo2,allowing hesitant fingers to graze the soft fur of Fiona's neck,,8
+7644_olmo2,A cascade of mingled emotions washed over his face,,8
+7644_olmo2,Gerard's cottage began to breathe anew,,8
+7644_olmo2,an awakening stirred by the simple,,8
+7644_olmo2,painted in the palette of life,,8
+3619_olmo2,his fists clenching imaginary arguments like he was still in his tiny colmado back home,,8
+3619_olmo2,"""Voy a irte meter",Not sure because of translation,8
+3619_olmo2,the pequeño in the middle,Not sure about translation,8
+3619_olmo2,my little heart racing with every raised voice or sudden silence,'with' feels wrong,8
+12432_human,nor are all veterinarians so on a regular basis,,21
+12432_human,I know that many people experience such clarifications as weird,,21
+12432_human,I have not abandoned the proposition,,21
+3507_olmo2,the announcer's voice an unwelcome cheerfulness given the somber tone of the news,,21
+3507_olmo2,those embroidered panties seemed to hold the vestiges of a more forgiving era,,21
+3619_human,As if that weren’t apocalypse enough,,21
+13263_olmo2,an unfamiliar melody to the ears accustomed to the stale,,21
+13263_olmo2,recycled promises of their former life,,21
+13263_olmo2,a future tinted by naïve shades of endless love and unyielding trust,,21
+13263_olmo2,breaking it into jagged pieces that Anna had carried with guilt and Daniel with a profound sorrow,,21
+13263_olmo2,each word spoken a thread in the slow weaving of trust,,21
+15377_olmo2,a neon yellow beacon of distress,,21
+15377_olmo2,its jagged edges mute now,,21
+15377_olmo2,plush belly of a giant stuffed giraffe,,21
+15377_olmo2,each fiber of his being screaming the gravity of what was to come,,21
+15377_olmo2,and Enrique's cries crescendoed as though he were falling into his own abyss,,21
+3507_olmo2,the announcer's voice an unwelcome cheerfulness given the somber tone of the news,"""the announcer's voice an unwelcome cheerfulness"" is incoherent",11
+3507_olmo2,those embroidered panties seemed to hold the vestiges of a more forgiving era,"""hold the vestiges"" doesn't make sense. ""seemed to be a vestige,"" maybe",11
+11660_human,but tonight’s dreams dissolved like foam,"It's a little confusing how the narrative claims his memory of the dream is dissolved, when he remembers a decent amount in the preceding paragraph. Is he actively forgetting? Or is this a lapse in the narration?",11
+11660_human,where day would soon be dawning,"Where day would soon be dawning is at best an awkward, at worst a nonsensical usage.",11
+12432_human,nor are all veterinarians so on a regular basis,"The content of this phrase makes sense, but the use of the word ""so"" makes it nonsensical.",11
+12432_human,I know that many people experience such clarifications as weird,"""experience such clarifications as weird"" is a very strange usage. I understand the content of what it's getting at, but it sounds like an alien wrote it.",11
+12432_human,That one made one’s own path to God made sense to me,"You can parse this sentence, but the repetitive use of the words made and one I would argue over-burden the phrase and make it nonsensical",11
+12432_human,it was like pursuing dodo birds,"pursuing is the wrong word here. Who pursues a bird? It should be ""hunting"" or something",11
+3619_human,because I was the curious kid I was,"the repeated ""I was"" might be a style choice, but I'd argue it's a failed one. ""because I was a curious kid"" would be better",11
+13263_olmo2,an unfamiliar melody to the ears accustomed to the stale,how is crisp air a melody? an incomplete or failed metaphor.,11
+15377_olmo2,ineffective against the looming threat he knew awaited him,"""looming"" and ""he knew awaited him"" are redundant",11
+15377_olmo2,and Enrique's cries crescendoed as though he were falling into his own abyss,"your cries wouldn't crescendo if you were falling into an abyss, they would get softer as you fell",11
+15377_olmo2,In the world of Schweblin,I don't think we get an adequate explanation of what Schweblin is,11
+4440_olmo2,His days unfolded with the precision of ticking clock,"Missing article. Should be, 'a ticking clock'.",12
+12432_human,nor are all veterinarians so on a regular basis,"While grammatically sound, this phrasing is extremely awkward, and certainly doesn't 'flow naturally'.",12
+12432_human,I know that many people experience such clarifications as weird,"The meaning is derivable, but this is such an awkward way to say this.",12
+12432_human,Such was my experience with the suicide dogs,"At first I thought this was setting up for something further in the text, and these 'suicide dogs' would be explained or elaborated upon. They are not. While dogs reappear later, there is no further mention of 'suicide dogs' specifically and therefore this becomes quite the puzzling thing to say.",12
+12432_human,We had dogs all my childhood,"I believe this should be 'all throughout my childhood', or similar.",12
+13263_olmo2,an unfamiliar melody to the ears accustomed to the stale,"There are a few things with this metaphor that are confusing; it specifies 'the' ears, when no ears have been previously mentioned. It should just be 'ears' or 'their ears'. Furthermore, does the 'former life' belong to... the ears? Because that's the implication, but that doesn't make much sense.",12
+13263_olmo2,recycled promises of their former life,,12
+13263_olmo2,her eyes glistening with the weight of their sins and the hope of redemption,"Contextually, I'm not sure what 'their' is referring to. Grammatically, it would refer to Anna's eyes, but that doesn't really make sense, and if it's meant metaphorically it's a stretch. The other option is that it's referring to Anna and Daniel both, but unless I'm misconstruing things, Anna was the one who had the affair, and Daniel hasn't exhibited any sins.",12
+13263_olmo2,each word spoken a thread in the slow weaving of trust,"The metaphor doesn't quite land. Typically it would be 'each x a thread in the tapestry of y'. Or maybe 'each x a stitch in the slow weaving of y'. But saying the act of weaving is made up of physical threads is mixing metaphors; weaving as a verb should be made up of individual actions, and thread as a noun should construct a larger noun.",12
+11660_human,his home town in Poland,"The merging of place in dreams makes sense, but this sentence as a whole feels unmoored from its surroundings. He was talking about death in dreams, and now suddenly he's talking about the setting of the dream with no transition in or out.",12
+11660_human,and Miami Beach merged into one,"The merging of place in dreams makes sense, but this sentence as a whole feels unmoored from its surroundings. He was talking about death in dreams, and now suddenly he's talking about the setting of the dream with no transition in or out.",12
+13061_human,but still I played dumb,"This phrase really shouldn't use 'still' in the way it does; it implies either the narrator is playing dumb despite knowing what Lisa meant -- which doesn't quite make sense because it wouldn't be 'playing dumb' if the narrator didn't know, rather, they're playing dumb because they know -- or that the narrator is continuing to play dumb, which doesn't make sense because they haven't been playing dumb with Lisa before this point.",12
+3619_human,As if that weren’t apocalypse enough,Should be 'apocalyptic'.,12
+15377_olmo2,a neon yellow beacon of distress,It's not clear what this is supposed to be referring to. Enrique himself? His heart? His shirt? The ambiguity combined with the em dash makes it feel disconnected.,12
+15377_olmo2,unlike the boy's sobs which grew louder,Grammatical error. There should be a comma after 'sobs'.,12
+15377_olmo2,each fiber of his being screaming the gravity of what was to come,Should be 'every fiber'.,12
+3507_olmo2,the announcer's voice an unwelcome cheerfulness given the somber tone of the news,"I don't think describing the voice itself as 'a cheerfulness' makes much sense; at the very least, it doesn't flow well. Like, you wouldn't say ""He is a cheerfulness"", that would be weird.",12
+3507_olmo2,not wanting to face it head-on,Face what head on? The radio? I would think turning down the radio constitutes facing it head on. This is confusing.,12
+3507_olmo2,Her hands found the drawer full of panties,"Contextually, this is quite the non-sequitur. First, the use of 'the' implies we should already know about this drawer, which we don't; 'her' would be better. Secondly, she was just brewing coffee a second ago. Is she brewing coffee in her bedroom? I guess there's no reason you couldn't do that, but I had mentally imagined her in, you know, a kitchen, and now we seem to be in her bedroom with no transition.",12
+3507_olmo2,remnants of a time when simple things made her world,"In context, this is referring to 'the fabric', which is singular; it should be 'a remnant'.",12
+3507_olmo2,those embroidered panties seemed to hold the vestiges of a more forgiving era,"The use of 'yet' implies that 'holding the vestiges of a more forgiving era' is in contrast with 'remnants of a time when simple things made her world', but, if anything, these two ideas seem to be in agreement to me. This is more an issue with the preceding 'yet', but since it's there, this phrase lacks the contrast it's set up to hold.",12
+7644_human,gazed up from beneath the table with wondering eyes as I fed scraps of meat into their mobile and receptive mouths,"There's nothing structurally wrong with this one, but I can't in good conscious click the 'flows naturally' button on the phrase 'mobile and receptive mouths'.",12
