@@ -9,7 +9,7 @@
 import sys
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[4]   # analysis -> Qwen7B -> note_books -> src -> repo root
+REPO_ROOT = Path(__file__).resolve().parents[3]   # analysis -> Qwen7B -> note_books -> repo root
 
 # lca_core.py and config/qwen_config.py live under the repo root; make them importable from here
 if str(REPO_ROOT) not in sys.path:

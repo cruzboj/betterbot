@@ -91,3 +91,24 @@ def test_lca_curve_takes_its_title():
     from analysis.figures import plot_lca_curve
     fig = plot_lca_curve(np.array([1., 2.]), title="wiki moon")
     assert fig.axes[0].get_title(loc="left") == "wiki moon"
+
+
+def test_mislabelled_has_one_bar_per_text_coloured_by_kind_most_missed_on_top():
+    from analysis.figures import KIND_COLORS, plot_mislabelled
+    counts = {"factual_gut_gibbon": 60, "creative_play_hamlet": 42, "factual_wiki_moon": 3}
+    fig = plot_mislabelled(counts, out_of=68)
+    bars = fig.axes[0].patches
+    assert len(bars) == 3
+    top = max(bars, key=lambda bar: bar.get_y())
+    assert top.get_width() == 60
+    assert matplotlib.colors.to_hex(top.get_facecolor()) == KIND_COLORS["factual"]
+
+
+def test_summary_can_drop_the_family_colours_and_the_half_line():
+    import pandas as pd
+    from analysis.figures import plot_summary
+    results = pd.DataFrame({"name": ["a", "b"], "correct": [50, 53], "texts": [60, 60],
+                            "family": ["guess meaning", "mixed"]})
+    ax = plot_summary(results, by_family=False, half_line=False).axes[0]
+    assert len({matplotlib.colors.to_hex(bar.get_facecolor()) for bar in ax.patches}) == 1
+    assert len(ax.lines) == 0 and ax.get_legend() is None

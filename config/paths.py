@@ -24,6 +24,9 @@ BURST_TOKENS_DIR = PROB_RUN_BURST_DIR / "tokens"
 PROB_RUN_MANUAL_DIR = PROB_RESULTS_DIR / "run_manual"                       # the manual-hallucination texts
 MANUAL_WORDS_DIR = PROB_RUN_MANUAL_DIR / "words"
 MANUAL_TOKENS_DIR = PROB_RUN_MANUAL_DIR / "tokens"
+PROB_RUN_AUTOMATIC_DIR = PROB_RESULTS_DIR / "run_automatic"                 # the automatic texts and their originals
+AUTOMATIC_WORDS_DIR = PROB_RUN_AUTOMATIC_DIR / "words"
+AUTOMATIC_TOKENS_DIR = PROB_RUN_AUTOMATIC_DIR / "tokens"
 
 # ---- tables made from those results: data/summary_results/<subject>/ ----
 SUMMARY_RESULTS_DIR = DATA_DIR / "summary_results"
@@ -32,6 +35,9 @@ BURST_TABLES_DIR = SUMMARY_RESULTS_DIR / "burst" / "tables"                 # no
 CLASSIFY_TABLES_DIR = SUMMARY_RESULTS_DIR / "classify" / "tables"           # notebook 04
 FOURIER_TABLES_DIR = SUMMARY_RESULTS_DIR / "fourier" / "tables"             # notebook 05
 MANUAL_TABLES_DIR = SUMMARY_RESULTS_DIR / "manual" / "tables"               # notebook 06
+MEDOID_TABLES_DIR = SUMMARY_RESULTS_DIR / "medoid" / "tables"               # notebook 07
+SCORE_TABLES_DIR = SUMMARY_RESULTS_DIR / "score" / "tables"                 # notebook 10
+DTW_TABLES_DIR = SUMMARY_RESULTS_DIR / "dtw"                                # DTW distance tables, saved once and reused
 
 # ---- figures: figures/<subject>/ ----
 SIGNALS_FIGURES_DIR = FIGURES_DIR / "signals"                               # notebook 02
@@ -39,3 +45,5 @@ BURST_FIGURES_DIR = FIGURES_DIR / "burst"                                   # no
 CLASSIFY_FIGURES_DIR = FIGURES_DIR / "classify"                             # notebook 04
 FOURIER_FIGURES_DIR = FIGURES_DIR / "fourier"                               # notebook 05
 MANUAL_FIGURES_DIR = FIGURES_DIR / "manual"                                 # notebook 06
+SCORE_FIGURES_DIR = FIGURES_DIR / "score"                                   # notebook 10
+MEDOID_FIGURES_DIR = FIGURES_DIR / "medoid"                                 # notebook 07

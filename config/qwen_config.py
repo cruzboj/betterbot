@@ -12,7 +12,11 @@ GUESSES_PER_WORD = 5            # the model's top guesses kept at each noun/verb
 WHOLE_WORD_GUESSES = True       # keep only guesses that are complete words
 
 # texts left out of the results by decision: {"text name": "reason"}. Empty: all texts are used (docs/adr/0002)
-EXCLUDED_TEXTS = {}
+EXCLUDED_TEXTS = {
+    "lorem": "placeholder text for testing src/run_prob.py, not writing",
+    "creative_harry_potter": "test text for src/run_prob.py (261 words), not one of the 60 references",
+    "factual_wiki_computer_science": "test text for src/run_prob.py (51 words), not one of the 60 references",
+}
 
 # ------------------------------------------------------------------------------------------
 # signals

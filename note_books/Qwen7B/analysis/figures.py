@@ -2,12 +2,13 @@
 import matplotlib.pyplot as plt
 import numpy as np
 
-from analysis.cluster import in_right_cluster
+from src.tools.cluster import in_right_cluster
 from config.paths import SIGNALS_FIGURES_DIR as FIGURES_DIR
 from config.qwen_config import EVOLVING_WINDOW
 
 KIND_COLORS = {"factual": "#2a78d6", "creative": "#eb6834"}
-FAMILY_COLORS = {"guess meaning": "#6250d6", "model confidence": "#1baf7a"}
+FAMILY_COLORS = {"guess meaning": "#6250d6", "model confidence": "#1baf7a", "mixed": "#c98a1b",
+                 "two signals": "#eb6834"}
 INK = "#0b0b0b"
 INK_SOFT = "#52514e"
 GRID = "#e4e3df"
@@ -95,30 +96,54 @@ def plot_lca_curve(heights, title="LCA height"):
 # ------------------------------------------------------------------------------------------
 # figure 2: every signal in one chart
 # ------------------------------------------------------------------------------------------
-def plot_summary(results, title=None, xlabel=None):
+def plot_summary(results, title=None, xlabel=None, by_family=True, half_line=True):
     """One bar per signal: texts in their own kind's cluster (of 25), or any other count of texts got right
-    (`title` and `xlabel` then say what was counted). Colour = signal family."""
+    (`title` and `xlabel` then say what was counted). Colour = signal family (one colour if not `by_family`);
+    a dashed line at half the texts (coin flip) if `half_line`."""
     ordered = results.sort_values("correct")
-    fig, ax = plt.subplots(figsize=(10, 0.3 * len(ordered) + 1.6))
+    fig, ax = plt.subplots(figsize=(14, 0.3 * len(ordered) + 1.6))
     for row, (_index, result) in enumerate(ordered.iterrows()):
-        ax.barh(row, result["correct"], height=0.65, color=FAMILY_COLORS[result["family"]])
+        ax.barh(row, result["correct"], height=0.65,
+                color=FAMILY_COLORS[result["family"]] if by_family else FAMILY_COLORS["guess meaning"])
         ax.text(result["correct"] + 0.2, row, f"{result['correct']}/{result['texts']}", va="center", fontsize=8.5,
                 color=INK)
     texts = int(ordered["texts"].iloc[0])
-    ax.axvline(texts / 2, color=INK_SOFT, lw=1, ls="--")
-    ax.text(texts / 2, len(ordered) - 0.2, " half (coin flip)", fontsize=8, color=INK_SOFT, va="bottom")
+    handles = []
+    if half_line:
+        handles.append(ax.axvline(texts / 2, color=INK_SOFT, lw=1, ls="--", label="half (coin flip)"))
     ax.set_yticks(range(len(ordered)), ordered["name"], fontsize=9)
     ax.set_xlim(0, texts + 2)
     ax.set_xlabel(xlabel or f"texts in the cluster of their own kind (out of {texts})", color=INK_SOFT)
-    handles = []
     for family, color in FAMILY_COLORS.items():
+        if not by_family or family not in set(ordered["family"]):
+            continue
         handles.append(plt.Rectangle((0, 0), 1, 1, color=color, label=family))
-    ax.legend(handles=handles, frameon=False, loc="lower right", fontsize=9)
+    if handles:
+        ax.legend(handles=handles, frameon=False, loc="upper left", bbox_to_anchor=(1.01, 1), fontsize=9)
     best = ordered.iloc[-1]
     if title is None:
         title = (f"How well each signal groups the texts by kind. Best: {best['name']} "
                  f"({best['correct']}/{best['texts']})")
     ax.set_title(title, loc="left", fontsize=11, color=INK)
+    clean_axes(ax)
+    fig.tight_layout()
+    return fig
+
+
+def plot_mislabelled(counts, out_of, title=None):
+    """One bar per text: how many of `out_of` classifiers (e.g. signal pairs) gave it the wrong kind; the most
+    missed on top. Colour = the text's real kind (from its name)."""
+    ordered = sorted(counts.items(), key=lambda item: item[1])
+    fig, ax = plt.subplots(figsize=(9, 0.3 * len(ordered) + 1.6))
+    for row, (name, count) in enumerate(ordered):
+        ax.barh(row, count, height=0.65, color=KIND_COLORS[name.split("_")[0]])
+        ax.text(count + 0.4, row, str(count), va="center", fontsize=8.5, color=INK)
+    ax.set_yticks(range(len(ordered)), [short_name(name) for name, _count in ordered], fontsize=9)
+    ax.set_xlim(0, out_of + 3)
+    ax.set_xlabel(f"classifiers that gave the text the wrong kind (out of {out_of})", color=INK_SOFT)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=color, label=kind) for kind, color in KIND_COLORS.items()]
+    ax.legend(handles=handles, title="real kind", frameon=False, loc="lower right", fontsize=9)
+    ax.set_title(title or "Which texts get the wrong kind", loc="left", fontsize=11, color=INK)
     clean_axes(ax)
     fig.tight_layout()
     return fig

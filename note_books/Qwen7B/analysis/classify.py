@@ -15,13 +15,24 @@ import pandas as pd
 from tslearn.metrics import cdist_dtw
 from tslearn.utils import to_time_series_dataset
 
-from analysis.cluster import dtw_radius
+from src.tools.cluster import dtw_radius
 
 
 def dtw_to_references(curves, reference_curves):
     """curves x references table of DTW distances (the shift limit comes from the reference curves)."""
     return cdist_dtw(to_time_series_dataset(curves), to_time_series_dataset(reference_curves),
                      global_constraint="sakoe_chiba", sakoe_chiba_radius=dtw_radius(reference_curves))
+
+
+def saved_dtw_table(path, curves, names, reference_curves, reference_names):
+    """The names x reference_names DTW table: read from `path` if it was saved before (the curves are then not
+    needed), else computed with dtw_to_references and saved there with its row and column names."""
+    if path.exists():
+        return pd.read_csv(path, index_col=0).loc[names, reference_names].to_numpy()
+    table = dtw_to_references(curves, reference_curves)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(table, index=names, columns=reference_names).to_csv(path)
+    return table
 
 
 def nearest_neighbour(table, reference_kinds):

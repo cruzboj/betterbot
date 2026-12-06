@@ -7,6 +7,8 @@ def test_word_edits_finds_each_swapped_word_with_its_place_in_both_texts():
     edited = "Saturn is the sixth planet from the hospital, and is the second largest planet."
     edits = word_edits(ORIGINAL, edited)
     assert edits == [{"char original": ORIGINAL.index("Sun"), "char edited": edited.index("hospital"),
+                      "end original": ORIGINAL.index("Sun") + len("Sun,"),
+                      "end edited": edited.index("hospital") + len("hospital,"),
                       "was": "Sun,", "now": "hospital,"}]
 
 

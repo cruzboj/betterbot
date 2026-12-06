@@ -1,6 +1,6 @@
 import pytest
 
-from analysis.generate import request_text
+from src.tools.generate import request_text
 
 
 def test_creative_request_is_a_story():
@@ -58,7 +58,7 @@ class _FakeDecodingTokenizer(_FakeTokenizer):
 
 
 def test_streaming_story_prints_the_text_while_writing_and_returns_the_same_ids(capsys):
-    from analysis.generate import write_story, write_story_streaming
+    from src.tools.generate import write_story, write_story_streaming
     ids = write_story_streaming(_FakeStreamingModel(), _FakeDecodingTokenizer(), "x", temperature=0.5, seed=0,
                                 max_new_tokens=3)
     assert ids == write_story(_FakeModel(), _FakeDecodingTokenizer(), "x", temperature=0.5, seed=0, max_new_tokens=3)
@@ -67,7 +67,7 @@ def test_streaming_story_prints_the_text_while_writing_and_returns_the_same_ids(
 
 
 def test_streaming_story_prints_the_given_start_before_continuing(capsys):
-    from analysis.generate import write_story_streaming
+    from src.tools.generate import write_story_streaming
     ids = write_story_streaming(_FakeStreamingModel(), _FakeDecodingTokenizer(), "x", temperature=0.5, seed=0,
                                 story_start_ids=[3, 3], max_new_tokens=2)
     assert ids == [3, 3, 5, 5]
@@ -75,7 +75,7 @@ def test_streaming_story_prints_the_given_start_before_continuing(capsys):
 
 
 def test_burst_story_is_cool_then_hot_then_cool_again():
-    from analysis.generate import burst_story
+    from src.tools.generate import burst_story
     cool_ids = [1] * 20
     ids, burst = burst_story(_FakeModel(), _FakeTokenizer(), "x", cool_ids, seed=0, burst_start=5, burst_tokens=4,
                              cool_temperature=0.7, hot_temperature=2.2)

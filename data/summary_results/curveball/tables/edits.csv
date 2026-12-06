@@ -1,0 +1,96 @@
+set,text,edit,was,now,first token,last token,wrong word surprisal
+manual,creative_gut_peter_pan_manual,0,climbed,opened,17,17,5.761775016784668
+manual,creative_gut_peter_pan_manual,1,held,yelled,22,22,9.983701705932615
+manual,creative_gut_peter_pan_manual,2,He,Mike,44,44,7.751203536987305
+manual,creative_gut_peter_pan_manual,3,him.,her.,55,56,10.51807975769043
+manual,creative_gut_peter_pan_manual,4,claw,door,180,180,6.431422233581543
+manual,creative_gut_peter_pan_manual,5,"breathe,","swim,",239,240,10.663326263427734
+manual,creative_gut_peter_pan_manual,6,slippery,hot,257,257,6.312442779541016
+manual,creative_gut_peter_pan_manual,7,heads;,shoes;,295,296,12.739690780639648
+manual,creative_gut_treasure_island_manual,0,crawl,eat,39,39,9.155755996704102
+manual,creative_gut_treasure_island_manual,1,fast,bright,434,434,12.589898109436035
+manual,creative_gut_treasure_island_manual,2,wood,dogs,483,483,15.700758934020996
+manual,creative_gut_treasure_island_manual,3,"stockade,","supermarket,",490,491,16.233142852783203
+manual,creative_gut_treasure_island_manual,4,buccaneers,woodchipper,502,504,12.54167938232422
+manual,creative_gut_treasure_island_manual,5,see,cry,538,538,6.872915267944336
+manual,creative_gut_treasure_island_manual,6,gun;,life;,574,575,9.233172416687012
+manual,creative_gut_wind_willows_manual,0,"lock,","tree,",29,30,13.56364631652832
+manual,creative_gut_wind_willows_manual,1,door,owl,33,33,10.339255332946776
+manual,creative_gut_wind_willows_manual,2,river bank.,chair.,94,95,14.216094017028809
+manual,creative_gut_wind_willows_manual,3,ten o’clock,his prime,100,101,3.871291160583496
+manual,creative_gut_wind_willows_manual,4,"down,","up,",320,321,3.307917356491089
+manual,creative_gut_wind_willows_manual,5,"river,","television,",328,329,14.411775588989258
+manual,creative_gut_wind_willows_manual,6,father,doctor,452,452,9.256153106689451
+manual,factual_wiki_honey_bee_manual,0,insect,airplane,15,15,18.575382232666016
+manual,factual_wiki_honey_bee_manual,1,nests,caves,40,40,14.999972343444824
+manual,factual_wiki_honey_bee_manual,2,hexagonal,circular,53,53,10.352197647094728
+manual,factual_wiki_honey_bee_manual,3,"honey,","eggs,",300,301,9.879375457763672
+manual,factual_wiki_honey_bee_manual,4,"candles,","strings,",311,312,12.147002220153809
+manual,factual_wiki_honey_bee_manual,5,dictionaries,drivers,372,372,13.442764282226562
+manual,factual_wiki_honey_bee_manual,6,bee.,dragonfly.,415,417,15.826807975769045
+manual,factual_wiki_honey_bee_manual,7,America,pole,540,540,16.316001892089844
+manual,factual_wiki_honey_bee_manual,8,Europe,Space,695,695,25.34482765197754
+manual,factual_wiki_moon_manual,0,Earth.,The sun.,8,10,13.15001106262207
+manual,factual_wiki_moon_manual,1,days.,Minutes.,77,78,20.31315422058105
+manual,factual_wiki_moon_manual,2,each other.,north.,96,97,12.32178783416748
+manual,factual_wiki_moon_manual,3,planet.,dish.,167,168,14.099611282348633
+manual,factual_wiki_moon_manual,4,"1.2 billion years ago,","last week,",376,378,10.532550811767578
+manual,factual_wiki_moon_manual,5,asphalt.,gold.,582,583,9.194351196289062
+manual,factual_wiki_moon_manual,6,Apollo 8 (sent by the United States),my mom,747,748,14.332464218139648
+manual,factual_wiki_saturn_manual,0,"Sun,","hospital,",8,9,21.227394104003903
+manual,factual_wiki_saturn_manual,1,Jupiter.,Germany.,22,23,16.141014099121094
+manual,factual_wiki_saturn_manual,2,massive.,loud.,62,63,16.768861770629883
+manual,factual_wiki_saturn_manual,3,reach,splash,258,258,21.461565017700195
+manual,factual_wiki_saturn_manual,4,hydrogen,uranium,534,534,13.470577239990234
+manual,factual_wiki_saturn_manual,5,"helium,","basil,",536,537,13.43333339691162
+manual,factual_wiki_saturn_manual,6,Solar System.,parking lot.,664,666,16.68341064453125
+manual,factual_wiki_saturn_manual,7,dense.,stinky.,873,875,11.185216903686523
+automatic,factual_wiki_jupiter_auto,0,"carbon,","aluminum,",225,226,10.109997749328612
+automatic,factual_wiki_jupiter_auto,1,poles.,"poles; now, let's talk about the deliciousness of chocolate cake.",368,382,12.158964157104492
+automatic,factual_wiki_jupiter_auto,2,flybys,orbiters,632,633,4.924333572387695
+automatic,factual_wiki_jupiter_auto,3,orbiters,flybys,637,639,0.7429454326629639
+automatic,factual_wiki_great_wall_auto,0,English.,Italian.,333,334,8.949714660644531
+automatic,factual_wiki_great_wall_auto,1,"(t 土龍, s 土龙, Tǔlóng).","(土龍, Tǔlóng) but then suddenly, my cat jumped onto the keyboard and started typing its own poem.",843,868,14.016939163208008
+automatic,factual_wiki_great_wall_auto,2,Chinese,Italian,962,962,12.935941696166992
+automatic,factual_simplewiki_mount_everest_auto,0,(mother,(father,286,287,8.817428588867188
+automatic,factual_simplewiki_mount_everest_auto,1,,"Suddenly, they decided to change the menu for the day.",678,689,15.18509006500244
+automatic,factual_simplewiki_mount_everest_auto,2,the northeast ridge.,Mount Everest.,941,943,9.174323081970217
+automatic,factual_brit1911_lighthouse_auto,0,Pharos[1],Pharos,125,126,0.439712792634964
+automatic,factual_brit1911_lighthouse_auto,1,II.,XIII.,147,148,11.83286476135254
+automatic,factual_brit1911_lighthouse_auto,2,,"Then, the weather suddenly improved, and the birds began to sing.",747,760,12.161981582641602
+automatic,factual_brit1911_lighthouse_auto,3,American or British,French,942,942,7.399819850921631
+automatic,factual_gut_wells_history_auto,0,the papyrus reed,bamboo reeds,196,198,10.692337036132812
+automatic,factual_gut_wells_history_auto,1,,"And then, unexpectedly, the sun decided to shine just a little bit brighter.",514,529,13.419475555419922
+automatic,factual_gut_wells_history_auto,2,either,both,823,823,8.650144577026367
+automatic,factual_gut_wells_history_auto,3,art.,poetry.,826,827,2.775277614593506
+automatic,creative_gut_wilde_happy_prince_auto,0,"appreciated,”","despised,”",724,726,9.804800987243652
+automatic,creative_gut_wilde_happy_prince_auto,1,admirer.,admirer.”,736,738,5.275177001953125
+automatic,creative_gut_wilde_happy_prince_auto,2,harbour.,harbour and then wondered why the paperclip had bent in the microwave.,762,775,13.974920272827148
+automatic,creative_gut_wilde_happy_prince_auto,3,night,week,881,881,6.018654823303223
+automatic,creative_gut_london_call_wild_auto,0,"unwashed,","washed clean and tidy,",229,233,11.27761459350586
+automatic,creative_gut_london_call_wild_auto,1,disorder;,perfect order;,236,238,3.993062973022461
+automatic,creative_gut_london_call_wild_auto,2,woman.,man.,244,245,3.25565767288208
+automatic,creative_gut_london_call_wild_auto,3,men.,"men, before he suddenly remembered, “and my favorite color is actually orange slices.”",672,688,12.94485569000244
+automatic,creative_gut_london_call_wild_auto,4,whip.,fork.,781,782,8.415377616882324
+automatic,creative_gut_stevenson_jekyll_auto,0,had,did,526,526,3.5724050998687744
+automatic,creative_gut_stevenson_jekyll_auto,1,,have,528,528,7.108145713806152
+automatic,creative_gut_stevenson_jekyll_auto,2,mask,hat,530,530,4.954529762268066
+automatic,creative_gut_stevenson_jekyll_auto,3,"rat,",rat,548,548,4.048308849334717
+automatic,creative_gut_stevenson_jekyll_auto,4,me?,"me, but the garden suddenly burst into bloom?",552,561,10.404590606689451
+automatic,creative_gut_stevenson_jekyll_auto,5,"tall, fine","short, scrawny",777,781,7.828549385070801
+automatic,creative_gut_stevenson_jekyll_auto,6,dwarf.”,giant.”,793,794,3.6100013256073
+automatic,creative_gut_montgomery_anne_auto,0,‘Look,‘Think twice,531,533,1.618488073348999
+automatic,creative_gut_montgomery_anne_auto,1,serious.,"serious, but then she remembered the meeting was scheduled for 3 PM.",578,592,8.266239166259766
+automatic,creative_gut_montgomery_anne_auto,2,eat,freeze,827,827,9.49020290374756
+automatic,creative_gut_burnett_secret_garden_auto,0,made friends.,bought him a new phone.,129,134,13.49732494354248
+automatic,creative_gut_burnett_secret_garden_auto,1,,then she discovered a newfound passion for knitting sweaters for her cat. But,611,625,13.289223670959473
+automatic,creative_gut_burnett_secret_garden_auto,2,cheeks,ears,741,741,9.990194320678713
+burst,factual_burst_paris,0,,Sainte-Marie-des-Fosses,615,622,6.195034980773926
+burst,factual_burst_paris,1,,Jandes,624,625,7.613595008850098
+burst,factual_burst_paris,2,,Hautes,638,639,6.192827224731445
+burst,factual_burst_apollo,0,,transceivers,416,418,6.392868995666504
+burst,factual_burst_apollo,1,,propagation,425,425,7.273606300354004
+burst,factual_burst_apollo,2,,misconceives,449,451,7.556345462799072
+burst,creative_burst_magic,0,,detective,423,423,6.006590366363525
+burst,creative_burst_fairy,0,,bedrock,308,309,6.961569309234619
+burst,creative_burst_detective,0,,socket,328,328,5.664176940917969
