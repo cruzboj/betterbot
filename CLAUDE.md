@@ -29,6 +29,8 @@ between curves (rows = texts, columns = reference texts).
 ### 2. Measurements: the curves of a text
 1. `word_tables, token_tables = signals.load_tables(names, MODEL_NAME, words_dir, tokens_dir)`:
    reads the CSVs and adds the guess-meaning columns (GloVe, LCA, embedding distances) to each word table.
+   The result is saved in `words_dir/data_embeddings/` and read from there next time (under a second instead of
+   minutes); delete that folder after changing how the guess signals are computed.
 2. `curves = signals.curves_of(signals.signal_by_key(key), names, word_tables, token_tables)`: one curve per
    name (a word signal reads the word table, a token signal the token table).
 3. Text names and kinds: `signals.dataset_names()` (the 60 human references), `signals.kinds_of(names)`.
@@ -44,8 +46,9 @@ between curves (rows = texts, columns = reference texts).
 ### 4. DTW distance tables (one signal)
 - `dtw.dtw_to_references(curves, reference_curves, DTW_WINDOW_SHARE)`: computes the table.
 - `dtw.saved_dtw_table(path, curves, names, reference_curves, reference_names, window_share=DTW_WINDOW_SHARE)`:
-  reads `path` if it exists, otherwise computes and saves it. A saved table is not recomputed when the curves change:
-  delete the file to rebuild it.
+  reads `path` if it exists, otherwise computes and saves it. Leave out `reference_curves, reference_names` to compare
+  the texts with each other (references vs references): `saved_dtw_table(path, curves, names, window_share=...)`.
+  A saved table is not recomputed when the curves change: delete the file to rebuild it.
 - `dtw.window_radius(reference_curves, DTW_WINDOW_SHARE)`: the DTW window in points.
 
 ### 5. Pair results (two signals together)

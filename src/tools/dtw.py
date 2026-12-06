@@ -20,10 +20,13 @@ def dtw_to_references(curves, reference_curves, window_share):
                      sakoe_chiba_radius=window_radius(reference_curves, window_share))
 
 
-def saved_dtw_table(path, curves, names, reference_curves, reference_names, window_share=None):
+def saved_dtw_table(path, curves, names, reference_curves=None, reference_names=None, window_share=None):
     """The names x reference_names DTW table: read from `path` if it was saved before (the curves are then not
     needed), else computed with dtw_to_references and saved there with its row and column names.
+    Without reference_names (and reference_curves) the texts are compared with each other: a square table.
     shortcut: the file is found by its name only, so delete it after changing a signal or rereading a text."""
+    if reference_names is None:
+        reference_curves, reference_names = curves, names
     if path.exists():
         return pd.read_csv(path, index_col=0).loc[names, reference_names].to_numpy()
     if window_share is None:
