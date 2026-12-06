@@ -1,0 +1,78 @@
+# Working rules for agents in this repo
+
+## Tools are modular
+- Code lives in `src/tools/`; notebooks only run tools and show results.
+- Every tool stands on its own: it does not import another tool, the notebooks' `analysis/` code or `config/`.
+  It takes everything it needs as arguments (tables, arrays, paths, settings) and returns plain results.
+- Tools are not built on top of each other. A notebook combines them: it reads the settings from `config/`,
+  calls one tool, passes the result to the next.
+- Every tool has its own tests in `note_books/Qwen7B/tests/`.
+
+## How to use the tools (recipes)
+Each step below is one tool call; the notebook passes the result on. Settings come from `config/qwen_config.py`
+(`MODEL_NAME`, `LOAD_IN_4BIT`, `GUESSES_PER_WORD`, `WHOLE_WORD_GUESSES`, `DTW_WINDOW_SHARE`) and paths from
+`config/paths.py`. Working examples: notebook 11 (build and save the classifier) and 12 (classify one new text).
+
+Words: a **word table** has one row per measured noun/verb of a text, a **token table** one row per token.
+A **signal** is one column of those tables (`src.tools.signals.SIGNALS`, looked up with `signal_by_key(key)`).
+A **curve** is one signal's values over a text in reading order. A **distance table** holds DTW distances
+between curves (rows = texts, columns = reference texts).
+
+### 1. Read a new text (GPU): its word and token tables
+1. Put the text in `NEW_TEXTS_DIR / "<name>.txt"`.
+2. `tokenizer, model = src.load_model.load_model(MODEL_NAME, load_in_4bit=LOAD_IN_4BIT)`
+3. `meter = lca_core.LCAMeter(model=model, tokenizer=tokenizer)`
+4. `words = meter.run(text, k=GUESSES_PER_WORD, complete_words=WHOLE_WORD_GUESSES)` → the word table;
+   `meter.last_tokens` → the token table. Save them as `NEW_WORDS_DIR / "<name>.csv"` and `NEW_TOKENS_DIR / "<name>.csv"`.
+   Read every text with these same settings, or its curves can't be compared with the references.
+
+### 2. Measurements: the curves of a text
+1. `word_tables, token_tables = signals.load_tables(names, MODEL_NAME, words_dir, tokens_dir)`:
+   reads the CSVs and adds the guess-meaning columns (GloVe, LCA, embedding distances) to each word table.
+2. `curves = signals.curves_of(signals.signal_by_key(key), names, word_tables, token_tables)`: one curve per
+   name (a word signal reads the word table, a token signal the token table).
+3. Text names and kinds: `signals.dataset_names()` (the 60 human references), `signals.kinds_of(names)`.
+
+### 3. Classify a new text with the saved classifier (no references needed)
+1. `classifier = classifier.load_classifier(CLASSIFIER_PATH)`
+2. Build `{key: curve}` for each key in `classifier["signals"]` (step 2).
+3. `result = classifier.classify(classifier, curves)` → `{"to factual medoid", "to creative medoid", "label"}`.
+4. Creativity score: `creativity.creativity_ratio(result["to factual medoid"], result["to creative medoid"])`
+   (0 = factual medoid, 1 = creative medoid, 0.5 = where the label flips); on the human texts' scale:
+   `creativity.stretch([ratio], classifier["human ratios"])[0]`.
+
+### 4. DTW distance tables (one signal)
+- `dtw.dtw_to_references(curves, reference_curves, DTW_WINDOW_SHARE)`: computes the table.
+- `dtw.saved_dtw_table(path, curves, names, reference_curves, reference_names, window_share=DTW_WINDOW_SHARE)`:
+  reads `path` if it exists, otherwise computes and saves it. A saved table is not recomputed when the curves change:
+  delete the file to rebuild it.
+- `dtw.window_radius(reference_curves, DTW_WINDOW_SHARE)`: the DTW window in points.
+
+### 5. Pair results (two signals together)
+1. A distance table per signal (step 4), references vs references.
+2. `typical = pairs.typical_distance(table)` for each signal (the median distance between two different texts).
+3. `pair = pairs.pair_table(table_a, table_b, typical_a, typical_b)`: both in units of their typical distance, added.
+   For new texts use their tables vs the references, divided by the **references'** typical distances.
+4. Labels:
+   - `medoid.kind_medoids(pair, kinds)` → `{"factual": row, "creative": row}`, the centre text of each kind;
+   - `medoid.medoid_leave_one_out(pair, kinds)` → each reference text's label, found without it;
+   - `medoid.medoid_labels(new_vs_references, pair, kinds)` → the new texts' labels.
+5. Per-text result row: `classifier.text_result(name, kind, row, medoids)`.
+6. Creativity score of a row of the pair table: `creativity.text_score(row, medoids)`.
+- Both signals in one DTW instead of added tables: `pairs.percentile_range(curves)` per signal, then
+  `pairs.two_signal_curve(word_table, column_a, column_b, range_a, range_b)` per text (notebook 08, part 2).
+
+### 6. Build and save a classifier (notebook 11)
+Pair tables (step 5) → `kind_medoids` → a dict `{"signals", "typical", "radius" (window_radius per signal),
+"medoids" (names), "medoid curves" {kind: {signal: curve}}, "human ratios"}` →
+`classifier.save_classifier(classifier, CLASSIFIER_PATH)`.
+
+### 7. Pictures
+- Map of the texts: `cluster.text_map(pair, dimensions=2 or 3)` → coordinates, `cluster.map_fit(pair, coordinates)`,
+  then `classifier.plot_classifier_map(...)` or `plot_classifier_map_3d(...)`.
+- Score figures: `creativity_figures.plot_human_scores(scores)`, `plot_hallucinated_scores(by_name, versions)`.
+- Unsupervised grouping (no labels): `labels, centres, table = cluster.cluster(curves)` (k-medoids, k = 2), then `cluster.score(names, kinds, labels)`.
+
+### Not modular yet
+`signals.py` (imports `embeddings`, `wordnet` and `config`), `cluster.py` and `generate.py` (import `config`) still
+break the rule above. Don't copy that pattern into new tools.
