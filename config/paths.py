@@ -12,6 +12,7 @@ HALLUCINATED_DIR = TEXT_INPUTS_DIR / "hallucinated"
 BURST_TEXTS_DIR = HALLUCINATED_DIR / "burst"                                # clean + burst texts, bursts.csv
 MANUAL_TEXTS_DIR = HALLUCINATED_DIR / "manual_hallucinations"               # {name}_manual.txt + original/
 AUTOMATIC_TEXTS_DIR = HALLUCINATED_DIR / "automatic"                        # automatic hallucinations
+NEW_TEXTS_DIR = TEXT_INPUTS_DIR / "new"                                     # texts to label with the saved classifier
 
 # ---- what the model measured, per text: data/prob_results/<run>/{words,tokens}/<text>.csv ----
 PROB_RESULTS_DIR = DATA_DIR / "prob_results"
@@ -27,6 +28,9 @@ MANUAL_TOKENS_DIR = PROB_RUN_MANUAL_DIR / "tokens"
 PROB_RUN_AUTOMATIC_DIR = PROB_RESULTS_DIR / "run_automatic"                 # the automatic texts and their originals
 AUTOMATIC_WORDS_DIR = PROB_RUN_AUTOMATIC_DIR / "words"
 AUTOMATIC_TOKENS_DIR = PROB_RUN_AUTOMATIC_DIR / "tokens"
+PROB_RUN_NEW_DIR = PROB_RESULTS_DIR / "run_new"                             # the new texts (notebook 12)
+NEW_WORDS_DIR = PROB_RUN_NEW_DIR / "words"
+NEW_TOKENS_DIR = PROB_RUN_NEW_DIR / "tokens"
 
 # ---- tables made from those results: data/summary_results/<subject>/ ----
 SUMMARY_RESULTS_DIR = DATA_DIR / "summary_results"
@@ -38,6 +42,8 @@ MANUAL_TABLES_DIR = SUMMARY_RESULTS_DIR / "manual" / "tables"               # no
 MEDOID_TABLES_DIR = SUMMARY_RESULTS_DIR / "medoid" / "tables"               # notebook 07
 SCORE_TABLES_DIR = SUMMARY_RESULTS_DIR / "score" / "tables"                 # notebook 10
 DTW_TABLES_DIR = SUMMARY_RESULTS_DIR / "dtw"                                # DTW distance tables, saved once and reused
+CLASSIFIERS_DIR = SUMMARY_RESULTS_DIR / "classifier"                       # the saved classifiers (notebook 11)
+CLASSIFIER_PATHS = [CLASSIFIERS_DIR / f"top{rank}.json" for rank in (1, 2, 3)]   # one per pair of TOP_PAIRS, in order
 
 # ---- figures: figures/<subject>/ ----
 SIGNALS_FIGURES_DIR = FIGURES_DIR / "signals"                               # notebook 02

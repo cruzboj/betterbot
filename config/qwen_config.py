@@ -30,6 +30,11 @@ LIKELY_SHARE_SWEEP = [0.05, 0.10, 0.20]     # shares tried for the sweep signals
 DTW_WINDOW_SHARE = 0.10         # DTW may shift a curve by at most 10% of the median curve length
 MAPS_TO_DRAW = 10               # text maps are drawn for the signals that cluster best
 RANDOM_SEED = 0                 # only for the layout of the text map
+# the 3 best signal pairs for the nearest-medoid classifier, by leave-one-out on the 60 human texts (ties broken by
+# the fresh texts): notebook 13, data/summary_results/medoid/tables/checks_candidates.csv
+TOP_PAIRS = [("lca_likely_top3_5pct", "glove_likely_top3_20pct"),     # 53/60, fresh 12/16
+             ("glove_top3", "max_prob_per_token"),                    # 52/60, fresh 16/16
+             ("glove_top5", "glove_likely_top3_10pct")]               # 51/60, fresh 14/16
 
 # ------------------------------------------------------------------------------------------
 # hallucination burst (notebook 03): clean texts Qwen writes, and copies with one hot stretch

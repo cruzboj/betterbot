@@ -51,15 +51,10 @@ def write_blind_ranking(texts, folder, key_path, seed=7):
                       "your rank (1 = most factual)": ""}).to_csv(ranking, index=False)
 
 
-def stretch(values, human_values):
-    """Rescale each side of the split separately: 0.5 (as close to both medoids, where the classifier's label flips)
-    stays 0.5, the lowest human-text score becomes 0 and the highest 1 (values beyond them are kept at 0 or 1).
-    The order of the texts does not change."""
-    low, high = min(human_values), max(human_values)
-    stretched = []
-    for v in values:
-        if v <= 0.5:
-            stretched.append(float(np.clip(0.5 * (v - low) / (0.5 - low), 0., 0.5)))
-        else:
-            stretched.append(float(np.clip(0.5 + 0.5 * (v - 0.5) / (high - 0.5), 0.5, 1.)))
-    return stretched
+def score_100(values, human_values):
+    """The creativity score on 0-100: 50 = as close to both medoids (where the classifier's label flips), and the
+    human text farthest from 50 lands on 0 (if factual-side) or 100 (if creative-side). One straight scale, the same
+    on both sides, so a change of 5 points means the same anywhere. New texts beyond the human ones go below 0 or
+    above 100 (not clipped)."""
+    reach = max(abs(h - 0.5) for h in human_values)
+    return [float(50 + 50 * (v - 0.5) / reach) for v in values]

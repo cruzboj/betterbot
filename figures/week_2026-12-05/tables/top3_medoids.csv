@@ -1,0 +1,4 @@
+classifier,signal a,signal b,factual medoid,creative medoid,typical distance a,typical distance b,references right,fresh right
+1,lca_likely_top3_5pct,glove_likely_top3_20pct,factual_gov_nasa_sun,creative_gut_oz,24.859605789312106,2.6318385049939415,53/60,12/16
+2,glove_top3,max_prob_per_token,factual_wiki_wordnet,creative_gut_sherlock,1.42512281579573,5.0955174188840795,52/60,16/16
+3,glove_top5,glove_likely_top3_10pct,factual_gov_nasa_sun,creative_gut_oz,1.1640203866893286,2.7124122004791484,51/60,14/16
