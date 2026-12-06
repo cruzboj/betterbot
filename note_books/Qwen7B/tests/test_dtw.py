@@ -28,3 +28,11 @@ def test_saved_dtw_table_is_computed_once_then_read_back_in_the_order_asked(tmp_
 def test_saved_dtw_table_needs_the_window_share_when_it_has_to_compute(tmp_path):
     with pytest.raises(ValueError):
         saved_dtw_table(tmp_path / "missing.csv", [WAVE], ["a"], [WAVE], ["a"])
+
+
+def test_saved_dtw_table_without_references_compares_the_texts_with_each_other(tmp_path):
+    curves = [np.array([0., 1., 2.]), np.array([5., 5., 5., 5.])]
+    square = saved_dtw_table(tmp_path / "square.csv", curves, ["a", "b"], window_share=0.1)
+    assert square.shape == (2, 2) and square[0, 0] == pytest.approx(0) and square[0, 1] > 0
+    again = saved_dtw_table(tmp_path / "square.csv", None, ["b", "a"])
+    assert np.allclose(again, square[::-1, ::-1])

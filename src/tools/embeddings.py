@@ -7,6 +7,18 @@ import numpy as np
 import torch
 
 
+def cached_file(repo, file_name):
+    """Path of a Hugging Face file: the copy already in the local cache if there is one (no contact with the Hub,
+    so it also works offline), otherwise downloaded once into the cache."""
+    import huggingface_hub
+    from huggingface_hub.errors import LocalEntryNotFoundError
+
+    try:
+        return huggingface_hub.hf_hub_download(repo, file_name, local_files_only=True)
+    except LocalEntryNotFoundError:
+        return huggingface_hub.hf_hub_download(repo, file_name)
+
+
 def get_bert_vec(text, bert_tokenizer, bert_model):
     inputs = bert_tokenizer(
         text, return_tensors="pt", truncation=True, max_length=512
@@ -57,17 +69,14 @@ def load_token_embeddings(model_name, center=True):
     (no full model load, works offline). Rows are unit length; with center=True the mean vector is
     removed first, because LLM embeddings all lean in one shared direction, which makes every pair
     look similar."""
-    from huggingface_hub import hf_hub_download
     from huggingface_hub.utils import EntryNotFoundError
     from safetensors import safe_open
     from transformers import AutoTokenizer
 
     try:
-        path = hf_hub_download(model_name, "model.safetensors")   # small models: one weights file
-    except (EntryNotFoundError, FileNotFoundError, OSError):
         # large models (e.g. Qwen2.5-7B) split the weights over several files; the index says which file
         # holds which tensor, so only the one with the embedding table is opened
-        index_path = hf_hub_download(model_name, "model.safetensors.index.json")
+        index_path = cached_file(model_name, "model.safetensors.index.json")
         with open(index_path, encoding="utf-8") as f:
             file_of_tensor = json.load(f)["weight_map"]
         shard = None
@@ -75,7 +84,9 @@ def load_token_embeddings(model_name, center=True):
             if tensor_name.endswith(_EMBEDDING_KEYS):
                 shard = file_name
                 break
-        path = hf_hub_download(model_name, shard)
+        path = cached_file(model_name, shard)
+    except (EntryNotFoundError, FileNotFoundError, OSError):
+        path = cached_file(model_name, "model.safetensors")   # small models: one weights file, no index
     with safe_open(path, "pt") as weights:
         embedding_key = None
         for key in weights.keys():
@@ -87,7 +98,11 @@ def load_token_embeddings(model_name, center=True):
         mean_vector = E.mean(dim=0)
         E = E - mean_vector
     E = _unit_rows(E)
-    return AutoTokenizer.from_pretrained(model_name), E
+    try:
+        tokenizer = AutoTokenizer.from_pretrained(model_name, local_files_only=True)
+    except OSError:
+        tokenizer = AutoTokenizer.from_pretrained(model_name)
+    return tokenizer, E
 
 
 def word_vector(word, tok, E):
@@ -119,13 +134,12 @@ GLOVE_REPO = "sentence-transformers/average_word_embeddings_glove.6B.300d"
 def load_glove():
     """(index, E): GloVe 6B 300-d word vectors (400k lowercase words, trained on Wikipedia + news).
     index maps word -> row of E; rows are unit length. First call downloads ~485 MB into the HF cache."""
-    from huggingface_hub import hf_hub_download
     from safetensors import safe_open
 
-    vocab_path = hf_hub_download(GLOVE_REPO, "0_WordEmbeddings/whitespacetokenizer_config.json")
+    vocab_path = cached_file(GLOVE_REPO, "0_WordEmbeddings/whitespacetokenizer_config.json")
     with open(vocab_path, encoding="utf-8") as f:
         vocab = json.load(f)["vocab"]       # sorted from most to least common word
-    weights_path = hf_hub_download(GLOVE_REPO, "0_WordEmbeddings/model.safetensors")
+    weights_path = cached_file(GLOVE_REPO, "0_WordEmbeddings/model.safetensors")
     with safe_open(weights_path, "pt") as weights:
         E = weights.get_tensor("emb_layer.weight").float()
     E = _unit_rows(E)

@@ -249,14 +249,27 @@ def kinds_of(names):
 
 def load_tables(names, model_name, words_dir=PROB_RUN_WORDS_DIR, tokens_dir=PROB_RUN_TOKENS_DIR):
     """({name: word table with guess signals}, {name: token table}) for the given texts
-    (by default the real texts' run; the hallucinated texts' run is passed in by notebook 04)."""
-    tokenizer, embeddings = load_token_embeddings(model_name)
+    (by default the real texts' run; the hallucinated texts' run is passed in by notebook 04).
+    A word table with its guess signals is saved in words_dir/data_embeddings/ the first time, and read from there
+    after that, unless the text's word table is newer (the model read the text again).
+    shortcut: a change to the guess-signal code is not noticed; delete the data_embeddings folder after one."""
+    saved_dir = words_dir / "data_embeddings"
+    tokenizer, embeddings = None, None                  # loaded only if a text has to be measured
     word_tables = {}
     token_tables = {}
     for name in names:
+        words_path = words_dir / f"{name}.csv"
+        saved_path = saved_dir / f"{name}.csv"
         # converters: keep the word as written, so a real word like "None" or "NA" isn't read as missing
-        word_table = pd.read_csv(words_dir / f"{name}.csv", converters={"word": str})
-        word_tables[name] = add_guess_signals(word_table, tokenizer, embeddings)
+        if saved_path.exists() and saved_path.stat().st_mtime >= words_path.stat().st_mtime:
+            word_tables[name] = pd.read_csv(saved_path, converters={"word": str})
+        else:
+            if tokenizer is None:
+                tokenizer, embeddings = load_token_embeddings(model_name)
+            word_table = pd.read_csv(words_path, converters={"word": str})
+            word_tables[name] = add_guess_signals(word_table, tokenizer, embeddings)
+            saved_dir.mkdir(parents=True, exist_ok=True)
+            word_tables[name].to_csv(saved_path, index=False)
         token_tables[name] = pd.read_csv(tokens_dir / f"{name}.csv")
     return word_tables, token_tables
 
