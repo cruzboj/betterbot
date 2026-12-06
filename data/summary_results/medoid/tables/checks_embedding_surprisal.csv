@@ -1,0 +1,4 @@
+pair,added: leave-one-out,added: fresh,2D curve: leave-one-out,2D curve: fresh
+emb_top1 + surprisal_per_word,49/60,11/16,50/60,11/16
+emb_likely + surprisal_per_word,49/60,14/16,45/60,12/16
+emb_top5 + surprisal_per_word,30/60,8/16,36/60,7/16

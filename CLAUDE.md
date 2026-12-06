@@ -10,8 +10,8 @@
 
 ## How to use the tools (recipes)
 Each step below is one tool call; the notebook passes the result on. Settings come from `config/qwen_config.py`
-(`MODEL_NAME`, `LOAD_IN_4BIT`, `GUESSES_PER_WORD`, `WHOLE_WORD_GUESSES`, `DTW_WINDOW_SHARE`) and paths from
-`config/paths.py`. Working examples: notebook 11 (build and save the classifier) and 12 (classify one new text).
+(`MODEL_NAME`, `LOAD_IN_4BIT`, `GUESSES_PER_WORD`, `WHOLE_WORD_GUESSES`, `DTW_WINDOW_SHARE`, `TOP_PAIRS`) and paths from
+`config/paths.py`. Working example: `note_books/Qwen7B/07_factual_or_creative.ipynb` (section 3 builds and saves the top 3 classifiers, section 5 classifies one new text).
 
 Words: a **word table** has one row per measured noun/verb of a text, a **token table** one row per token.
 A **signal** is one column of those tables (`src.tools.signals.SIGNALS`, looked up with `signal_by_key(key)`).
@@ -36,12 +36,12 @@ between curves (rows = texts, columns = reference texts).
 3. Text names and kinds: `signals.dataset_names()` (the 60 human references), `signals.kinds_of(names)`.
 
 ### 3. Classify a new text with the saved classifier (no references needed)
-1. `classifier = classifier.load_classifier(CLASSIFIER_PATH)`
+1. `classifier = classifier.load_classifier(path)` for each path in `CLASSIFIER_PATHS` (top 1-3, one per pair of `TOP_PAIRS`)
 2. Build `{key: curve}` for each key in `classifier["signals"]` (step 2).
 3. `result = classifier.classify(classifier, curves)` → `{"to factual medoid", "to creative medoid", "label"}`.
-4. Creativity score: `creativity.creativity_ratio(result["to factual medoid"], result["to creative medoid"])`
-   (0 = factual medoid, 1 = creative medoid, 0.5 = where the label flips); on the human texts' scale:
-   `creativity.stretch([ratio], classifier["human ratios"])[0]`.
+4. Creativity score: `ratio = creativity.creativity_ratio(result["to factual medoid"], result["to creative medoid"])`
+   (0.5 = where the label flips), then on 0-100: `creativity.score_100([ratio], classifier["human ratios"])[0]`
+   (50 = the flip, the human text farthest from it at 0 or 100, one straight scale).
 
 ### 4. DTW distance tables (one signal)
 - `dtw.dtw_to_references(curves, reference_curves, DTW_WINDOW_SHARE)`: computes the table.
@@ -63,12 +63,12 @@ between curves (rows = texts, columns = reference texts).
 5. Per-text result row: `classifier.text_result(name, kind, row, medoids)`.
 6. Creativity score of a row of the pair table: `creativity.text_score(row, medoids)`.
 - Both signals in one DTW instead of added tables: `pairs.percentile_range(curves)` per signal, then
-  `pairs.two_signal_curve(word_table, column_a, column_b, range_a, range_b)` per text (notebook 08, part 2).
+  `pairs.two_signal_curve(word_table, column_a, column_b, range_a, range_b)` per text (archived example: `archive/before_trim_2026-12-06/13_honest_checks.ipynb`, section 4).
 
-### 6. Build and save a classifier (notebook 11)
+### 6. Build and save a classifier (notebook 07, section 3)
 Pair tables (step 5) → `kind_medoids` → a dict `{"signals", "typical", "radius" (window_radius per signal),
 "medoids" (names), "medoid curves" {kind: {signal: curve}}, "human ratios"}` →
-`classifier.save_classifier(classifier, CLASSIFIER_PATH)`.
+`classifier.save_classifier(classifier, path)`, once per pair of `TOP_PAIRS` into `CLASSIFIER_PATHS`.
 
 ### 7. Pictures
 - Map of the texts: `cluster.text_map(pair, dimensions=2 or 3)` → coordinates, `cluster.map_fit(pair, coordinates)`,

@@ -33,3 +33,9 @@ optimistic. Use `CONCLUSIONS.md`.
 
 They were replaced by `03_hallucination_burst.ipynb`: a normal text with one short hot stretch.
 `burst_trials/` holds the bursts that stayed correct (40 tokens at 2.2 and at 2.6) and were not used.
+
+## before_trim_2026-12-06/
+Notebooks 07-13 and the week notebook as they were before the meeting of 2026-12-07, with everything that was not
+presented: per-signal leave-one-out, two-signal DTW, the curveball, the fresh-text and blind-ranking sections, the
+honest checks (nested leave-one-out, several medoids per kind, source style, embedding + surprisal as one 2D curve),
+the text maps. What was presented now lives in `note_books/Qwen7B/07_factual_or_creative.ipynb`.

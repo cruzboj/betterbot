@@ -45,8 +45,10 @@ def test_write_blind_ranking_hides_the_names_and_never_overwrites_a_filled_ranki
     assert (folder / "your_ranking.csv").read_text(encoding="utf-8") == "filled in"
 
 
-def test_stretch_keeps_0_5_as_the_split_and_stretches_each_side_to_its_end():
-    from src.tools.creativity import stretch
-    human = [0.46, 0.48, 0.50, 0.51, 0.52]
-    assert stretch(human, human) == pytest.approx([0., 0.25, 0.5, 0.75, 1.])
-    assert stretch([0.40, 0.505, 0.60], human) == pytest.approx([0., 0.625, 1.])   # beyond the human range: 0 or 1
+def test_score_100_puts_the_flip_at_50_and_the_farthest_human_text_at_0_or_100_on_one_scale():
+    from src.tools.creativity import score_100
+    human = [0.46, 0.49, 0.50, 0.52]                       # farthest from 0.5: 0.46, 0.04 away
+    assert score_100(human, human) == pytest.approx([0., 37.5, 50., 75.])
+    # linear: the same change in ratio is the same number of points on both sides of 50
+    assert score_100([0.48, 0.49, 0.51, 0.52], human) == pytest.approx([25., 37.5, 62.5, 75.])
+    assert score_100([0.40], human) == pytest.approx([-75.])  # beyond the human texts: not clipped
