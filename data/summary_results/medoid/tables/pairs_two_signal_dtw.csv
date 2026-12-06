@@ -1,0 +1,11 @@
+name,added: correct,added: fresh right,two-signal DTW: correct,two-signal DTW: fresh right
+"LCA height, likely guesses, at most 3 (5%)  +  GloVe distance, likely guesses, at most 3 (20%)",53,12,39,10
+"GloVe distance, top 3 guesses  +  max probability per token",52,16,50,13
+"GloVe distance, top 5 guesses  +  GloVe distance, likely guesses, at most 3 (10%)",51,14,49,14
+"GloVe distance, top 5 guesses  +  GloVe distance, likely guesses",51,13,45,12
+"Qwen-embedding distance, top 5 guesses  +  GloVe distance, likely guesses, at most 3 (10%)",51,13,48,13
+"GloVe distance, likely guesses (20%)  +  GloVe distance, likely guesses, at most 3 (10%)",51,13,41,10
+"GloVe distance, top 5 guesses  +  GloVe distance, top 1 vs real word, only if likely (20%)",51,12,42,10
+"LCA height, likely guesses (20%)  +  Rényi divergence per word",51,12,47,9
+"GloVe distance, top 1 vs real word, only if likely (5%)  +  max probability per word",51,12,41,10
+"GloVe distance, top 1 vs real word  +  LCA height, likely guesses, at most 3 (10%)",51,11,47,7

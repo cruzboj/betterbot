@@ -10,6 +10,7 @@ from nltk.wsd import lesk
 nltk.download('stopwords', quiet=True)
 nltk.download('wordnet', quiet=True)
 nltk.download("punkt_tab", quiet=True)
+nltk.download("averaged_perceptron_tagger_eng", quiet=True)   # nltk.pos_tag, used by content_words
 
 FILLERS = {
     "also", "being", "however", "thus", "therefore", "would", "could", "should",
@@ -42,6 +43,9 @@ CONTRACTIONS = {
     "theyd", "theyll", "theyre", "theyve", "weve", "youd", "youll", "youre", "youve",
 }
 custom_stopwords = CONTRACTIONS | {"quite", "thereupon"}
+# the small stop list of the LCA measurements (lca_core's STOP): which words are measured and which guesses can be
+# candidates. get_stopwords() below is a bigger list; using it here would change which words get measured.
+STOP = set(stopwords.words("english")) | FILLERS
 
 
 @lru_cache(maxsize=None)
@@ -170,6 +174,7 @@ def senses(word, pos, max_senses=2):
     all_senses = wn.synsets(word, pos=pos)
     return all_senses[:max_senses]
 
+@lru_cache(maxsize=200_000)   # the same synsets come up again and again; remember their ancestors
 def _up_distances(synset):
     """Shortest is-a distance from `synset` to each of its ancestors (incl. itself).
 
@@ -204,3 +209,90 @@ def _up_distances(synset):
 def _parents(synset):
     """The synsets directly above `synset` in WordNet (normal and 'instance of' hypernyms)."""
     return synset.hypernyms() + synset.instance_hypernyms()
+
+def name_of(ancestor):
+    """Printable name of an LCA: the synset's name, or VIRTUAL_ROOT / None unchanged."""
+    if ancestor is None or isinstance(ancestor, str):
+        return ancestor
+    return ancestor.name()
+
+
+# ---- which words are measured, and which model guesses can be candidates (from lca_core) ----
+
+def base_lemma(word, pos):
+    """WordNet lemma, preferring the base form ('hands' -> 'hand', 'saw' -> 'see')."""
+    forms = wn._morphy(word, pos)  # every dictionary form WordNet can map `word` to
+    if not forms:
+        return None
+    # prefer a form that differs from the word itself (the word may be an inflection, e.g. 'saw' -> 'see')
+    other_forms = [form for form in forms if form != word]
+    options = other_forms if other_forms else forms
+    # the shortest option (first one on a tie)
+    shortest = options[0]
+    for form in options[1:]:
+        if len(form) < len(shortest):
+            shortest = form
+    return shortest
+
+
+def _sense_count(word, pos):
+    """How often WordNet's corpus counts used `word` as this part of speech (-1 if not a word of that POS)."""
+    lemma = base_lemma(word, pos)
+    if lemma is None:
+        return -1
+    total = 0
+    for synset in wn.synsets(lemma, pos):
+        for lemma_entry in synset.lemmas():
+            if lemma_entry.name().lower() == lemma:
+                total += lemma_entry.count()
+    return total
+
+
+@lru_cache(maxsize=None)
+def candidate_lemma(word, pos):
+    """Lemma of a guess if `pos` ('n'/'v'/'a') is its dominant usage in WordNet, else None."""
+    lemma = base_lemma(word, POS[pos])
+    if lemma is None:
+        return None
+    if pos == "v" and lemma in AUX_LEMMAS:
+        return None
+
+    count_as_this_pos = _sense_count(word, POS[pos])
+    count_as_other_pos = -1
+    for other_pos in (wn.NOUN, wn.VERB, wn.ADJ, wn.ADV):
+        if other_pos != POS[pos]:
+            count_as_other_pos = max(count_as_other_pos, _sense_count(word, other_pos))
+
+    if count_as_this_pos >= count_as_other_pos:
+        return lemma
+    return None
+
+
+def content_words(text, use_adj=False):
+    """[(char_start, word, pos)] of the measurement points in `text`: nouns and verbs (+ adjectives if
+    use_adj), without proper nouns, stop words (STOP) and auxiliaries (be / have / do)."""
+    points = []
+    search_from = 0
+    for sentence in nltk.sent_tokenize(text):
+        sentence_start = text.find(sentence, search_from)
+        search_from = sentence_start + len(sentence)
+
+        # alphabetic words of the sentence, with their position in the full text
+        positions, words = [], []
+        for match in re.finditer(r"[A-Za-z]+", sentence):
+            positions.append(sentence_start + match.start())
+            words.append(match.group())
+        tags = nltk.pos_tag(words)  # [(word, tag)] in the same order
+
+        for i in range(len(words)):
+            word, tag = words[i], tags[i][1]
+            pos = get_wordnet_pos(tag, use_adj)
+            if pos is None or word.lower() in STOP:
+                continue
+            lemma = base_lemma(word.lower(), POS[pos])
+            if lemma is None:
+                continue
+            if pos == "v" and lemma in AUX_LEMMAS:
+                continue
+            points.append((positions[i], word, pos))
+    return points

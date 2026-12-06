@@ -1,0 +1,49 @@
+signal,name,family,texts,correct,factual right,creative right
+emb_top1,"Qwen-embedding distance, top 1 vs real word",guess meaning,60,50,25,25
+fisher_rao_per_token,Fisher-Rao distance per token,model confidence,60,50,28,22
+surprisal_per_word,surprisal per word,model confidence,60,50,25,25
+glove_top1,"GloVe distance, top 1 vs real word",guess meaning,60,48,22,26
+glove_likely_top3_20pct,"GloVe distance, likely guesses, at most 3 (20%)",guess meaning,60,48,23,25
+glove_likely_top3_10pct,"GloVe distance, likely guesses, at most 3 (10%)",guess meaning,60,48,20,28
+glove_likely,"GloVe distance, likely guesses",guess meaning,60,47,20,27
+emb_likely_top3_20pct,"Qwen-embedding distance, likely guesses, at most 3 (20%)",guess meaning,60,47,22,25
+renyi_per_word,Rényi divergence per word,model confidence,60,47,23,24
+emb_likely_20pct,"Qwen-embedding distance, likely guesses (20%)",guess meaning,60,47,22,25
+lca_likely_top3_20pct,"LCA height, likely guesses, at most 3 (20%)",guess meaning,60,46,25,21
+glove_top3,"GloVe distance, top 3 guesses",guess meaning,60,46,24,22
+lca_likely_20pct,"LCA height, likely guesses (20%)",guess meaning,60,46,25,21
+emb_likely,"Qwen-embedding distance, likely guesses",guess meaning,60,46,19,27
+emb_top5,"Qwen-embedding distance, top 5 guesses",guess meaning,60,46,28,18
+glove_likely_20pct,"GloVe distance, likely guesses (20%)",guess meaning,60,46,19,27
+fisher_rao_per_word,Fisher-Rao distance per word,model confidence,60,46,23,23
+emb_likely_top3_10pct,"Qwen-embedding distance, likely guesses, at most 3 (10%)",guess meaning,60,46,19,27
+glove_likely_5pct,"GloVe distance, likely guesses (5%)",guess meaning,60,44,18,26
+emb_top1_if_likely_5pct,"Qwen-embedding distance, top 1 vs real word, only if likely (5%)",guess meaning,60,44,20,24
+glove_top1_if_likely_20pct,"GloVe distance, top 1 vs real word, only if likely (20%)",guess meaning,60,43,22,21
+entropy_per_word,entropy per word,model confidence,60,43,20,23
+glove_top1_if_likely_5pct,"GloVe distance, top 1 vs real word, only if likely (5%)",guess meaning,60,43,25,18
+entropy_per_token,entropy per token,model confidence,60,42,25,17
+emb_top1_if_likely_10pct,"Qwen-embedding distance, top 1 vs real word, only if likely (10%)",guess meaning,60,42,21,21
+max_prob_per_token,max probability per token,model confidence,60,42,24,18
+lca_top1,"LCA height, top 1 vs real word",guess meaning,60,41,25,16
+self_certainty_per_word,self-certainty per word,model confidence,60,41,24,17
+lca_top1_if_likely_20pct,"LCA height, top 1 vs real word, only if likely (20%)",guess meaning,60,41,22,19
+glove_likely_top3_5pct,"GloVe distance, likely guesses, at most 3 (5%)",guess meaning,60,41,23,18
+emb_likely_5pct,"Qwen-embedding distance, likely guesses (5%)",guess meaning,60,41,18,23
+lca_likely_top3_10pct,"LCA height, likely guesses, at most 3 (10%)",guess meaning,60,40,20,20
+self_certainty_per_token,self-certainty per token,model confidence,60,40,22,18
+emb_top1_if_likely_20pct,"Qwen-embedding distance, top 1 vs real word, only if likely (20%)",guess meaning,60,40,19,21
+emb_likely_top3_5pct,"Qwen-embedding distance, likely guesses, at most 3 (5%)",guess meaning,60,40,18,22
+glove_top1_if_likely_10pct,"GloVe distance, top 1 vs real word, only if likely (10%)",guess meaning,60,40,26,14
+lca_likely_5pct,"LCA height, likely guesses (5%)",guess meaning,60,40,15,25
+lca_top5,"LCA height, top 5 guesses",guess meaning,60,39,24,15
+surprisal_per_token,surprisal per token,model confidence,60,39,14,25
+max_prob_per_word,max probability per word,model confidence,60,39,15,24
+lca_likely,"LCA height, likely guesses",guess meaning,60,38,18,20
+lca_top1_if_likely_10pct,"LCA height, top 1 vs real word, only if likely (10%)",guess meaning,60,38,24,14
+lca_likely_top3_5pct,"LCA height, likely guesses, at most 3 (5%)",guess meaning,60,36,10,26
+glove_top5,"GloVe distance, top 5 guesses",guess meaning,60,33,16,17
+lca_top1_if_likely_5pct,"LCA height, top 1 vs real word, only if likely (5%)",guess meaning,60,33,18,15
+lca_top3,"LCA height, top 3 guesses",guess meaning,60,30,10,20
+renyi_per_token,Rényi divergence per token,model confidence,60,27,7,20
+emb_top3,"Qwen-embedding distance, top 3 guesses",guess meaning,60,26,9,17
