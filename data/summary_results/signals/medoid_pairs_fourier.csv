@@ -1,0 +1,1129 @@
+signal,name,transform,correct,factual right,creative right
+lca_top1 + glove_top5,"LCA height, top 1 vs real word + GloVe distance, top 5 guesses",fourier_transform,55/60,29,26
+lca_top3 + glove_top5,"LCA height, top 3 guesses + GloVe distance, top 5 guesses",fourier_transform,54/60,29,25
+glove_top5 + self_certainty_per_word,"GloVe distance, top 5 guesses + self-certainty per word",fourier_transform,53/60,28,25
+glove_top5 + emb_likely_top3_10pct,"GloVe distance, top 5 guesses + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,53/60,29,24
+glove_top5 + emb_top1_if_likely_5pct,"GloVe distance, top 5 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,53/60,26,27
+glove_top5 + renyi_per_token,"GloVe distance, top 5 guesses + Rényi divergence per token",fourier_transform,53/60,28,25
+glove_top3 + lca_likely_5pct,"GloVe distance, top 3 guesses + LCA height, likely guesses (5%)",fourier_transform,53/60,27,26
+glove_top3 + entropy_per_token,"GloVe distance, top 3 guesses + entropy per token",fourier_transform,53/60,28,25
+glove_top3 + glove_top5,"GloVe distance, top 3 guesses + GloVe distance, top 5 guesses",fourier_transform,53/60,29,24
+glove_top3 + glove_top1_if_likely_5pct,"GloVe distance, top 3 guesses + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,53/60,25,28
+glove_top5 + lca_top1_if_likely_10pct,"GloVe distance, top 5 guesses + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,53/60,26,27
+glove_top3 + max_prob_per_word,"GloVe distance, top 3 guesses + max probability per word",fourier_transform,53/60,29,24
+glove_top3 + emb_top3,"GloVe distance, top 3 guesses + Qwen-embedding distance, top 3 guesses",fourier_transform,53/60,26,27
+lca_top1 + glove_top3,"LCA height, top 1 vs real word + GloVe distance, top 3 guesses",fourier_transform,53/60,27,26
+glove_top1 + glove_top3,"GloVe distance, top 1 vs real word + GloVe distance, top 3 guesses",fourier_transform,52/60,28,24
+glove_top5 + self_certainty_per_token,"GloVe distance, top 5 guesses + self-certainty per token",fourier_transform,52/60,27,25
+glove_top3 + emb_top1_if_likely_5pct,"GloVe distance, top 3 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,52/60,25,27
+glove_top3 + lca_top1_if_likely_20pct,"GloVe distance, top 3 guesses + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,52/60,25,27
+glove_top5 + emb_likely,"GloVe distance, top 5 guesses + Qwen-embedding distance, likely guesses",fourier_transform,52/60,28,24
+glove_top3 + emb_top5,"GloVe distance, top 3 guesses + Qwen-embedding distance, top 5 guesses",fourier_transform,52/60,28,24
+glove_top3 + lca_likely_top3_5pct,"GloVe distance, top 3 guesses + LCA height, likely guesses, at most 3 (5%)",fourier_transform,52/60,27,25
+emb_top3 + surprisal_per_word,"Qwen-embedding distance, top 3 guesses + surprisal per word",fourier_transform,52/60,28,24
+glove_top5 + emb_top1_if_likely_20pct,"GloVe distance, top 5 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,51/60,25,26
+glove_top5 + max_prob_per_token,"GloVe distance, top 5 guesses + max probability per token",fourier_transform,51/60,27,24
+glove_top3 + self_certainty_per_token,"GloVe distance, top 3 guesses + self-certainty per token",fourier_transform,51/60,26,25
+glove_top5 + glove_likely_5pct,"GloVe distance, top 5 guesses + GloVe distance, likely guesses (5%)",fourier_transform,51/60,29,22
+glove_top3 + lca_top1_if_likely_10pct,"GloVe distance, top 3 guesses + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,51/60,25,26
+glove_top5 + emb_top1,"GloVe distance, top 5 guesses + Qwen-embedding distance, top 1 vs real word",fourier_transform,51/60,28,23
+glove_top5 + renyi_per_word,"GloVe distance, top 5 guesses + Rényi divergence per word",fourier_transform,51/60,28,23
+lca_top5 + glove_top3,"LCA height, top 5 guesses + GloVe distance, top 3 guesses",fourier_transform,51/60,28,23
+glove_top3 + emb_likely_5pct,"GloVe distance, top 3 guesses + Qwen-embedding distance, likely guesses (5%)",fourier_transform,51/60,26,25
+glove_top5 + glove_likely_top3_20pct,"GloVe distance, top 5 guesses + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,51/60,28,23
+glove_top5 + glove_top1_if_likely_5pct,"GloVe distance, top 5 guesses + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,51/60,24,27
+lca_top5 + glove_top5,"LCA height, top 5 guesses + GloVe distance, top 5 guesses",fourier_transform,50/60,27,23
+glove_top5 + lca_likely_20pct,"GloVe distance, top 5 guesses + LCA height, likely guesses (20%)",fourier_transform,50/60,28,22
+glove_top5 + fisher_rao_per_word,"GloVe distance, top 5 guesses + Fisher-Rao distance per word",fourier_transform,50/60,27,23
+glove_top5 + fisher_rao_per_token,"GloVe distance, top 5 guesses + Fisher-Rao distance per token",fourier_transform,50/60,28,22
+glove_top5 + surprisal_per_word,"GloVe distance, top 5 guesses + surprisal per word",fourier_transform,50/60,27,23
+glove_top3 + max_prob_per_token,"GloVe distance, top 3 guesses + max probability per token",fourier_transform,50/60,26,24
+glove_top5 + lca_likely_top3_20pct,"GloVe distance, top 5 guesses + LCA height, likely guesses, at most 3 (20%)",fourier_transform,50/60,29,21
+glove_top1 + glove_top5,"GloVe distance, top 1 vs real word + GloVe distance, top 5 guesses",fourier_transform,50/60,28,22
+glove_top5 + emb_likely_top3_5pct,"GloVe distance, top 5 guesses + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,50/60,30,20
+glove_top5 + surprisal_per_token,"GloVe distance, top 5 guesses + surprisal per token",fourier_transform,50/60,29,21
+glove_top5 + glove_top1_if_likely_20pct,"GloVe distance, top 5 guesses + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,50/60,22,28
+glove_top3 + renyi_per_token,"GloVe distance, top 3 guesses + Rényi divergence per token",fourier_transform,50/60,26,24
+glove_top5 + lca_top1_if_likely_20pct,"GloVe distance, top 5 guesses + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,50/60,27,23
+emb_top5 + lca_likely_5pct,"Qwen-embedding distance, top 5 guesses + LCA height, likely guesses (5%)",fourier_transform,50/60,29,21
+glove_top5 + lca_likely_top3_5pct,"GloVe distance, top 5 guesses + LCA height, likely guesses, at most 3 (5%)",fourier_transform,50/60,28,22
+glove_top5 + glove_top1_if_likely_10pct,"GloVe distance, top 5 guesses + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,50/60,24,26
+glove_top3 + lca_likely_top3_10pct,"GloVe distance, top 3 guesses + LCA height, likely guesses, at most 3 (10%)",fourier_transform,50/60,29,21
+glove_top5 + glove_likely_top3_10pct,"GloVe distance, top 5 guesses + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,50/60,29,21
+glove_top3 + lca_top1_if_likely_5pct,"GloVe distance, top 3 guesses + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,49/60,27,22
+entropy_per_word + surprisal_per_token,entropy per word + surprisal per token,fourier_transform,49/60,23,26
+lca_top3 + glove_top3,"LCA height, top 3 guesses + GloVe distance, top 3 guesses",fourier_transform,49/60,27,22
+glove_top5 + emb_likely_20pct,"GloVe distance, top 5 guesses + Qwen-embedding distance, likely guesses (20%)",fourier_transform,49/60,30,19
+emb_top1_if_likely_10pct + surprisal_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + surprisal per word",fourier_transform,49/60,23,26
+lca_top1 + emb_top5,"LCA height, top 1 vs real word + Qwen-embedding distance, top 5 guesses",fourier_transform,49/60,23,26
+glove_top5 + lca_top1_if_likely_5pct,"GloVe distance, top 5 guesses + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,49/60,23,26
+glove_top5 + entropy_per_token,"GloVe distance, top 5 guesses + entropy per token",fourier_transform,49/60,25,24
+glove_top5 + emb_top5,"GloVe distance, top 5 guesses + Qwen-embedding distance, top 5 guesses",fourier_transform,49/60,27,22
+emb_top3 + entropy_per_word,"Qwen-embedding distance, top 3 guesses + entropy per word",fourier_transform,49/60,25,24
+glove_top5 + lca_likely_5pct,"GloVe distance, top 5 guesses + LCA height, likely guesses (5%)",fourier_transform,49/60,22,27
+glove_top3 + emb_top1_if_likely_10pct,"GloVe distance, top 3 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,49/60,27,22
+glove_top3 + fisher_rao_per_word,"GloVe distance, top 3 guesses + Fisher-Rao distance per word",fourier_transform,49/60,27,22
+glove_top3 + glove_top1_if_likely_20pct,"GloVe distance, top 3 guesses + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,49/60,26,23
+emb_top3 + glove_top1_if_likely_5pct,"Qwen-embedding distance, top 3 guesses + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,49/60,21,28
+emb_top1_if_likely_5pct + surprisal_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + surprisal per word",fourier_transform,48/60,23,25
+glove_top5 + entropy_per_word,"GloVe distance, top 5 guesses + entropy per word",fourier_transform,48/60,27,21
+glove_top5 + emb_likely_5pct,"GloVe distance, top 5 guesses + Qwen-embedding distance, likely guesses (5%)",fourier_transform,48/60,29,19
+glove_top5 + emb_likely_top3_20pct,"GloVe distance, top 5 guesses + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,48/60,30,18
+emb_top1_if_likely_20pct + surprisal_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + surprisal per word",fourier_transform,48/60,24,24
+glove_top1_if_likely_5pct + surprisal_per_word,"GloVe distance, top 1 vs real word, only if likely (5%) + surprisal per word",fourier_transform,48/60,23,25
+glove_top5 + emb_top1_if_likely_10pct,"GloVe distance, top 5 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,48/60,21,27
+glove_top3 + emb_likely_top3_5pct,"GloVe distance, top 3 guesses + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,48/60,26,22
+glove_top3 + fisher_rao_per_token,"GloVe distance, top 3 guesses + Fisher-Rao distance per token",fourier_transform,48/60,25,23
+glove_top3 + entropy_per_word,"GloVe distance, top 3 guesses + entropy per word",fourier_transform,48/60,27,21
+glove_top5 + emb_top3,"GloVe distance, top 5 guesses + Qwen-embedding distance, top 3 guesses",fourier_transform,48/60,29,19
+glove_top3 + surprisal_per_token,"GloVe distance, top 3 guesses + surprisal per token",fourier_transform,48/60,29,19
+glove_top5 + glove_likely_20pct,"GloVe distance, top 5 guesses + GloVe distance, likely guesses (20%)",fourier_transform,48/60,28,20
+lca_likely_top3_10pct + emb_top1_if_likely_5pct,"LCA height, likely guesses, at most 3 (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,48/60,23,25
+emb_likely_20pct + emb_top1_if_likely_10pct,"Qwen-embedding distance, likely guesses (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,47/60,23,24
+surprisal_per_word + entropy_per_token,surprisal per word + entropy per token,fourier_transform,47/60,23,24
+glove_top3 + glove_top1_if_likely_10pct,"GloVe distance, top 3 guesses + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,47/60,25,22
+emb_top5 + lca_likely_top3_5pct,"Qwen-embedding distance, top 5 guesses + LCA height, likely guesses, at most 3 (5%)",fourier_transform,47/60,27,20
+glove_top5 + glove_likely_top3_5pct,"GloVe distance, top 5 guesses + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,47/60,28,19
+glove_top3 + glove_likely_top3_5pct,"GloVe distance, top 3 guesses + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,47/60,29,18
+glove_top3 + emb_top1,"GloVe distance, top 3 guesses + Qwen-embedding distance, top 1 vs real word",fourier_transform,47/60,23,24
+lca_likely + emb_top1_if_likely_20pct,"LCA height, likely guesses + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,47/60,22,25
+glove_top1_if_likely_5pct + entropy_per_word,"GloVe distance, top 1 vs real word, only if likely (5%) + entropy per word",fourier_transform,47/60,24,23
+lca_likely + glove_top3,"LCA height, likely guesses + GloVe distance, top 3 guesses",fourier_transform,47/60,26,21
+lca_likely + glove_top5,"LCA height, likely guesses + GloVe distance, top 5 guesses",fourier_transform,47/60,26,21
+glove_likely_top3_20pct + glove_top1_if_likely_20pct,"GloVe distance, likely guesses, at most 3 (20%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,47/60,23,24
+emb_likely + emb_top1_if_likely_10pct,"Qwen-embedding distance, likely guesses + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,47/60,22,25
+emb_likely_top3_20pct + emb_top1_if_likely_10pct,"Qwen-embedding distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,47/60,23,24
+emb_likely_top3_5pct + surprisal_per_word,"Qwen-embedding distance, likely guesses, at most 3 (5%) + surprisal per word",fourier_transform,46/60,23,23
+lca_top5 + surprisal_per_word,"LCA height, top 5 guesses + surprisal per word",fourier_transform,46/60,24,22
+lca_top3 + emb_top1_if_likely_10pct,"LCA height, top 3 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,46/60,26,20
+lca_likely + emb_top5,"LCA height, likely guesses + Qwen-embedding distance, top 5 guesses",fourier_transform,46/60,24,22
+emb_top1_if_likely_10pct + surprisal_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + surprisal per token",fourier_transform,46/60,22,24
+emb_top1_if_likely_5pct + entropy_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + entropy per word",fourier_transform,46/60,23,23
+emb_top1_if_likely_20pct + entropy_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + entropy per word",fourier_transform,46/60,24,22
+lca_likely_5pct + entropy_per_word,"LCA height, likely guesses (5%) + entropy per word",fourier_transform,46/60,23,23
+emb_top5 + entropy_per_token,"Qwen-embedding distance, top 5 guesses + entropy per token",fourier_transform,46/60,20,26
+emb_likely_top3_10pct + emb_top1_if_likely_10pct,"Qwen-embedding distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,46/60,21,25
+lca_top3 + surprisal_per_word,"LCA height, top 3 guesses + surprisal per word",fourier_transform,46/60,23,23
+glove_top3 + glove_likely_20pct,"GloVe distance, top 3 guesses + GloVe distance, likely guesses (20%)",fourier_transform,46/60,29,17
+glove_top3 + self_certainty_per_word,"GloVe distance, top 3 guesses + self-certainty per word",fourier_transform,46/60,22,24
+glove_top5 + max_prob_per_word,"GloVe distance, top 5 guesses + max probability per word",fourier_transform,46/60,26,20
+lca_likely_top3_20pct + emb_top1_if_likely_20pct,"LCA height, likely guesses, at most 3 (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,46/60,23,23
+glove_top3 + emb_likely_top3_10pct,"GloVe distance, top 3 guesses + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,46/60,28,18
+glove_top3 + glove_likely_5pct,"GloVe distance, top 3 guesses + GloVe distance, likely guesses (5%)",fourier_transform,46/60,23,23
+emb_top3 + emb_top1_if_likely_5pct,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,46/60,20,26
+glove_top5 + lca_likely_top3_10pct,"GloVe distance, top 5 guesses + LCA height, likely guesses, at most 3 (10%)",fourier_transform,46/60,27,19
+glove_top3 + emb_top1_if_likely_20pct,"GloVe distance, top 3 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,46/60,27,19
+emb_top3 + glove_top1_if_likely_10pct,"Qwen-embedding distance, top 3 guesses + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,45/60,20,25
+lca_top5 + entropy_per_token,"LCA height, top 5 guesses + entropy per token",fourier_transform,45/60,26,19
+emb_top5 + emb_likely_5pct,"Qwen-embedding distance, top 5 guesses + Qwen-embedding distance, likely guesses (5%)",fourier_transform,45/60,22,23
+emb_top1_if_likely_20pct + surprisal_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + surprisal per token",fourier_transform,45/60,23,22
+emb_top1_if_likely_5pct + surprisal_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + surprisal per token",fourier_transform,45/60,21,24
+emb_top1_if_likely_10pct + emb_top1_if_likely_20pct,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,45/60,26,19
+emb_likely_top3_5pct + self_certainty_per_token,"Qwen-embedding distance, likely guesses, at most 3 (5%) + self-certainty per token",fourier_transform,45/60,21,24
+lca_top3 + emb_top1_if_likely_20pct,"LCA height, top 3 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,45/60,22,23
+emb_top1_if_likely_5pct + emb_top1_if_likely_20pct,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,45/60,22,23
+lca_top1 + lca_top5,"LCA height, top 1 vs real word + LCA height, top 5 guesses",fourier_transform,45/60,18,27
+emb_top5 + emb_top1_if_likely_20pct,"Qwen-embedding distance, top 5 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,45/60,18,27
+lca_top1_if_likely_10pct + entropy_per_word,"LCA height, top 1 vs real word, only if likely (10%) + entropy per word",fourier_transform,45/60,21,24
+lca_likely_top3_10pct + emb_top1_if_likely_20pct,"LCA height, likely guesses, at most 3 (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,45/60,23,22
+glove_likely_top3_5pct + emb_top1_if_likely_10pct,"GloVe distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,45/60,18,27
+glove_top3 + glove_likely_top3_10pct,"GloVe distance, top 3 guesses + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,45/60,26,19
+emb_top5 + surprisal_per_token,"Qwen-embedding distance, top 5 guesses + surprisal per token",fourier_transform,45/60,26,19
+glove_top3 + emb_likely_top3_20pct,"GloVe distance, top 3 guesses + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,45/60,29,16
+emb_top5 + emb_top1_if_likely_5pct,"Qwen-embedding distance, top 5 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,45/60,19,26
+emb_top5 + glove_likely_5pct,"Qwen-embedding distance, top 5 guesses + GloVe distance, likely guesses (5%)",fourier_transform,45/60,21,24
+emb_top5 + glove_top1_if_likely_5pct,"Qwen-embedding distance, top 5 guesses + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,45/60,18,27
+emb_top3 + entropy_per_token,"Qwen-embedding distance, top 3 guesses + entropy per token",fourier_transform,45/60,25,20
+emb_top5 + lca_likely_20pct,"Qwen-embedding distance, top 5 guesses + LCA height, likely guesses (20%)",fourier_transform,45/60,21,24
+lca_likely_top3_10pct + entropy_per_word,"LCA height, likely guesses, at most 3 (10%) + entropy per word",fourier_transform,45/60,22,23
+lca_top1 + glove_top1_if_likely_20pct,"LCA height, top 1 vs real word + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,45/60,21,24
+lca_likely_top3_5pct + emb_top1_if_likely_10pct,"LCA height, likely guesses, at most 3 (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,45/60,22,23
+glove_top1 + emb_top1_if_likely_5pct,"GloVe distance, top 1 vs real word + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,44/60,18,26
+lca_top3 + max_prob_per_word,"LCA height, top 3 guesses + max probability per word",fourier_transform,44/60,17,27
+emb_top1_if_likely_5pct + fisher_rao_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + Fisher-Rao distance per token",fourier_transform,44/60,25,19
+lca_top5 + emb_top5,"LCA height, top 5 guesses + Qwen-embedding distance, top 5 guesses",fourier_transform,44/60,23,21
+glove_likely_5pct + emb_top1_if_likely_10pct,"GloVe distance, likely guesses (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,44/60,19,25
+glove_top1_if_likely_20pct + surprisal_per_word,"GloVe distance, top 1 vs real word, only if likely (20%) + surprisal per word",fourier_transform,44/60,19,25
+surprisal_per_word + max_prob_per_word,surprisal per word + max probability per word,fourier_transform,44/60,24,20
+emb_top1_if_likely_20pct + renyi_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + Rényi divergence per word",fourier_transform,44/60,20,24
+lca_likely_20pct + emb_likely_top3_5pct,"LCA height, likely guesses (20%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,44/60,21,23
+glove_top1_if_likely_20pct + emb_top1_if_likely_10pct,"GloVe distance, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,44/60,24,20
+max_prob_per_word + surprisal_per_token,max probability per word + surprisal per token,fourier_transform,44/60,20,24
+lca_likely_20pct + emb_top1_if_likely_10pct,"LCA height, likely guesses (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,44/60,21,23
+emb_top1_if_likely_10pct + entropy_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + entropy per word",fourier_transform,44/60,20,24
+entropy_per_word + renyi_per_word,entropy per word + Rényi divergence per word,fourier_transform,44/60,19,25
+lca_top1_if_likely_5pct + emb_top1_if_likely_10pct,"LCA height, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,44/60,25,19
+surprisal_per_token + entropy_per_token,surprisal per token + entropy per token,fourier_transform,44/60,25,19
+emb_top1 + emb_top3,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, top 3 guesses",fourier_transform,44/60,26,18
+glove_likely_top3_5pct + surprisal_per_word,"GloVe distance, likely guesses, at most 3 (5%) + surprisal per word",fourier_transform,44/60,20,24
+glove_likely_top3_5pct + entropy_per_word,"GloVe distance, likely guesses, at most 3 (5%) + entropy per word",fourier_transform,44/60,23,21
+emb_top1 + entropy_per_word,"Qwen-embedding distance, top 1 vs real word + entropy per word",fourier_transform,44/60,18,26
+glove_top1_if_likely_5pct + max_prob_per_token,"GloVe distance, top 1 vs real word, only if likely (5%) + max probability per token",fourier_transform,44/60,19,25
+glove_top3 + glove_likely,"GloVe distance, top 3 guesses + GloVe distance, likely guesses",fourier_transform,44/60,27,17
+glove_top1_if_likely_5pct + surprisal_per_token,"GloVe distance, top 1 vs real word, only if likely (5%) + surprisal per token",fourier_transform,44/60,21,23
+lca_likely_top3_20pct + surprisal_per_word,"LCA height, likely guesses, at most 3 (20%) + surprisal per word",fourier_transform,44/60,18,26
+emb_top5 + emb_likely_top3_5pct,"Qwen-embedding distance, top 5 guesses + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,44/60,22,22
+emb_likely_top3_10pct + surprisal_per_word,"Qwen-embedding distance, likely guesses, at most 3 (10%) + surprisal per word",fourier_transform,44/60,28,16
+emb_likely_top3_10pct + emb_top1_if_likely_20pct,"Qwen-embedding distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,44/60,23,21
+emb_top5 + emb_likely_top3_20pct,"Qwen-embedding distance, top 5 guesses + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,44/60,21,23
+lca_top1_if_likely_20pct + surprisal_per_word,"LCA height, top 1 vs real word, only if likely (20%) + surprisal per word",fourier_transform,44/60,26,18
+lca_likely_20pct + lca_top1_if_likely_20pct,"LCA height, likely guesses (20%) + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,44/60,24,20
+lca_likely_20pct + emb_likely_5pct,"LCA height, likely guesses (20%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,44/60,21,23
+lca_top1_if_likely_10pct + emb_top1_if_likely_20pct,"LCA height, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,44/60,25,19
+emb_likely + emb_top1_if_likely_20pct,"Qwen-embedding distance, likely guesses + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,44/60,23,21
+emb_likely + surprisal_per_word,"Qwen-embedding distance, likely guesses + surprisal per word",fourier_transform,44/60,28,16
+lca_top1_if_likely_10pct + surprisal_per_word,"LCA height, top 1 vs real word, only if likely (10%) + surprisal per word",fourier_transform,44/60,25,19
+lca_likely_5pct + entropy_per_token,"LCA height, likely guesses (5%) + entropy per token",fourier_transform,44/60,26,18
+glove_top1_if_likely_20pct + entropy_per_word,"GloVe distance, top 1 vs real word, only if likely (20%) + entropy per word",fourier_transform,44/60,21,23
+emb_top5 + lca_top1_if_likely_5pct,"Qwen-embedding distance, top 5 guesses + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,44/60,19,25
+emb_top3 + emb_top5,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, top 5 guesses",fourier_transform,44/60,26,18
+glove_top1_if_likely_10pct + emb_likely_5pct,"GloVe distance, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,44/60,23,21
+emb_top3 + emb_top1_if_likely_10pct,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,44/60,21,23
+glove_top1 + emb_top1_if_likely_10pct,"GloVe distance, top 1 vs real word + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,44/60,26,18
+lca_top1_if_likely_20pct + glove_top1_if_likely_5pct,"LCA height, top 1 vs real word, only if likely (20%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,43/60,21,22
+emb_top3 + emb_likely_top3_10pct,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,43/60,26,17
+emb_top1 + surprisal_per_word,"Qwen-embedding distance, top 1 vs real word + surprisal per word",fourier_transform,43/60,21,22
+emb_top1 + emb_top1_if_likely_20pct,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,22,21
+emb_top1_if_likely_5pct + emb_top1_if_likely_10pct,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,43/60,25,18
+glove_likely_20pct + emb_top1_if_likely_10pct,"GloVe distance, likely guesses (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,43/60,18,25
+glove_likely_20pct + entropy_per_token,"GloVe distance, likely guesses (20%) + entropy per token",fourier_transform,43/60,18,25
+lca_top1 + entropy_per_word,"LCA height, top 1 vs real word + entropy per word",fourier_transform,43/60,22,21
+emb_likely_5pct + emb_top1_if_likely_20pct,"Qwen-embedding distance, likely guesses (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,18,25
+emb_likely_5pct + surprisal_per_word,"Qwen-embedding distance, likely guesses (5%) + surprisal per word",fourier_transform,43/60,19,24
+lca_likely + glove_top1_if_likely_5pct,"LCA height, likely guesses + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,43/60,19,24
+emb_top1_if_likely_5pct + entropy_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + entropy per token",fourier_transform,43/60,17,26
+emb_likely_top3_5pct + emb_top1_if_likely_20pct,"Qwen-embedding distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,18,25
+lca_top5 + glove_top1_if_likely_5pct,"LCA height, top 5 guesses + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,43/60,19,24
+emb_likely_20pct + emb_top1_if_likely_20pct,"Qwen-embedding distance, likely guesses (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,18,25
+lca_likely + entropy_per_word,"LCA height, likely guesses + entropy per word",fourier_transform,43/60,22,21
+emb_top1_if_likely_10pct + max_prob_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + max probability per token",fourier_transform,43/60,19,24
+lca_top5 + entropy_per_word,"LCA height, top 5 guesses + entropy per word",fourier_transform,43/60,25,18
+lca_top1_if_likely_5pct + surprisal_per_word,"LCA height, top 1 vs real word, only if likely (5%) + surprisal per word",fourier_transform,43/60,22,21
+lca_likely_20pct + surprisal_per_word,"LCA height, likely guesses (20%) + surprisal per word",fourier_transform,43/60,18,25
+glove_top3 + surprisal_per_word,"GloVe distance, top 3 guesses + surprisal per word",fourier_transform,43/60,27,16
+lca_top1_if_likely_20pct + emb_top1_if_likely_20pct,"LCA height, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,23,20
+lca_likely_5pct + emb_top1_if_likely_20pct,"LCA height, likely guesses (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,20,23
+lca_likely_top3_10pct + surprisal_per_word,"LCA height, likely guesses, at most 3 (10%) + surprisal per word",fourier_transform,43/60,19,24
+glove_likely_top3_5pct + emb_top1_if_likely_20pct,"GloVe distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,18,25
+entropy_per_word + entropy_per_token,entropy per word + entropy per token,fourier_transform,43/60,23,20
+emb_likely_5pct + self_certainty_per_token,"Qwen-embedding distance, likely guesses (5%) + self-certainty per token",fourier_transform,43/60,21,22
+glove_likely_top3_20pct + glove_top1_if_likely_5pct,"GloVe distance, likely guesses, at most 3 (20%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,43/60,18,25
+glove_likely_top3_10pct + entropy_per_word,"GloVe distance, likely guesses, at most 3 (10%) + entropy per word",fourier_transform,43/60,23,20
+surprisal_per_word + surprisal_per_token,surprisal per word + surprisal per token,fourier_transform,43/60,21,22
+glove_top3 + emb_likely_20pct,"GloVe distance, top 3 guesses + Qwen-embedding distance, likely guesses (20%)",fourier_transform,43/60,29,14
+surprisal_per_word + max_prob_per_token,surprisal per word + max probability per token,fourier_transform,43/60,26,17
+lca_top1 + emb_top1_if_likely_20pct,"LCA height, top 1 vs real word + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,22,21
+emb_top1_if_likely_20pct + self_certainty_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + self-certainty per token",fourier_transform,43/60,21,22
+emb_likely_20pct + surprisal_per_word,"Qwen-embedding distance, likely guesses (20%) + surprisal per word",fourier_transform,43/60,27,16
+glove_likely_5pct + surprisal_per_word,"GloVe distance, likely guesses (5%) + surprisal per word",fourier_transform,43/60,19,24
+emb_likely_5pct + fisher_rao_per_token,"Qwen-embedding distance, likely guesses (5%) + Fisher-Rao distance per token",fourier_transform,43/60,16,27
+emb_top1_if_likely_20pct + max_prob_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + max probability per word",fourier_transform,43/60,20,23
+glove_top1_if_likely_20pct + emb_top1_if_likely_20pct,"GloVe distance, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,24,19
+glove_top1 + surprisal_per_word,"GloVe distance, top 1 vs real word + surprisal per word",fourier_transform,43/60,22,21
+glove_top1 + emb_top1_if_likely_20pct,"GloVe distance, top 1 vs real word + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,21,22
+emb_likely_5pct + emb_top1_if_likely_10pct,"Qwen-embedding distance, likely guesses (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,43/60,19,24
+glove_likely_top3_20pct + entropy_per_token,"GloVe distance, likely guesses, at most 3 (20%) + entropy per token",fourier_transform,43/60,19,24
+lca_likely_top3_20pct + emb_top1_if_likely_10pct,"LCA height, likely guesses, at most 3 (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,43/60,18,25
+glove_top1_if_likely_5pct + renyi_per_token,"GloVe distance, top 1 vs real word, only if likely (5%) + Rényi divergence per token",fourier_transform,43/60,16,27
+glove_top5 + glove_likely,"GloVe distance, top 5 guesses + GloVe distance, likely guesses",fourier_transform,43/60,26,17
+emb_top5 + lca_likely_top3_20pct,"Qwen-embedding distance, top 5 guesses + LCA height, likely guesses, at most 3 (20%)",fourier_transform,43/60,20,23
+emb_top3 + emb_top1_if_likely_20pct,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,43/60,15,28
+emb_top3 + lca_top1_if_likely_10pct,"Qwen-embedding distance, top 3 guesses + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,43/60,21,22
+glove_top3 + emb_likely,"GloVe distance, top 3 guesses + Qwen-embedding distance, likely guesses",fourier_transform,43/60,30,13
+lca_likely_top3_20pct + entropy_per_word,"LCA height, likely guesses, at most 3 (20%) + entropy per word",fourier_transform,43/60,23,20
+emb_top5 + lca_likely_top3_10pct,"Qwen-embedding distance, top 5 guesses + LCA height, likely guesses, at most 3 (10%)",fourier_transform,43/60,26,17
+emb_top5 + glove_likely_top3_5pct,"Qwen-embedding distance, top 5 guesses + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,43/60,21,22
+emb_top3 + max_prob_per_token,"Qwen-embedding distance, top 3 guesses + max probability per token",fourier_transform,43/60,23,20
+lca_top1_if_likely_20pct + max_prob_per_word,"LCA height, top 1 vs real word, only if likely (20%) + max probability per word",fourier_transform,43/60,21,22
+lca_top1_if_likely_10pct + emb_top1_if_likely_10pct,"LCA height, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,43/60,22,21
+lca_top3 + renyi_per_word,"LCA height, top 3 guesses + Rényi divergence per word",fourier_transform,42/60,25,17
+emb_top1_if_likely_20pct + max_prob_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + max probability per token",fourier_transform,42/60,18,24
+glove_likely_5pct + emb_top1_if_likely_20pct,"GloVe distance, likely guesses (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,42/60,18,24
+lca_likely + entropy_per_token,"LCA height, likely guesses + entropy per token",fourier_transform,42/60,18,24
+lca_top5 + surprisal_per_token,"LCA height, top 5 guesses + surprisal per token",fourier_transform,42/60,23,19
+lca_likely_5pct + glove_top1_if_likely_5pct,"LCA height, likely guesses (5%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,42/60,18,24
+lca_top1 + entropy_per_token,"LCA height, top 1 vs real word + entropy per token",fourier_transform,42/60,17,25
+lca_top1 + emb_top1_if_likely_10pct,"LCA height, top 1 vs real word + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,42/60,18,24
+glove_top1_if_likely_20pct + emb_likely_top3_20pct,"GloVe distance, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,42/60,20,22
+lca_top1 + surprisal_per_word,"LCA height, top 1 vs real word + surprisal per word",fourier_transform,42/60,17,25
+lca_likely + emb_top1_if_likely_5pct,"LCA height, likely guesses + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,42/60,16,26
+glove_likely_5pct + entropy_per_token,"GloVe distance, likely guesses (5%) + entropy per token",fourier_transform,42/60,17,25
+emb_likely_20pct + emb_top1_if_likely_5pct,"Qwen-embedding distance, likely guesses (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,42/60,19,23
+emb_likely_top3_5pct + emb_top1_if_likely_10pct,"Qwen-embedding distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,42/60,17,25
+emb_likely_top3_5pct + fisher_rao_per_token,"Qwen-embedding distance, likely guesses, at most 3 (5%) + Fisher-Rao distance per token",fourier_transform,42/60,17,25
+glove_top1 + glove_likely_5pct,"GloVe distance, top 1 vs real word + GloVe distance, likely guesses (5%)",fourier_transform,42/60,17,25
+glove_top1_if_likely_20pct + renyi_per_word,"GloVe distance, top 1 vs real word, only if likely (20%) + Rényi divergence per word",fourier_transform,42/60,17,25
+glove_top1_if_likely_5pct + emb_top1_if_likely_20pct,"GloVe distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,42/60,16,26
+emb_likely_5pct + entropy_per_token,"Qwen-embedding distance, likely guesses (5%) + entropy per token",fourier_transform,42/60,20,22
+glove_top3 + lca_likely_20pct,"GloVe distance, top 3 guesses + LCA height, likely guesses (20%)",fourier_transform,42/60,24,18
+emb_top5 + glove_likely_top3_20pct,"Qwen-embedding distance, top 5 guesses + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,42/60,20,22
+emb_top5 + glove_likely_20pct,"Qwen-embedding distance, top 5 guesses + GloVe distance, likely guesses (20%)",fourier_transform,42/60,18,24
+glove_top1_if_likely_10pct + entropy_per_token,"GloVe distance, top 1 vs real word, only if likely (10%) + entropy per token",fourier_transform,42/60,20,22
+glove_top1_if_likely_10pct + emb_top1_if_likely_20pct,"GloVe distance, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,42/60,24,18
+emb_top5 + emb_likely_20pct,"Qwen-embedding distance, top 5 guesses + Qwen-embedding distance, likely guesses (20%)",fourier_transform,42/60,19,23
+lca_likely_top3_10pct + emb_top1_if_likely_10pct,"LCA height, likely guesses, at most 3 (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,42/60,18,24
+emb_top3 + surprisal_per_token,"Qwen-embedding distance, top 3 guesses + surprisal per token",fourier_transform,42/60,19,23
+glove_top1_if_likely_5pct + renyi_per_word,"GloVe distance, top 1 vs real word, only if likely (5%) + Rényi divergence per word",fourier_transform,42/60,21,21
+glove_top1_if_likely_20pct + entropy_per_token,"GloVe distance, top 1 vs real word, only if likely (20%) + entropy per token",fourier_transform,42/60,17,25
+glove_likely_top3_20pct + emb_top1_if_likely_5pct,"GloVe distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,42/60,16,26
+lca_likely_top3_20pct + lca_top1_if_likely_20pct,"LCA height, likely guesses, at most 3 (20%) + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,42/60,20,22
+glove_top3 + lca_likely_top3_20pct,"GloVe distance, top 3 guesses + LCA height, likely guesses, at most 3 (20%)",fourier_transform,42/60,26,16
+emb_top3 + glove_likely_top3_20pct,"Qwen-embedding distance, top 3 guesses + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,42/60,21,21
+emb_top3 + lca_top1_if_likely_5pct,"Qwen-embedding distance, top 3 guesses + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,42/60,18,24
+lca_likely_top3_10pct + entropy_per_token,"LCA height, likely guesses, at most 3 (10%) + entropy per token",fourier_transform,42/60,18,24
+lca_likely_top3_10pct + max_prob_per_word,"LCA height, likely guesses, at most 3 (10%) + max probability per word",fourier_transform,42/60,19,23
+glove_likely_top3_5pct + fisher_rao_per_token,"GloVe distance, likely guesses, at most 3 (5%) + Fisher-Rao distance per token",fourier_transform,42/60,17,25
+glove_likely_top3_5pct + glove_top1_if_likely_20pct,"GloVe distance, likely guesses, at most 3 (5%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,42/60,17,25
+glove_likely_5pct + entropy_per_word,"GloVe distance, likely guesses (5%) + entropy per word",fourier_transform,42/60,22,20
+lca_top1_if_likely_20pct + max_prob_per_token,"LCA height, top 1 vs real word, only if likely (20%) + max probability per token",fourier_transform,42/60,23,19
+glove_likely_top3_10pct + glove_top1_if_likely_20pct,"GloVe distance, likely guesses, at most 3 (10%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,42/60,17,25
+glove_likely_20pct + emb_top1_if_likely_20pct,"GloVe distance, likely guesses (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,42/60,17,25
+glove_likely_top3_10pct + glove_top1_if_likely_10pct,"GloVe distance, likely guesses, at most 3 (10%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,42/60,16,26
+lca_top1_if_likely_20pct + self_certainty_per_word,"LCA height, top 1 vs real word, only if likely (20%) + self-certainty per word",fourier_transform,42/60,25,17
+lca_top1_if_likely_5pct + glove_top1_if_likely_20pct,"LCA height, top 1 vs real word, only if likely (5%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,42/60,20,22
+emb_likely + max_prob_per_word,"Qwen-embedding distance, likely guesses + max probability per word",fourier_transform,42/60,24,18
+lca_likely_top3_5pct + glove_top1_if_likely_5pct,"LCA height, likely guesses, at most 3 (5%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,42/60,15,27
+emb_top5 + entropy_per_word,"Qwen-embedding distance, top 5 guesses + entropy per word",fourier_transform,42/60,18,24
+lca_likely_top3_5pct + entropy_per_token,"LCA height, likely guesses, at most 3 (5%) + entropy per token",fourier_transform,42/60,21,21
+lca_likely_20pct + entropy_per_word,"LCA height, likely guesses (20%) + entropy per word",fourier_transform,42/60,25,17
+lca_likely_top3_5pct + entropy_per_word,"LCA height, likely guesses, at most 3 (5%) + entropy per word",fourier_transform,42/60,22,20
+lca_likely_20pct + max_prob_per_word,"LCA height, likely guesses (20%) + max probability per word",fourier_transform,41/60,24,17
+lca_likely_20pct + renyi_per_word,"LCA height, likely guesses (20%) + Rényi divergence per word",fourier_transform,41/60,14,27
+lca_likely_20pct + glove_top1_if_likely_5pct,"LCA height, likely guesses (20%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,41/60,15,26
+lca_likely_top3_5pct + emb_top1_if_likely_20pct,"LCA height, likely guesses, at most 3 (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,18,23
+lca_likely_20pct + entropy_per_token,"LCA height, likely guesses (20%) + entropy per token",fourier_transform,41/60,17,24
+lca_likely_top3_10pct + lca_top1_if_likely_20pct,"LCA height, likely guesses, at most 3 (10%) + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,21,20
+emb_likely + glove_top1_if_likely_20pct,"Qwen-embedding distance, likely guesses + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,21,20
+emb_top5 + renyi_per_token,"Qwen-embedding distance, top 5 guesses + Rényi divergence per token",fourier_transform,41/60,23,18
+emb_top5 + surprisal_per_word,"Qwen-embedding distance, top 5 guesses + surprisal per word",fourier_transform,41/60,24,17
+emb_likely_top3_20pct + emb_top1_if_likely_20pct,"Qwen-embedding distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,18,23
+emb_likely_top3_20pct + surprisal_per_word,"Qwen-embedding distance, likely guesses, at most 3 (20%) + surprisal per word",fourier_transform,41/60,25,16
+lca_likely_20pct + lca_likely_top3_20pct,"LCA height, likely guesses (20%) + LCA height, likely guesses, at most 3 (20%)",fourier_transform,41/60,22,19
+glove_likely + emb_top1_if_likely_20pct,"GloVe distance, likely guesses + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,17,24
+glove_likely + glove_top1_if_likely_20pct,"GloVe distance, likely guesses + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,16,25
+glove_likely_20pct + emb_top1_if_likely_5pct,"GloVe distance, likely guesses (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,41/60,16,25
+lca_top1_if_likely_10pct + lca_top1_if_likely_20pct,"LCA height, top 1 vs real word, only if likely (10%) + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,22,19
+lca_top1_if_likely_5pct + entropy_per_word,"LCA height, top 1 vs real word, only if likely (5%) + entropy per word",fourier_transform,41/60,17,24
+lca_top1_if_likely_20pct + glove_likely_top3_5pct,"LCA height, top 1 vs real word, only if likely (20%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,41/60,19,22
+lca_top1_if_likely_10pct + surprisal_per_token,"LCA height, top 1 vs real word, only if likely (10%) + surprisal per token",fourier_transform,41/60,22,19
+lca_top1_if_likely_10pct + emb_likely_top3_20pct,"LCA height, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,41/60,17,24
+emb_top1 + emb_top1_if_likely_10pct,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,41/60,27,14
+emb_top1 + glove_top1_if_likely_20pct,"Qwen-embedding distance, top 1 vs real word + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,20,21
+renyi_per_word + max_prob_per_token,Rényi divergence per word + max probability per token,fourier_transform,41/60,16,25
+lca_top1 + emb_top3,"LCA height, top 1 vs real word + Qwen-embedding distance, top 3 guesses",fourier_transform,41/60,23,18
+lca_likely_5pct + glove_top1_if_likely_20pct,"LCA height, likely guesses (5%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,16,25
+surprisal_per_word + self_certainty_per_token,surprisal per word + self-certainty per token,fourier_transform,41/60,26,15
+lca_likely_20pct + emb_top1_if_likely_20pct,"LCA height, likely guesses (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,16,25
+lca_likely_top3_10pct + glove_top1_if_likely_5pct,"LCA height, likely guesses, at most 3 (10%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,41/60,21,20
+lca_likely_top3_10pct + glove_top1_if_likely_10pct,"LCA height, likely guesses, at most 3 (10%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,41/60,17,24
+glove_top1_if_likely_20pct + surprisal_per_token,"GloVe distance, top 1 vs real word, only if likely (20%) + surprisal per token",fourier_transform,41/60,22,19
+glove_likely_top3_5pct + surprisal_per_token,"GloVe distance, likely guesses, at most 3 (5%) + surprisal per token",fourier_transform,41/60,15,26
+glove_likely_top3_5pct + emb_likely_20pct,"GloVe distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,41/60,16,25
+glove_likely_top3_5pct + entropy_per_token,"GloVe distance, likely guesses, at most 3 (5%) + entropy per token",fourier_transform,41/60,16,25
+glove_likely_5pct + glove_top1_if_likely_10pct,"GloVe distance, likely guesses (5%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,41/60,21,20
+lca_top1_if_likely_20pct + fisher_rao_per_token,"LCA height, top 1 vs real word, only if likely (20%) + Fisher-Rao distance per token",fourier_transform,41/60,24,17
+glove_likely_20pct + surprisal_per_word,"GloVe distance, likely guesses (20%) + surprisal per word",fourier_transform,41/60,22,19
+glove_top3 + glove_likely_top3_20pct,"GloVe distance, top 3 guesses + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,41/60,29,12
+lca_top5 + emb_likely_top3_20pct,"LCA height, top 5 guesses + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,41/60,23,18
+lca_top5 + emb_top1_if_likely_5pct,"LCA height, top 5 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,41/60,19,22
+emb_top5 + emb_likely,"Qwen-embedding distance, top 5 guesses + Qwen-embedding distance, likely guesses",fourier_transform,41/60,22,19
+glove_top1_if_likely_10pct + emb_likely_top3_5pct,"GloVe distance, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,41/60,21,20
+glove_top1_if_likely_5pct + entropy_per_token,"GloVe distance, top 1 vs real word, only if likely (5%) + entropy per token",fourier_transform,41/60,20,21
+glove_top1_if_likely_10pct + self_certainty_per_word,"GloVe distance, top 1 vs real word, only if likely (10%) + self-certainty per word",fourier_transform,41/60,21,20
+glove_top1_if_likely_20pct + emb_likely_top3_5pct,"GloVe distance, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,41/60,16,25
+lca_likely_top3_10pct + surprisal_per_token,"LCA height, likely guesses, at most 3 (10%) + surprisal per token",fourier_transform,41/60,20,21
+lca_likely_top3_20pct + renyi_per_word,"LCA height, likely guesses, at most 3 (20%) + Rényi divergence per word",fourier_transform,41/60,12,29
+lca_likely_top3_20pct + emb_likely_5pct,"LCA height, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,41/60,16,25
+glove_top1 + lca_top1_if_likely_20pct,"GloVe distance, top 1 vs real word + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,22,19
+glove_likely_top3_20pct + emb_top1_if_likely_20pct,"GloVe distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,21,20
+glove_top1_if_likely_5pct + emb_top1_if_likely_5pct,"GloVe distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,41/60,19,22
+glove_top1_if_likely_5pct + emb_top1_if_likely_10pct,"GloVe distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,41/60,17,24
+lca_likely_top3_20pct + emb_likely_top3_5pct,"LCA height, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,41/60,16,25
+glove_top1_if_likely_20pct + self_certainty_per_token,"GloVe distance, top 1 vs real word, only if likely (20%) + self-certainty per token",fourier_transform,41/60,18,23
+glove_top1 + emb_top3,"GloVe distance, top 1 vs real word + Qwen-embedding distance, top 3 guesses",fourier_transform,41/60,27,14
+emb_likely_20pct + emb_likely_top3_10pct,"Qwen-embedding distance, likely guesses (20%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,41/60,22,19
+lca_likely_5pct + lca_top1_if_likely_20pct,"LCA height, likely guesses (5%) + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,23,18
+emb_top1_if_likely_20pct + self_certainty_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + self-certainty per word",fourier_transform,41/60,16,25
+lca_top3 + emb_top5,"LCA height, top 3 guesses + Qwen-embedding distance, top 5 guesses",fourier_transform,41/60,15,26
+glove_top1_if_likely_10pct + surprisal_per_token,"GloVe distance, top 1 vs real word, only if likely (10%) + surprisal per token",fourier_transform,41/60,17,24
+lca_likely + emb_top1_if_likely_10pct,"LCA height, likely guesses + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,41/60,18,23
+lca_likely + surprisal_per_word,"LCA height, likely guesses + surprisal per word",fourier_transform,41/60,17,24
+glove_top1 + lca_top1_if_likely_10pct,"GloVe distance, top 1 vs real word + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,41/60,24,17
+lca_top3 + lca_top1_if_likely_20pct,"LCA height, top 3 guesses + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,16,25
+emb_top1_if_likely_5pct + max_prob_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + max probability per token",fourier_transform,41/60,17,24
+lca_top5 + glove_top1_if_likely_20pct,"LCA height, top 5 guesses + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,24,17
+lca_top5 + lca_top1_if_likely_20pct,"LCA height, top 5 guesses + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,41/60,22,19
+glove_likely + emb_top1_if_likely_10pct,"GloVe distance, likely guesses + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,41/60,14,27
+entropy_per_word + self_certainty_per_word,entropy per word + self-certainty per word,fourier_transform,41/60,16,25
+emb_top1_if_likely_20pct + entropy_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + entropy per token",fourier_transform,41/60,21,20
+emb_top1_if_likely_20pct + fisher_rao_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + Fisher-Rao distance per token",fourier_transform,40/60,18,22
+surprisal_per_word + entropy_per_word,surprisal per word + entropy per word,fourier_transform,40/60,25,15
+lca_top3 + lca_top5,"LCA height, top 3 guesses + LCA height, top 5 guesses",fourier_transform,40/60,22,18
+lca_top1 + emb_top1_if_likely_5pct,"LCA height, top 1 vs real word + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,13,27
+lca_top1 + max_prob_per_word,"LCA height, top 1 vs real word + max probability per word",fourier_transform,40/60,18,22
+emb_top1_if_likely_10pct + renyi_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + Rényi divergence per token",fourier_transform,40/60,25,15
+emb_likely + entropy_per_token,"Qwen-embedding distance, likely guesses + entropy per token",fourier_transform,40/60,25,15
+lca_likely_5pct + glove_top1_if_likely_10pct,"LCA height, likely guesses (5%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,13,27
+lca_likely_20pct + lca_top1_if_likely_5pct,"LCA height, likely guesses (20%) + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,14,26
+lca_likely_5pct + emb_top1_if_likely_10pct,"LCA height, likely guesses (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,13,27
+lca_likely_5pct + emb_top1_if_likely_5pct,"LCA height, likely guesses (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,14,26
+lca_likely_20pct + glove_likely_top3_5pct,"LCA height, likely guesses (20%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,40/60,20,20
+lca_top1 + lca_top1_if_likely_10pct,"LCA height, top 1 vs real word + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,10,30
+max_prob_per_token + entropy_per_token,max probability per token + entropy per token,fourier_transform,40/60,18,22
+glove_likely + glove_top1_if_likely_10pct,"GloVe distance, likely guesses + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,14,26
+lca_top1_if_likely_5pct + max_prob_per_word,"LCA height, top 1 vs real word, only if likely (5%) + max probability per word",fourier_transform,40/60,17,23
+lca_top1_if_likely_20pct + glove_likely_5pct,"LCA height, top 1 vs real word, only if likely (20%) + GloVe distance, likely guesses (5%)",fourier_transform,40/60,18,22
+lca_top1_if_likely_10pct + entropy_per_token,"LCA height, top 1 vs real word, only if likely (10%) + entropy per token",fourier_transform,40/60,22,18
+lca_top1_if_likely_20pct + emb_top1_if_likely_5pct,"LCA height, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,22,18
+emb_top1 + emb_likely_5pct,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, likely guesses (5%)",fourier_transform,40/60,16,24
+lca_top1_if_likely_10pct + emb_likely_20pct,"LCA height, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,40/60,16,24
+lca_top1_if_likely_10pct + glove_likely_top3_10pct,"LCA height, top 1 vs real word, only if likely (10%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,40/60,23,17
+emb_top3 + lca_likely_top3_20pct,"Qwen-embedding distance, top 3 guesses + LCA height, likely guesses, at most 3 (20%)",fourier_transform,40/60,18,22
+lca_top1_if_likely_20pct + entropy_per_word,"LCA height, top 1 vs real word, only if likely (20%) + entropy per word",fourier_transform,40/60,18,22
+lca_likely_top3_20pct + emb_top1_if_likely_5pct,"LCA height, likely guesses, at most 3 (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,14,26
+lca_likely_top3_20pct + max_prob_per_word,"LCA height, likely guesses, at most 3 (20%) + max probability per word",fourier_transform,40/60,21,19
+lca_likely_top3_10pct + self_certainty_per_token,"LCA height, likely guesses, at most 3 (10%) + self-certainty per token",fourier_transform,40/60,14,26
+glove_likely_top3_20pct + glove_top1_if_likely_10pct,"GloVe distance, likely guesses, at most 3 (20%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,16,24
+glove_likely_top3_5pct + glove_top1_if_likely_10pct,"GloVe distance, likely guesses, at most 3 (5%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,20,20
+emb_top3 + glove_top1_if_likely_20pct,"Qwen-embedding distance, top 3 guesses + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,40/60,14,26
+glove_likely_5pct + glove_top1_if_likely_5pct,"GloVe distance, likely guesses (5%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,20,20
+glove_likely_5pct + glove_top1_if_likely_20pct,"GloVe distance, likely guesses (5%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,40/60,16,24
+lca_top1_if_likely_20pct + surprisal_per_token,"LCA height, top 1 vs real word, only if likely (20%) + surprisal per token",fourier_transform,40/60,19,21
+lca_top1_if_likely_20pct + entropy_per_token,"LCA height, top 1 vs real word, only if likely (20%) + entropy per token",fourier_transform,40/60,23,17
+lca_likely_top3_5pct + glove_top1_if_likely_10pct,"LCA height, likely guesses, at most 3 (5%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,14,26
+entropy_per_word + max_prob_per_token,entropy per word + max probability per token,fourier_transform,40/60,17,23
+lca_top5 + emb_likely_20pct,"LCA height, top 5 guesses + Qwen-embedding distance, likely guesses (20%)",fourier_transform,40/60,21,19
+lca_top5 + lca_top1_if_likely_10pct,"LCA height, top 5 guesses + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,18,22
+emb_likely_top3_5pct + max_prob_per_token,"Qwen-embedding distance, likely guesses, at most 3 (5%) + max probability per token",fourier_transform,40/60,20,20
+emb_likely_20pct + entropy_per_token,"Qwen-embedding distance, likely guesses (20%) + entropy per token",fourier_transform,40/60,19,21
+lca_top5 + glove_top1,"LCA height, top 5 guesses + GloVe distance, top 1 vs real word",fourier_transform,40/60,23,17
+emb_top1_if_likely_10pct + self_certainty_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + self-certainty per token",fourier_transform,40/60,20,20
+emb_top1_if_likely_10pct + entropy_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + entropy per token",fourier_transform,40/60,15,25
+lca_likely_20pct + emb_top1_if_likely_5pct,"LCA height, likely guesses (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,14,26
+emb_top5 + glove_top1_if_likely_20pct,"Qwen-embedding distance, top 5 guesses + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,40/60,22,18
+lca_likely_top3_10pct + glove_top1_if_likely_20pct,"LCA height, likely guesses, at most 3 (10%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,40/60,18,22
+glove_top1_if_likely_20pct + max_prob_per_token,"GloVe distance, top 1 vs real word, only if likely (20%) + max probability per token",fourier_transform,40/60,18,22
+lca_likely + surprisal_per_token,"LCA height, likely guesses + surprisal per token",fourier_transform,40/60,17,23
+emb_likely_top3_10pct + entropy_per_word,"Qwen-embedding distance, likely guesses, at most 3 (10%) + entropy per word",fourier_transform,40/60,25,15
+emb_top5 + lca_top1_if_likely_10pct,"Qwen-embedding distance, top 5 guesses + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,18,22
+emb_top5 + emb_likely_top3_10pct,"Qwen-embedding distance, top 5 guesses + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,40/60,23,17
+lca_top5 + emb_top1_if_likely_10pct,"LCA height, top 5 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,28,12
+emb_likely_5pct + max_prob_per_token,"Qwen-embedding distance, likely guesses (5%) + max probability per token",fourier_transform,40/60,18,22
+emb_likely_5pct + entropy_per_word,"Qwen-embedding distance, likely guesses (5%) + entropy per word",fourier_transform,40/60,21,19
+glove_top1_if_likely_20pct + fisher_rao_per_token,"GloVe distance, top 1 vs real word, only if likely (20%) + Fisher-Rao distance per token",fourier_transform,40/60,18,22
+glove_top1_if_likely_20pct + self_certainty_per_word,"GloVe distance, top 1 vs real word, only if likely (20%) + self-certainty per word",fourier_transform,40/60,16,24
+glove_top1_if_likely_5pct + self_certainty_per_word,"GloVe distance, top 1 vs real word, only if likely (5%) + self-certainty per word",fourier_transform,40/60,17,23
+lca_top5 + max_prob_per_token,"LCA height, top 5 guesses + max probability per token",fourier_transform,40/60,22,18
+lca_likely + lca_top1_if_likely_5pct,"LCA height, likely guesses + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,14,26
+glove_top1_if_likely_5pct + emb_likely_top3_10pct,"GloVe distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,40/60,17,23
+glove_top1_if_likely_10pct + surprisal_per_word,"GloVe distance, top 1 vs real word, only if likely (10%) + surprisal per word",fourier_transform,40/60,22,18
+glove_top1_if_likely_10pct + entropy_per_word,"GloVe distance, top 1 vs real word, only if likely (10%) + entropy per word",fourier_transform,40/60,23,17
+glove_top1_if_likely_10pct + glove_top1_if_likely_20pct,"GloVe distance, top 1 vs real word, only if likely (10%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,40/60,20,20
+glove_top1_if_likely_20pct + emb_likely_20pct,"GloVe distance, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,40/60,19,21
+lca_likely + glove_top1_if_likely_20pct,"LCA height, likely guesses + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,40/60,17,23
+lca_likely + glove_top1_if_likely_10pct,"LCA height, likely guesses + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,14,26
+glove_likely_top3_10pct + emb_top1_if_likely_20pct,"GloVe distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,40/60,16,24
+glove_likely_top3_10pct + emb_top1_if_likely_10pct,"GloVe distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,40/60,13,27
+lca_likely_top3_5pct + emb_top1_if_likely_5pct,"LCA height, likely guesses, at most 3 (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,14,26
+emb_likely + lca_likely_top3_20pct,"Qwen-embedding distance, likely guesses + LCA height, likely guesses, at most 3 (20%)",fourier_transform,40/60,20,20
+lca_likely_top3_5pct + lca_top1_if_likely_5pct,"LCA height, likely guesses, at most 3 (5%) + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,40/60,14,26
+lca_likely_20pct + surprisal_per_token,"LCA height, likely guesses (20%) + surprisal per token",fourier_transform,40/60,17,23
+emb_top5 + self_certainty_per_word,"Qwen-embedding distance, top 5 guesses + self-certainty per word",fourier_transform,40/60,24,16
+emb_likely_top3_10pct + emb_likely_top3_20pct,"Qwen-embedding distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,40/60,22,18
+emb_top3 + renyi_per_token,"Qwen-embedding distance, top 3 guesses + Rényi divergence per token",fourier_transform,40/60,16,24
+glove_top1 + lca_top1_if_likely_5pct,"GloVe distance, top 1 vs real word + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,39/60,19,20
+glove_likely_top3_20pct + surprisal_per_word,"GloVe distance, likely guesses, at most 3 (20%) + surprisal per word",fourier_transform,39/60,21,18
+glove_top1_if_likely_5pct + max_prob_per_word,"GloVe distance, top 1 vs real word, only if likely (5%) + max probability per word",fourier_transform,39/60,17,22
+lca_likely_top3_20pct + lca_top1_if_likely_10pct,"LCA height, likely guesses, at most 3 (20%) + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,39/60,17,22
+lca_likely_top3_20pct + emb_likely_top3_20pct,"LCA height, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,39/60,19,20
+glove_top3 + renyi_per_word,"GloVe distance, top 3 guesses + Rényi divergence per word",fourier_transform,39/60,26,13
+emb_top1 + emb_top5,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, top 5 guesses",fourier_transform,39/60,9,30
+emb_top3 + lca_likely_top3_5pct,"Qwen-embedding distance, top 3 guesses + LCA height, likely guesses, at most 3 (5%)",fourier_transform,39/60,14,25
+lca_likely_top3_20pct + entropy_per_token,"LCA height, likely guesses, at most 3 (20%) + entropy per token",fourier_transform,39/60,18,21
+emb_top1 + emb_likely_top3_5pct,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,39/60,19,20
+glove_likely_5pct + self_certainty_per_token,"GloVe distance, likely guesses (5%) + self-certainty per token",fourier_transform,39/60,19,20
+glove_likely_5pct + max_prob_per_token,"GloVe distance, likely guesses (5%) + max probability per token",fourier_transform,39/60,16,23
+lca_top1_if_likely_20pct + renyi_per_word,"LCA height, top 1 vs real word, only if likely (20%) + Rényi divergence per word",fourier_transform,39/60,23,16
+emb_top1_if_likely_10pct + renyi_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + Rényi divergence per word",fourier_transform,39/60,25,14
+emb_top1_if_likely_20pct + fisher_rao_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + Fisher-Rao distance per word",fourier_transform,39/60,21,18
+lca_likely_5pct + surprisal_per_word,"LCA height, likely guesses (5%) + surprisal per word",fourier_transform,39/60,23,16
+emb_likely + entropy_per_word,"Qwen-embedding distance, likely guesses + entropy per word",fourier_transform,39/60,25,14
+lca_top1_if_likely_10pct + emb_top1_if_likely_5pct,"LCA height, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,39/60,16,23
+lca_top1_if_likely_10pct + self_certainty_per_token,"LCA height, top 1 vs real word, only if likely (10%) + self-certainty per token",fourier_transform,39/60,20,19
+lca_top1_if_likely_20pct + emb_likely_5pct,"LCA height, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,39/60,19,20
+lca_top1_if_likely_20pct + emb_likely_top3_5pct,"LCA height, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,39/60,19,20
+lca_top1_if_likely_10pct + glove_top1_if_likely_5pct,"LCA height, top 1 vs real word, only if likely (10%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,39/60,15,24
+lca_top1_if_likely_10pct + glove_likely_top3_5pct,"LCA height, top 1 vs real word, only if likely (10%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,39/60,24,15
+lca_top1_if_likely_5pct + surprisal_per_token,"LCA height, top 1 vs real word, only if likely (5%) + surprisal per token",fourier_transform,39/60,17,22
+glove_likely + glove_top1_if_likely_5pct,"GloVe distance, likely guesses + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,39/60,16,23
+entropy_per_word + self_certainty_per_token,entropy per word + self-certainty per token,fourier_transform,39/60,22,17
+lca_top1 + glove_top1_if_likely_10pct,"LCA height, top 1 vs real word + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,39/60,12,27
+glove_top1 + lca_likely_top3_20pct,"GloVe distance, top 1 vs real word + LCA height, likely guesses, at most 3 (20%)",fourier_transform,39/60,18,21
+glove_top1 + entropy_per_token,"GloVe distance, top 1 vs real word + entropy per token",fourier_transform,39/60,21,18
+glove_top1_if_likely_5pct + emb_likely_top3_5pct,"GloVe distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,39/60,16,23
+glove_top1 + max_prob_per_token,"GloVe distance, top 1 vs real word + max probability per token",fourier_transform,39/60,20,19
+glove_top1_if_likely_5pct + emb_likely_5pct,"GloVe distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,39/60,15,24
+glove_top1_if_likely_5pct + glove_top1_if_likely_20pct,"GloVe distance, top 1 vs real word, only if likely (5%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,39/60,15,24
+lca_likely_top3_20pct + glove_top1_if_likely_5pct,"LCA height, likely guesses, at most 3 (20%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,39/60,14,25
+emb_likely_top3_10pct + max_prob_per_word,"Qwen-embedding distance, likely guesses, at most 3 (10%) + max probability per word",fourier_transform,39/60,21,18
+emb_top3 + renyi_per_word,"Qwen-embedding distance, top 3 guesses + Rényi divergence per word",fourier_transform,39/60,17,22
+emb_likely_5pct + emb_likely_20pct,"Qwen-embedding distance, likely guesses (5%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,39/60,19,20
+glove_top1_if_likely_20pct + emb_top1_if_likely_5pct,"GloVe distance, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,39/60,17,22
+glove_top1_if_likely_20pct + emb_likely_top3_10pct,"GloVe distance, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,39/60,20,19
+glove_likely_top3_10pct + max_prob_per_word,"GloVe distance, likely guesses, at most 3 (10%) + max probability per word",fourier_transform,39/60,16,23
+lca_likely + lca_likely_20pct,"LCA height, likely guesses + LCA height, likely guesses (20%)",fourier_transform,39/60,14,25
+lca_top5 + emb_top1_if_likely_20pct,"LCA height, top 5 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,39/60,22,17
+emb_likely_top3_10pct + entropy_per_token,"Qwen-embedding distance, likely guesses, at most 3 (10%) + entropy per token",fourier_transform,39/60,24,15
+lca_top3 + glove_top1_if_likely_20pct,"LCA height, top 3 guesses + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,39/60,18,21
+lca_top3 + surprisal_per_token,"LCA height, top 3 guesses + surprisal per token",fourier_transform,39/60,23,16
+lca_top5 + emb_top1,"LCA height, top 5 guesses + Qwen-embedding distance, top 1 vs real word",fourier_transform,39/60,19,20
+lca_top5 + emb_top3,"LCA height, top 5 guesses + Qwen-embedding distance, top 3 guesses",fourier_transform,39/60,17,22
+emb_likely_top3_5pct + entropy_per_token,"Qwen-embedding distance, likely guesses, at most 3 (5%) + entropy per token",fourier_transform,39/60,19,20
+emb_likely_top3_5pct + entropy_per_word,"Qwen-embedding distance, likely guesses, at most 3 (5%) + entropy per word",fourier_transform,39/60,20,19
+lca_top5 + glove_likely_top3_20pct,"LCA height, top 5 guesses + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,39/60,18,21
+emb_likely_top3_20pct + entropy_per_token,"Qwen-embedding distance, likely guesses, at most 3 (20%) + entropy per token",fourier_transform,39/60,19,20
+lca_likely_top3_10pct + lca_top1_if_likely_5pct,"LCA height, likely guesses, at most 3 (10%) + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,39/60,16,23
+emb_likely_top3_10pct + emb_top1_if_likely_5pct,"Qwen-embedding distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,39/60,24,15
+lca_likely_top3_5pct + max_prob_per_token,"LCA height, likely guesses, at most 3 (5%) + max probability per token",fourier_transform,39/60,15,24
+lca_likely_top3_5pct + surprisal_per_token,"LCA height, likely guesses, at most 3 (5%) + surprisal per token",fourier_transform,39/60,16,23
+max_prob_per_word + renyi_per_word,max probability per word + Rényi divergence per word,fourier_transform,39/60,16,23
+surprisal_per_word + fisher_rao_per_token,surprisal per word + Fisher-Rao distance per token,fourier_transform,39/60,22,17
+entropy_per_word + fisher_rao_per_token,entropy per word + Fisher-Rao distance per token,fourier_transform,38/60,19,19
+entropy_per_word + fisher_rao_per_word,entropy per word + Fisher-Rao distance per word,fourier_transform,38/60,18,20
+lca_top1 + glove_top1_if_likely_5pct,"LCA height, top 1 vs real word + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,38/60,11,27
+emb_top1_if_likely_5pct + renyi_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + Rényi divergence per word",fourier_transform,38/60,22,16
+glove_likely + max_prob_per_word,"GloVe distance, likely guesses + max probability per word",fourier_transform,38/60,17,21
+surprisal_per_word + renyi_per_token,surprisal per word + Rényi divergence per token,fourier_transform,38/60,22,16
+lca_top1 + emb_likely,"LCA height, top 1 vs real word + Qwen-embedding distance, likely guesses",fourier_transform,38/60,18,20
+glove_likely + entropy_per_word,"GloVe distance, likely guesses + entropy per word",fourier_transform,38/60,19,19
+lca_top1_if_likely_10pct + glove_top1_if_likely_10pct,"LCA height, top 1 vs real word, only if likely (10%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,38/60,13,25
+lca_top1_if_likely_10pct + max_prob_per_word,"LCA height, top 1 vs real word, only if likely (10%) + max probability per word",fourier_transform,38/60,19,19
+lca_top1_if_likely_10pct + emb_likely_top3_5pct,"LCA height, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,38/60,25,13
+glove_likely_top3_5pct + max_prob_per_word,"GloVe distance, likely guesses, at most 3 (5%) + max probability per word",fourier_transform,38/60,17,21
+glove_likely_top3_5pct + glove_top1_if_likely_5pct,"GloVe distance, likely guesses, at most 3 (5%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,38/60,16,22
+lca_top1_if_likely_10pct + self_certainty_per_word,"LCA height, top 1 vs real word, only if likely (10%) + self-certainty per word",fourier_transform,38/60,21,17
+lca_top1_if_likely_10pct + max_prob_per_token,"LCA height, top 1 vs real word, only if likely (10%) + max probability per token",fourier_transform,38/60,18,20
+lca_top1_if_likely_10pct + fisher_rao_per_word,"LCA height, top 1 vs real word, only if likely (10%) + Fisher-Rao distance per word",fourier_transform,38/60,20,18
+glove_likely_5pct + max_prob_per_word,"GloVe distance, likely guesses (5%) + max probability per word",fourier_transform,38/60,18,20
+lca_likely_20pct + glove_top1_if_likely_10pct,"LCA height, likely guesses (20%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,38/60,15,23
+lca_likely_5pct + emb_likely_20pct,"LCA height, likely guesses (5%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,38/60,12,26
+lca_top1_if_likely_20pct + fisher_rao_per_word,"LCA height, top 1 vs real word, only if likely (20%) + Fisher-Rao distance per word",fourier_transform,38/60,28,10
+lca_top3 + lca_likely_top3_10pct,"LCA height, top 3 guesses + LCA height, likely guesses, at most 3 (10%)",fourier_transform,38/60,25,13
+emb_top1_if_likely_10pct + max_prob_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + max probability per word",fourier_transform,38/60,19,19
+lca_likely_top3_20pct + glove_top1_if_likely_20pct,"LCA height, likely guesses, at most 3 (20%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,38/60,16,22
+lca_top1_if_likely_5pct + fisher_rao_per_word,"LCA height, top 1 vs real word, only if likely (5%) + Fisher-Rao distance per word",fourier_transform,38/60,17,21
+glove_top1 + renyi_per_token,"GloVe distance, top 1 vs real word + Rényi divergence per token",fourier_transform,38/60,20,18
+glove_top1 + emb_likely_top3_10pct,"GloVe distance, top 1 vs real word + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,38/60,19,19
+lca_likely_top3_20pct + emb_likely_top3_10pct,"LCA height, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,38/60,19,19
+lca_top1_if_likely_5pct + lca_top1_if_likely_20pct,"LCA height, top 1 vs real word, only if likely (5%) + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,38/60,17,21
+lca_likely_top3_20pct + max_prob_per_token,"LCA height, likely guesses, at most 3 (20%) + max probability per token",fourier_transform,38/60,15,23
+lca_likely_top3_10pct + fisher_rao_per_token,"LCA height, likely guesses, at most 3 (10%) + Fisher-Rao distance per token",fourier_transform,38/60,11,27
+glove_likely_5pct + fisher_rao_per_token,"GloVe distance, likely guesses (5%) + Fisher-Rao distance per token",fourier_transform,38/60,14,24
+lca_top3 + entropy_per_word,"LCA height, top 3 guesses + entropy per word",fourier_transform,38/60,20,18
+glove_top1 + emb_likely_5pct,"GloVe distance, top 1 vs real word + Qwen-embedding distance, likely guesses (5%)",fourier_transform,38/60,15,23
+glove_top1 + emb_likely_top3_5pct,"GloVe distance, top 1 vs real word + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,38/60,18,20
+lca_top1_if_likely_5pct + glove_top1_if_likely_5pct,"LCA height, top 1 vs real word, only if likely (5%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,38/60,16,22
+emb_top5 + glove_top1_if_likely_10pct,"Qwen-embedding distance, top 5 guesses + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,38/60,15,23
+glove_top1_if_likely_10pct + emb_top1_if_likely_5pct,"GloVe distance, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,38/60,15,23
+emb_top3 + self_certainty_per_token,"Qwen-embedding distance, top 3 guesses + self-certainty per token",fourier_transform,38/60,19,19
+emb_likely + emb_likely_20pct,"Qwen-embedding distance, likely guesses + Qwen-embedding distance, likely guesses (20%)",fourier_transform,38/60,20,18
+emb_likely + lca_top1_if_likely_20pct,"Qwen-embedding distance, likely guesses + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,38/60,20,18
+emb_likely + glove_top1_if_likely_5pct,"Qwen-embedding distance, likely guesses + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,38/60,16,22
+emb_top5 + fisher_rao_per_token,"Qwen-embedding distance, top 5 guesses + Fisher-Rao distance per token",fourier_transform,38/60,15,23
+lca_likely + fisher_rao_per_token,"LCA height, likely guesses + Fisher-Rao distance per token",fourier_transform,38/60,11,27
+emb_top3 + lca_likely_20pct,"Qwen-embedding distance, top 3 guesses + LCA height, likely guesses (20%)",fourier_transform,38/60,14,24
+emb_top1 + lca_top1_if_likely_10pct,"Qwen-embedding distance, top 1 vs real word + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,38/60,23,15
+lca_likely + renyi_per_token,"LCA height, likely guesses + Rényi divergence per token",fourier_transform,38/60,14,24
+glove_likely_top3_10pct + renyi_per_word,"GloVe distance, likely guesses, at most 3 (10%) + Rényi divergence per word",fourier_transform,38/60,16,22
+glove_top1 + emb_top1,"GloVe distance, top 1 vs real word + Qwen-embedding distance, top 1 vs real word",fourier_transform,38/60,12,26
+glove_top1 + lca_likely_5pct,"GloVe distance, top 1 vs real word + LCA height, likely guesses (5%)",fourier_transform,38/60,17,21
+emb_top5 + max_prob_per_token,"Qwen-embedding distance, top 5 guesses + max probability per token",fourier_transform,38/60,10,28
+emb_top5 + max_prob_per_word,"Qwen-embedding distance, top 5 guesses + max probability per word",fourier_transform,38/60,10,28
+glove_top1_if_likely_20pct + max_prob_per_word,"GloVe distance, top 1 vs real word, only if likely (20%) + max probability per word",fourier_transform,38/60,20,18
+lca_likely_5pct + lca_top1_if_likely_5pct,"LCA height, likely guesses (5%) + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,38/60,13,25
+lca_likely_20pct + glove_top1_if_likely_20pct,"LCA height, likely guesses (20%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,38/60,16,22
+emb_likely_20pct + surprisal_per_token,"Qwen-embedding distance, likely guesses (20%) + surprisal per token",fourier_transform,38/60,12,26
+lca_top1 + max_prob_per_token,"LCA height, top 1 vs real word + max probability per token",fourier_transform,38/60,13,25
+lca_top1 + surprisal_per_token,"LCA height, top 1 vs real word + surprisal per token",fourier_transform,38/60,14,24
+emb_top1_if_likely_10pct + fisher_rao_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + Fisher-Rao distance per token",fourier_transform,38/60,19,19
+glove_likely_20pct + glove_top1_if_likely_20pct,"GloVe distance, likely guesses (20%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,38/60,18,20
+lca_top3 + glove_top1,"LCA height, top 3 guesses + GloVe distance, top 1 vs real word",fourier_transform,38/60,21,17
+lca_top5 + lca_top1_if_likely_5pct,"LCA height, top 5 guesses + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,38/60,14,24
+emb_top1 + max_prob_per_word,"Qwen-embedding distance, top 1 vs real word + max probability per word",fourier_transform,38/60,14,24
+emb_top1 + emb_top1_if_likely_5pct,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,38/60,21,17
+lca_likely_5pct + emb_likely_top3_20pct,"LCA height, likely guesses (5%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,38/60,13,25
+lca_top3 + max_prob_per_token,"LCA height, top 3 guesses + max probability per token",fourier_transform,38/60,13,25
+emb_likely + emb_likely_top3_20pct,"Qwen-embedding distance, likely guesses + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,38/60,19,19
+emb_likely_top3_20pct + surprisal_per_token,"Qwen-embedding distance, likely guesses, at most 3 (20%) + surprisal per token",fourier_transform,38/60,13,25
+lca_likely_20pct + glove_likely_5pct,"LCA height, likely guesses (20%) + GloVe distance, likely guesses (5%)",fourier_transform,38/60,18,20
+emb_likely_top3_20pct + emb_top1_if_likely_5pct,"Qwen-embedding distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,38/60,15,23
+lca_top5 + lca_likely_top3_20pct,"LCA height, top 5 guesses + LCA height, likely guesses, at most 3 (20%)",fourier_transform,38/60,22,16
+glove_likely_20pct + glove_top1_if_likely_5pct,"GloVe distance, likely guesses (20%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,37/60,18,19
+emb_likely + emb_likely_top3_10pct,"Qwen-embedding distance, likely guesses + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,37/60,14,23
+lca_likely_5pct + surprisal_per_token,"LCA height, likely guesses (5%) + surprisal per token",fourier_transform,37/60,14,23
+lca_likely_20pct + max_prob_per_token,"LCA height, likely guesses (20%) + max probability per token",fourier_transform,37/60,12,25
+lca_likely_20pct + fisher_rao_per_token,"LCA height, likely guesses (20%) + Fisher-Rao distance per token",fourier_transform,37/60,17,20
+emb_top1 + entropy_per_token,"Qwen-embedding distance, top 1 vs real word + entropy per token",fourier_transform,37/60,14,23
+lca_top1_if_likely_20pct + glove_top1_if_likely_20pct,"LCA height, top 1 vs real word, only if likely (20%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,37/60,17,20
+lca_top1_if_likely_20pct + glove_likely_20pct,"LCA height, top 1 vs real word, only if likely (20%) + GloVe distance, likely guesses (20%)",fourier_transform,37/60,21,16
+lca_top1 + emb_likely_top3_10pct,"LCA height, top 1 vs real word + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,37/60,16,21
+surprisal_per_word + fisher_rao_per_word,surprisal per word + Fisher-Rao distance per word,fourier_transform,37/60,23,14
+glove_likely_5pct + glove_likely_top3_10pct,"GloVe distance, likely guesses (5%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,37/60,27,10
+lca_top1_if_likely_20pct + emb_likely_top3_10pct,"LCA height, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,37/60,18,19
+lca_top5 + renyi_per_word,"LCA height, top 5 guesses + Rényi divergence per word",fourier_transform,37/60,22,15
+emb_likely_5pct + max_prob_per_word,"Qwen-embedding distance, likely guesses (5%) + max probability per word",fourier_transform,37/60,17,20
+lca_top5 + self_certainty_per_token,"LCA height, top 5 guesses + self-certainty per token",fourier_transform,37/60,19,18
+emb_likely_20pct + emb_likely_top3_5pct,"Qwen-embedding distance, likely guesses (20%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,37/60,20,17
+lca_likely + lca_top1_if_likely_10pct,"LCA height, likely guesses + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,37/60,17,20
+lca_top1 + lca_top3,"LCA height, top 1 vs real word + LCA height, top 3 guesses",fourier_transform,37/60,19,18
+lca_top1 + lca_likely_20pct,"LCA height, top 1 vs real word + LCA height, likely guesses (20%)",fourier_transform,37/60,17,20
+lca_top1 + emb_likely_top3_5pct,"LCA height, top 1 vs real word + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,37/60,12,25
+emb_top1_if_likely_5pct + max_prob_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + max probability per word",fourier_transform,37/60,20,17
+lca_top3 + renyi_per_token,"LCA height, top 3 guesses + Rényi divergence per token",fourier_transform,37/60,19,18
+lca_top1 + glove_top1,"LCA height, top 1 vs real word + GloVe distance, top 1 vs real word",fourier_transform,37/60,12,25
+emb_top1_if_likely_10pct + self_certainty_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + self-certainty per word",fourier_transform,37/60,20,17
+lca_top1 + fisher_rao_per_token,"LCA height, top 1 vs real word + Fisher-Rao distance per token",fourier_transform,37/60,13,24
+glove_top1 + self_certainty_per_token,"GloVe distance, top 1 vs real word + self-certainty per token",fourier_transform,37/60,17,20
+lca_likely_top3_20pct + glove_likely_top3_5pct,"LCA height, likely guesses, at most 3 (20%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,37/60,16,21
+glove_top1 + entropy_per_word,"GloVe distance, top 1 vs real word + entropy per word",fourier_transform,37/60,21,16
+lca_likely_top3_20pct + glove_likely_top3_10pct,"LCA height, likely guesses, at most 3 (20%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,37/60,16,21
+emb_top1_if_likely_5pct + renyi_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + Rényi divergence per token",fourier_transform,37/60,18,19
+lca_likely_top3_20pct + glove_top1_if_likely_10pct,"LCA height, likely guesses, at most 3 (20%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,37/60,11,26
+glove_likely_5pct + emb_likely_20pct,"GloVe distance, likely guesses (5%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,37/60,16,21
+lca_top3 + lca_likely_top3_20pct,"LCA height, top 3 guesses + LCA height, likely guesses, at most 3 (20%)",fourier_transform,37/60,18,19
+lca_likely_20pct + lca_top1_if_likely_10pct,"LCA height, likely guesses (20%) + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,37/60,17,20
+lca_top1_if_likely_20pct + emb_top1_if_likely_10pct,"LCA height, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,37/60,20,17
+lca_top1_if_likely_10pct + fisher_rao_per_token,"LCA height, top 1 vs real word, only if likely (10%) + Fisher-Rao distance per token",fourier_transform,37/60,22,15
+emb_top1 + lca_likely_top3_10pct,"Qwen-embedding distance, top 1 vs real word + LCA height, likely guesses, at most 3 (10%)",fourier_transform,37/60,10,27
+lca_top1_if_likely_10pct + glove_top1_if_likely_20pct,"LCA height, top 1 vs real word, only if likely (10%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,37/60,19,18
+glove_top1 + glove_likely_top3_5pct,"GloVe distance, top 1 vs real word + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,37/60,14,23
+glove_top1 + glove_top1_if_likely_20pct,"GloVe distance, top 1 vs real word + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,37/60,21,16
+glove_likely + lca_top1_if_likely_10pct,"GloVe distance, likely guesses + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,37/60,25,12
+emb_top3 + lca_top1_if_likely_20pct,"Qwen-embedding distance, top 3 guesses + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,37/60,13,24
+glove_likely_top3_10pct + surprisal_per_word,"GloVe distance, likely guesses, at most 3 (10%) + surprisal per word",fourier_transform,37/60,20,17
+lca_likely_top3_5pct + max_prob_per_word,"LCA height, likely guesses, at most 3 (5%) + max probability per word",fourier_transform,37/60,9,28
+lca_likely_top3_5pct + renyi_per_token,"LCA height, likely guesses, at most 3 (5%) + Rényi divergence per token",fourier_transform,37/60,17,20
+emb_likely_20pct + renyi_per_token,"Qwen-embedding distance, likely guesses (20%) + Rényi divergence per token",fourier_transform,37/60,12,25
+lca_likely_top3_5pct + surprisal_per_word,"LCA height, likely guesses, at most 3 (5%) + surprisal per word",fourier_transform,37/60,24,13
+emb_likely + surprisal_per_token,"Qwen-embedding distance, likely guesses + surprisal per token",fourier_transform,37/60,20,17
+lca_likely_top3_10pct + lca_top1_if_likely_10pct,"LCA height, likely guesses, at most 3 (10%) + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,37/60,18,19
+glove_likely_20pct + surprisal_per_token,"GloVe distance, likely guesses (20%) + surprisal per token",fourier_transform,37/60,23,14
+lca_top5 + glove_top1_if_likely_10pct,"LCA height, top 5 guesses + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,37/60,17,20
+lca_top1_if_likely_5pct + max_prob_per_token,"LCA height, top 1 vs real word, only if likely (5%) + max probability per token",fourier_transform,37/60,14,23
+emb_top3 + fisher_rao_per_token,"Qwen-embedding distance, top 3 guesses + Fisher-Rao distance per token",fourier_transform,37/60,22,15
+lca_top1_if_likely_5pct + glove_top1_if_likely_10pct,"LCA height, top 1 vs real word, only if likely (5%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,37/60,17,20
+lca_top1_if_likely_5pct + glove_likely_20pct,"LCA height, top 1 vs real word, only if likely (5%) + GloVe distance, likely guesses (20%)",fourier_transform,37/60,13,24
+glove_top1_if_likely_20pct + renyi_per_token,"GloVe distance, top 1 vs real word, only if likely (20%) + Rényi divergence per token",fourier_transform,37/60,14,23
+lca_likely + self_certainty_per_token,"LCA height, likely guesses + self-certainty per token",fourier_transform,37/60,13,24
+lca_top1_if_likely_5pct + fisher_rao_per_token,"LCA height, top 1 vs real word, only if likely (5%) + Fisher-Rao distance per token",fourier_transform,37/60,15,22
+lca_top1_if_likely_5pct + emb_likely_top3_20pct,"LCA height, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,37/60,14,23
+glove_top1_if_likely_5pct + emb_likely_top3_20pct,"GloVe distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,37/60,10,27
+lca_top1_if_likely_5pct + emb_top1_if_likely_5pct,"LCA height, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,37/60,14,23
+glove_top1_if_likely_10pct + emb_top1_if_likely_10pct,"GloVe distance, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,37/60,21,16
+glove_top1_if_likely_5pct + emb_likely_20pct,"GloVe distance, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,37/60,10,27
+glove_top1 + glove_likely_top3_10pct,"GloVe distance, top 1 vs real word + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,37/60,13,24
+self_certainty_per_word + entropy_per_token,self-certainty per word + entropy per token,fourier_transform,37/60,13,24
+lca_top1 + emb_likely_5pct,"LCA height, top 1 vs real word + Qwen-embedding distance, likely guesses (5%)",fourier_transform,36/60,12,24
+renyi_per_token + fisher_rao_per_token,Rényi divergence per token + Fisher-Rao distance per token,fourier_transform,36/60,17,19
+emb_likely_top3_5pct + max_prob_per_word,"Qwen-embedding distance, likely guesses, at most 3 (5%) + max probability per word",fourier_transform,36/60,17,19
+emb_likely_top3_5pct + emb_likely_top3_20pct,"Qwen-embedding distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,36/60,20,16
+lca_top5 + self_certainty_per_word,"LCA height, top 5 guesses + self-certainty per word",fourier_transform,36/60,12,24
+lca_likely + lca_likely_top3_10pct,"LCA height, likely guesses + LCA height, likely guesses, at most 3 (10%)",fourier_transform,36/60,15,21
+emb_likely_5pct + emb_top1_if_likely_5pct,"Qwen-embedding distance, likely guesses (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,36/60,13,23
+emb_likely_5pct + renyi_per_word,"Qwen-embedding distance, likely guesses (5%) + Rényi divergence per word",fourier_transform,36/60,11,25
+lca_top5 + fisher_rao_per_token,"LCA height, top 5 guesses + Fisher-Rao distance per token",fourier_transform,36/60,16,20
+lca_top1_if_likely_10pct + renyi_per_word,"LCA height, top 1 vs real word, only if likely (10%) + Rényi divergence per word",fourier_transform,36/60,18,18
+lca_top1_if_likely_20pct + renyi_per_token,"LCA height, top 1 vs real word, only if likely (20%) + Rényi divergence per token",fourier_transform,36/60,24,12
+max_prob_per_word + entropy_per_word,max probability per word + entropy per word,fourier_transform,36/60,21,15
+lca_top3 + entropy_per_token,"LCA height, top 3 guesses + entropy per token",fourier_transform,36/60,19,17
+lca_top3 + self_certainty_per_token,"LCA height, top 3 guesses + self-certainty per token",fourier_transform,36/60,16,20
+lca_top3 + emb_top1_if_likely_5pct,"LCA height, top 3 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,36/60,17,19
+glove_likely_5pct + emb_top1_if_likely_5pct,"GloVe distance, likely guesses (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,36/60,14,22
+emb_likely_20pct + renyi_per_word,"Qwen-embedding distance, likely guesses (20%) + Rényi divergence per word",fourier_transform,36/60,13,23
+emb_likely_top3_5pct + renyi_per_word,"Qwen-embedding distance, likely guesses, at most 3 (5%) + Rényi divergence per word",fourier_transform,36/60,12,24
+glove_top1_if_likely_5pct + glove_top1_if_likely_10pct,"GloVe distance, top 1 vs real word, only if likely (5%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,36/60,12,24
+glove_likely_top3_20pct + renyi_per_token,"GloVe distance, likely guesses, at most 3 (20%) + Rényi divergence per token",fourier_transform,36/60,13,23
+lca_likely_top3_10pct + renyi_per_word,"LCA height, likely guesses, at most 3 (10%) + Rényi divergence per word",fourier_transform,36/60,10,26
+lca_likely_top3_10pct + emb_likely_top3_10pct,"LCA height, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,36/60,15,21
+lca_top1_if_likely_10pct + glove_likely_5pct,"LCA height, top 1 vs real word, only if likely (10%) + GloVe distance, likely guesses (5%)",fourier_transform,36/60,27,9
+emb_top5 + lca_top1_if_likely_20pct,"Qwen-embedding distance, top 5 guesses + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,36/60,22,14
+emb_likely + lca_likely_top3_10pct,"Qwen-embedding distance, likely guesses + LCA height, likely guesses, at most 3 (10%)",fourier_transform,36/60,17,19
+lca_top1_if_likely_5pct + emb_likely_20pct,"LCA height, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,36/60,13,23
+glove_top1 + lca_likely_top3_5pct,"GloVe distance, top 1 vs real word + LCA height, likely guesses, at most 3 (5%)",fourier_transform,36/60,14,22
+glove_top1 + lca_likely_20pct,"GloVe distance, top 1 vs real word + LCA height, likely guesses (20%)",fourier_transform,36/60,14,22
+glove_likely_top3_10pct + glove_top1_if_likely_5pct,"GloVe distance, likely guesses, at most 3 (10%) + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,36/60,13,23
+glove_likely_top3_10pct + self_certainty_per_word,"GloVe distance, likely guesses, at most 3 (10%) + self-certainty per word",fourier_transform,36/60,14,22
+lca_top1_if_likely_5pct + emb_top1_if_likely_20pct,"LCA height, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (20%)",fourier_transform,36/60,16,20
+emb_top3 + glove_likely_20pct,"Qwen-embedding distance, top 3 guesses + GloVe distance, likely guesses (20%)",fourier_transform,36/60,18,18
+emb_top5 + emb_top1_if_likely_10pct,"Qwen-embedding distance, top 5 guesses + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,36/60,19,17
+emb_likely_20pct + max_prob_per_token,"Qwen-embedding distance, likely guesses (20%) + max probability per token",fourier_transform,36/60,12,24
+lca_likely_top3_10pct + emb_likely_top3_5pct,"LCA height, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,36/60,13,23
+glove_top1_if_likely_10pct + max_prob_per_word,"GloVe distance, top 1 vs real word, only if likely (10%) + max probability per word",fourier_transform,36/60,15,21
+lca_likely_top3_20pct + surprisal_per_token,"LCA height, likely guesses, at most 3 (20%) + surprisal per token",fourier_transform,36/60,14,22
+lca_likely_top3_20pct + lca_top1_if_likely_5pct,"LCA height, likely guesses, at most 3 (20%) + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,36/60,10,26
+lca_likely_top3_20pct + glove_likely_5pct,"LCA height, likely guesses, at most 3 (20%) + GloVe distance, likely guesses (5%)",fourier_transform,36/60,14,22
+glove_likely_top3_20pct + entropy_per_word,"GloVe distance, likely guesses, at most 3 (20%) + entropy per word",fourier_transform,36/60,25,11
+lca_likely_top3_10pct + renyi_per_token,"LCA height, likely guesses, at most 3 (10%) + Rényi divergence per token",fourier_transform,36/60,12,24
+lca_top3 + lca_top1_if_likely_5pct,"LCA height, top 3 guesses + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,36/60,15,21
+emb_top1_if_likely_20pct + renyi_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (20%) + Rényi divergence per token",fourier_transform,36/60,15,21
+emb_likely_top3_10pct + fisher_rao_per_token,"Qwen-embedding distance, likely guesses, at most 3 (10%) + Fisher-Rao distance per token",fourier_transform,36/60,25,11
+emb_likely + emb_top1_if_likely_5pct,"Qwen-embedding distance, likely guesses + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,36/60,24,12
+lca_likely_5pct + max_prob_per_token,"LCA height, likely guesses (5%) + max probability per token",fourier_transform,36/60,18,18
+fisher_rao_per_word + fisher_rao_per_token,Fisher-Rao distance per word + Fisher-Rao distance per token,fourier_transform,36/60,21,15
+emb_likely_top3_20pct + renyi_per_word,"Qwen-embedding distance, likely guesses, at most 3 (20%) + Rényi divergence per word",fourier_transform,36/60,13,23
+emb_likely_top3_20pct + renyi_per_token,"Qwen-embedding distance, likely guesses, at most 3 (20%) + Rényi divergence per token",fourier_transform,35/60,11,24
+emb_likely_top3_20pct + entropy_per_word,"Qwen-embedding distance, likely guesses, at most 3 (20%) + entropy per word",fourier_transform,35/60,25,10
+lca_likely_5pct + renyi_per_word,"LCA height, likely guesses (5%) + Rényi divergence per word",fourier_transform,35/60,15,20
+emb_top1_if_likely_5pct + fisher_rao_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + Fisher-Rao distance per word",fourier_transform,35/60,24,11
+glove_likely_20pct + entropy_per_word,"GloVe distance, likely guesses (20%) + entropy per word",fourier_transform,35/60,22,13
+emb_likely_top3_10pct + renyi_per_word,"Qwen-embedding distance, likely guesses, at most 3 (10%) + Rényi divergence per word",fourier_transform,35/60,13,22
+emb_likely_top3_10pct + surprisal_per_token,"Qwen-embedding distance, likely guesses, at most 3 (10%) + surprisal per token",fourier_transform,35/60,17,18
+lca_top5 + lca_likely_5pct,"LCA height, top 5 guesses + LCA height, likely guesses (5%)",fourier_transform,35/60,10,25
+lca_likely_top3_5pct + lca_likely_top3_20pct,"LCA height, likely guesses, at most 3 (5%) + LCA height, likely guesses, at most 3 (20%)",fourier_transform,35/60,11,24
+lca_likely_top3_5pct + lca_top1_if_likely_10pct,"LCA height, likely guesses, at most 3 (5%) + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,35/60,19,16
+emb_top1 + surprisal_per_token,"Qwen-embedding distance, top 1 vs real word + surprisal per token",fourier_transform,35/60,14,21
+lca_likely_top3_10pct + emb_likely_5pct,"LCA height, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,35/60,12,23
+glove_likely_top3_20pct + surprisal_per_token,"GloVe distance, likely guesses, at most 3 (20%) + surprisal per token",fourier_transform,35/60,19,16
+emb_likely + lca_likely_5pct,"Qwen-embedding distance, likely guesses + LCA height, likely guesses (5%)",fourier_transform,35/60,19,16
+emb_likely + glove_likely_top3_10pct,"Qwen-embedding distance, likely guesses + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,35/60,18,17
+lca_likely_top3_10pct + max_prob_per_token,"LCA height, likely guesses, at most 3 (10%) + max probability per token",fourier_transform,35/60,10,25
+lca_top1_if_likely_5pct + lca_top1_if_likely_10pct,"LCA height, top 1 vs real word, only if likely (5%) + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,35/60,15,20
+lca_top1_if_likely_20pct + glove_likely_top3_20pct,"LCA height, top 1 vs real word, only if likely (20%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,35/60,14,21
+lca_top1_if_likely_10pct + renyi_per_token,"LCA height, top 1 vs real word, only if likely (10%) + Rényi divergence per token",fourier_transform,35/60,19,16
+emb_top1 + glove_likely_top3_10pct,"Qwen-embedding distance, top 1 vs real word + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,35/60,11,24
+lca_likely_top3_10pct + glove_likely_top3_5pct,"LCA height, likely guesses, at most 3 (10%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,35/60,11,24
+lca_likely_top3_10pct + glove_likely_5pct,"LCA height, likely guesses, at most 3 (10%) + GloVe distance, likely guesses (5%)",fourier_transform,35/60,14,21
+lca_likely_top3_5pct + renyi_per_word,"LCA height, likely guesses, at most 3 (5%) + Rényi divergence per word",fourier_transform,35/60,13,22
+glove_top1_if_likely_20pct + emb_likely_5pct,"GloVe distance, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,35/60,16,19
+lca_likely + renyi_per_word,"LCA height, likely guesses + Rényi divergence per word",fourier_transform,35/60,10,25
+emb_top1 + lca_top1_if_likely_20pct,"Qwen-embedding distance, top 1 vs real word + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,35/60,24,11
+emb_top1 + lca_likely_top3_20pct,"Qwen-embedding distance, top 1 vs real word + LCA height, likely guesses, at most 3 (20%)",fourier_transform,35/60,14,21
+glove_likely_top3_10pct + emb_likely_top3_20pct,"GloVe distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,35/60,13,22
+glove_likely_top3_10pct + emb_likely_top3_10pct,"GloVe distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,35/60,18,17
+lca_top1_if_likely_5pct + renyi_per_word,"LCA height, top 1 vs real word, only if likely (5%) + Rényi divergence per word",fourier_transform,35/60,16,19
+emb_top3 + glove_likely_top3_10pct,"Qwen-embedding distance, top 3 guesses + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,35/60,17,18
+lca_top1_if_likely_5pct + self_certainty_per_word,"LCA height, top 1 vs real word, only if likely (5%) + self-certainty per word",fourier_transform,35/60,12,23
+emb_top1 + renyi_per_token,"Qwen-embedding distance, top 1 vs real word + Rényi divergence per token",fourier_transform,35/60,14,21
+lca_top1_if_likely_5pct + glove_likely_top3_20pct,"LCA height, top 1 vs real word, only if likely (5%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,35/60,12,23
+emb_likely + lca_likely_20pct,"Qwen-embedding distance, likely guesses + LCA height, likely guesses (20%)",fourier_transform,35/60,17,18
+glove_top1 + emb_likely,"GloVe distance, top 1 vs real word + Qwen-embedding distance, likely guesses",fourier_transform,35/60,18,17
+emb_likely_20pct + entropy_per_word,"Qwen-embedding distance, likely guesses (20%) + entropy per word",fourier_transform,35/60,26,9
+lca_top1_if_likely_10pct + glove_likely_top3_20pct,"LCA height, top 1 vs real word, only if likely (10%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,35/60,16,19
+glove_likely_top3_5pct + emb_top1_if_likely_5pct,"GloVe distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,35/60,21,14
+glove_likely_top3_5pct + renyi_per_word,"GloVe distance, likely guesses, at most 3 (5%) + Rényi divergence per word",fourier_transform,35/60,14,21
+self_certainty_per_word + renyi_per_word,self-certainty per word + Rényi divergence per word,fourier_transform,35/60,11,24
+max_prob_per_word + self_certainty_per_word,max probability per word + self-certainty per word,fourier_transform,35/60,12,23
+glove_likely_5pct + emb_likely_top3_20pct,"GloVe distance, likely guesses (5%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,35/60,15,20
+emb_likely + renyi_per_word,"Qwen-embedding distance, likely guesses + Rényi divergence per word",fourier_transform,35/60,13,22
+lca_likely + lca_top1_if_likely_20pct,"LCA height, likely guesses + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,35/60,15,20
+lca_likely + glove_top1,"LCA height, likely guesses + GloVe distance, top 1 vs real word",fourier_transform,35/60,9,26
+emb_likely_5pct + renyi_per_token,"Qwen-embedding distance, likely guesses (5%) + Rényi divergence per token",fourier_transform,35/60,9,26
+glove_top1_if_likely_10pct + emb_likely_top3_20pct,"GloVe distance, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,35/60,10,25
+lca_likely_top3_10pct + self_certainty_per_word,"LCA height, likely guesses, at most 3 (10%) + self-certainty per word",fourier_transform,34/60,9,25
+emb_likely + glove_top1_if_likely_10pct,"Qwen-embedding distance, likely guesses + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,34/60,13,21
+fisher_rao_per_word + max_prob_per_token,Fisher-Rao distance per word + max probability per token,fourier_transform,34/60,17,17
+lca_top3 + glove_top1_if_likely_5pct,"LCA height, top 3 guesses + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,34/60,16,18
+lca_top3 + glove_top1_if_likely_10pct,"LCA height, top 3 guesses + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,34/60,21,13
+lca_likely_top3_10pct + emb_likely_20pct,"LCA height, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,34/60,9,25
+lca_likely_top3_10pct + emb_likely_top3_20pct,"LCA height, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,34/60,10,24
+glove_top1 + lca_likely_top3_10pct,"GloVe distance, top 1 vs real word + LCA height, likely guesses, at most 3 (10%)",fourier_transform,34/60,10,24
+glove_top1 + self_certainty_per_word,"GloVe distance, top 1 vs real word + self-certainty per word",fourier_transform,34/60,8,26
+glove_top1 + glove_top1_if_likely_5pct,"GloVe distance, top 1 vs real word + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,34/60,10,24
+glove_likely_top3_20pct + emb_top1_if_likely_10pct,"GloVe distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, top 1 vs real word, only if likely (10%)",fourier_transform,34/60,14,20
+lca_likely_top3_20pct + emb_likely_20pct,"LCA height, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,34/60,13,21
+glove_top1 + max_prob_per_word,"GloVe distance, top 1 vs real word + max probability per word",fourier_transform,34/60,18,16
+emb_likely_top3_5pct + surprisal_per_token,"Qwen-embedding distance, likely guesses, at most 3 (5%) + surprisal per token",fourier_transform,34/60,13,21
+lca_top1 + lca_top1_if_likely_20pct,"LCA height, top 1 vs real word + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,34/60,16,18
+lca_top1 + renyi_per_word,"LCA height, top 1 vs real word + Rényi divergence per word",fourier_transform,34/60,8,26
+emb_top1_if_likely_5pct + self_certainty_per_token,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + self-certainty per token",fourier_transform,34/60,21,13
+emb_top1_if_likely_10pct + fisher_rao_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (10%) + Fisher-Rao distance per word",fourier_transform,34/60,24,10
+glove_likely + lca_top1_if_likely_5pct,"GloVe distance, likely guesses + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,34/60,28,6
+lca_likely + emb_likely_top3_5pct,"LCA height, likely guesses + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,34/60,16,18
+lca_likely + max_prob_per_word,"LCA height, likely guesses + max probability per word",fourier_transform,34/60,11,23
+lca_likely_top3_5pct + glove_top1_if_likely_20pct,"LCA height, likely guesses, at most 3 (5%) + GloVe distance, top 1 vs real word, only if likely (20%)",fourier_transform,34/60,12,22
+lca_likely + emb_likely_20pct,"LCA height, likely guesses + Qwen-embedding distance, likely guesses (20%)",fourier_transform,34/60,14,20
+lca_likely_top3_5pct + lca_top1_if_likely_20pct,"LCA height, likely guesses, at most 3 (5%) + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,34/60,20,14
+lca_top1_if_likely_20pct + glove_top1_if_likely_10pct,"LCA height, top 1 vs real word, only if likely (20%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,34/60,16,18
+emb_top5 + self_certainty_per_token,"Qwen-embedding distance, top 5 guesses + self-certainty per token",fourier_transform,34/60,21,13
+lca_likely_top3_5pct + self_certainty_per_token,"LCA height, likely guesses, at most 3 (5%) + self-certainty per token",fourier_transform,34/60,14,20
+emb_top1 + glove_likely_5pct,"Qwen-embedding distance, top 1 vs real word + GloVe distance, likely guesses (5%)",fourier_transform,34/60,16,18
+glove_top1_if_likely_20pct + fisher_rao_per_word,"GloVe distance, top 1 vs real word, only if likely (20%) + Fisher-Rao distance per word",fourier_transform,34/60,9,25
+lca_top1_if_likely_10pct + glove_likely_20pct,"LCA height, top 1 vs real word, only if likely (10%) + GloVe distance, likely guesses (20%)",fourier_transform,34/60,15,19
+lca_top1_if_likely_5pct + entropy_per_token,"LCA height, top 1 vs real word, only if likely (5%) + entropy per token",fourier_transform,34/60,14,20
+emb_top3 + lca_likely_top3_10pct,"Qwen-embedding distance, top 3 guesses + LCA height, likely guesses, at most 3 (10%)",fourier_transform,34/60,22,12
+glove_likely_top3_10pct + surprisal_per_token,"GloVe distance, likely guesses, at most 3 (10%) + surprisal per token",fourier_transform,34/60,15,19
+glove_likely_top3_10pct + emb_likely_5pct,"GloVe distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,34/60,23,11
+glove_top1_if_likely_5pct + fisher_rao_per_token,"GloVe distance, top 1 vs real word, only if likely (5%) + Fisher-Rao distance per token",fourier_transform,34/60,22,12
+emb_top1 + lca_likely_20pct,"Qwen-embedding distance, top 1 vs real word + LCA height, likely guesses (20%)",fourier_transform,34/60,9,25
+emb_likely_5pct + self_certainty_per_word,"Qwen-embedding distance, likely guesses (5%) + self-certainty per word",fourier_transform,34/60,14,20
+lca_likely + emb_top1,"LCA height, likely guesses + Qwen-embedding distance, top 1 vs real word",fourier_transform,34/60,10,24
+glove_top1_if_likely_5pct + self_certainty_per_token,"GloVe distance, top 1 vs real word, only if likely (5%) + self-certainty per token",fourier_transform,34/60,18,16
+lca_likely_5pct + lca_likely_top3_5pct,"LCA height, likely guesses (5%) + LCA height, likely guesses, at most 3 (5%)",fourier_transform,34/60,14,20
+lca_likely_5pct + glove_likely_20pct,"LCA height, likely guesses (5%) + GloVe distance, likely guesses (20%)",fourier_transform,34/60,11,23
+emb_likely_20pct + fisher_rao_per_token,"Qwen-embedding distance, likely guesses (20%) + Fisher-Rao distance per token",fourier_transform,34/60,13,21
+emb_likely_top3_5pct + emb_likely_top3_10pct,"Qwen-embedding distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,34/60,14,20
+glove_likely + fisher_rao_per_token,"GloVe distance, likely guesses + Fisher-Rao distance per token",fourier_transform,34/60,16,18
+glove_likely_top3_5pct + glove_likely_top3_10pct,"GloVe distance, likely guesses, at most 3 (5%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,34/60,18,16
+glove_likely_top3_5pct + self_certainty_per_word,"GloVe distance, likely guesses, at most 3 (5%) + self-certainty per word",fourier_transform,34/60,13,21
+glove_likely + surprisal_per_word,"GloVe distance, likely guesses + surprisal per word",fourier_transform,34/60,17,17
+entropy_per_word + renyi_per_token,entropy per word + Rényi divergence per token,fourier_transform,34/60,19,15
+max_prob_per_word + entropy_per_token,max probability per word + entropy per token,fourier_transform,34/60,21,13
+max_prob_per_word + self_certainty_per_token,max probability per word + self-certainty per token,fourier_transform,34/60,15,19
+max_prob_per_token + renyi_per_token,max probability per token + Rényi divergence per token,fourier_transform,34/60,11,23
+entropy_per_token + renyi_per_token,entropy per token + Rényi divergence per token,fourier_transform,33/60,16,17
+lca_likely_20pct + lca_likely_top3_10pct,"LCA height, likely guesses (20%) + LCA height, likely guesses, at most 3 (10%)",fourier_transform,33/60,10,23
+lca_likely_5pct + emb_likely_top3_10pct,"LCA height, likely guesses (5%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,33/60,17,16
+lca_likely_5pct + self_certainty_per_word,"LCA height, likely guesses (5%) + self-certainty per word",fourier_transform,33/60,12,21
+lca_likely_5pct + max_prob_per_word,"LCA height, likely guesses (5%) + max probability per word",fourier_transform,33/60,8,25
+glove_likely_20pct + glove_top1_if_likely_10pct,"GloVe distance, likely guesses (20%) + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,33/60,15,18
+glove_likely_20pct + max_prob_per_word,"GloVe distance, likely guesses (20%) + max probability per word",fourier_transform,33/60,21,12
+glove_likely + emb_top1_if_likely_5pct,"GloVe distance, likely guesses + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,33/60,17,16
+lca_top5 + glove_likely_20pct,"LCA height, top 5 guesses + GloVe distance, likely guesses (20%)",fourier_transform,33/60,22,11
+emb_likely_top3_10pct + max_prob_per_token,"Qwen-embedding distance, likely guesses, at most 3 (10%) + max probability per token",fourier_transform,33/60,15,18
+lca_top1 + lca_likely_top3_10pct,"LCA height, top 1 vs real word + LCA height, likely guesses, at most 3 (10%)",fourier_transform,33/60,7,26
+glove_likely_top3_5pct + max_prob_per_token,"GloVe distance, likely guesses, at most 3 (5%) + max probability per token",fourier_transform,33/60,16,17
+lca_top1_if_likely_10pct + emb_likely_5pct,"LCA height, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,33/60,26,7
+lca_likely + emb_top3,"LCA height, likely guesses + Qwen-embedding distance, top 3 guesses",fourier_transform,33/60,15,18
+glove_top1 + emb_top5,"GloVe distance, top 1 vs real word + Qwen-embedding distance, top 5 guesses",fourier_transform,33/60,11,22
+glove_top1 + glove_likely,"GloVe distance, top 1 vs real word + GloVe distance, likely guesses",fourier_transform,33/60,11,22
+lca_likely + max_prob_per_token,"LCA height, likely guesses + max probability per token",fourier_transform,33/60,6,27
+glove_likely_top3_10pct + emb_likely_20pct,"GloVe distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,33/60,11,22
+emb_top1 + lca_top1_if_likely_5pct,"Qwen-embedding distance, top 1 vs real word + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,33/60,13,20
+emb_likely_5pct + surprisal_per_token,"Qwen-embedding distance, likely guesses (5%) + surprisal per token",fourier_transform,33/60,11,22
+emb_likely_top3_5pct + emb_top1_if_likely_5pct,"Qwen-embedding distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,33/60,11,22
+lca_likely + glove_likely_top3_20pct,"LCA height, likely guesses + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,33/60,14,19
+emb_top1 + emb_likely_top3_10pct,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,33/60,11,22
+glove_likely_5pct + renyi_per_word,"GloVe distance, likely guesses (5%) + Rényi divergence per word",fourier_transform,33/60,13,20
+glove_likely + surprisal_per_token,"GloVe distance, likely guesses + surprisal per token",fourier_transform,33/60,11,22
+glove_likely + self_certainty_per_word,"GloVe distance, likely guesses + self-certainty per word",fourier_transform,33/60,14,19
+lca_likely_5pct + lca_likely_20pct,"LCA height, likely guesses (5%) + LCA height, likely guesses (20%)",fourier_transform,33/60,13,20
+lca_likely_20pct + emb_likely_top3_10pct,"LCA height, likely guesses (20%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,33/60,18,15
+emb_likely_top3_5pct + renyi_per_token,"Qwen-embedding distance, likely guesses, at most 3 (5%) + Rényi divergence per token",fourier_transform,33/60,9,24
+max_prob_per_word + fisher_rao_per_token,max probability per word + Fisher-Rao distance per token,fourier_transform,33/60,13,20
+glove_likely_top3_20pct + emb_likely_5pct,"GloVe distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,33/60,22,11
+glove_likely_top3_10pct + fisher_rao_per_token,"GloVe distance, likely guesses, at most 3 (10%) + Fisher-Rao distance per token",fourier_transform,33/60,17,16
+max_prob_per_word + renyi_per_token,max probability per word + Rényi divergence per token,fourier_transform,33/60,15,18
+lca_top3 + glove_likely_top3_5pct,"LCA height, top 3 guesses + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,33/60,18,15
+lca_top1 + glove_likely_top3_5pct,"LCA height, top 1 vs real word + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,33/60,10,23
+emb_likely_top3_20pct + fisher_rao_per_token,"Qwen-embedding distance, likely guesses, at most 3 (20%) + Fisher-Rao distance per token",fourier_transform,33/60,13,20
+lca_top1 + glove_likely_5pct,"LCA height, top 1 vs real word + GloVe distance, likely guesses (5%)",fourier_transform,33/60,9,24
+glove_top1 + glove_top1_if_likely_10pct,"GloVe distance, top 1 vs real word + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,33/60,16,17
+glove_top1_if_likely_10pct + renyi_per_word,"GloVe distance, top 1 vs real word, only if likely (10%) + Rényi divergence per word",fourier_transform,33/60,14,19
+glove_top1_if_likely_5pct + fisher_rao_per_word,"GloVe distance, top 1 vs real word, only if likely (5%) + Fisher-Rao distance per word",fourier_transform,33/60,15,18
+glove_likely_top3_10pct + emb_top1_if_likely_5pct,"GloVe distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, top 1 vs real word, only if likely (5%)",fourier_transform,33/60,16,17
+lca_likely + emb_likely_top3_20pct,"LCA height, likely guesses + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,33/60,14,19
+lca_top1 + emb_likely_top3_20pct,"LCA height, top 1 vs real word + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,32/60,13,19
+glove_top1_if_likely_10pct + emb_likely_20pct,"GloVe distance, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,32/60,12,20
+lca_top1 + lca_likely_5pct,"LCA height, top 1 vs real word + LCA height, likely guesses (5%)",fourier_transform,32/60,7,25
+lca_likely_5pct + fisher_rao_per_token,"LCA height, likely guesses (5%) + Fisher-Rao distance per token",fourier_transform,32/60,14,18
+lca_likely_5pct + self_certainty_per_token,"LCA height, likely guesses (5%) + self-certainty per token",fourier_transform,32/60,12,20
+emb_likely_top3_10pct + self_certainty_per_word,"Qwen-embedding distance, likely guesses, at most 3 (10%) + self-certainty per word",fourier_transform,32/60,14,18
+lca_top1_if_likely_5pct + renyi_per_token,"LCA height, top 1 vs real word, only if likely (5%) + Rényi divergence per token",fourier_transform,32/60,16,16
+lca_likely_top3_10pct + fisher_rao_per_word,"LCA height, likely guesses, at most 3 (10%) + Fisher-Rao distance per word",fourier_transform,32/60,10,22
+lca_likely_top3_20pct + glove_likely_top3_20pct,"LCA height, likely guesses, at most 3 (20%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,32/60,16,16
+lca_top1_if_likely_5pct + self_certainty_per_token,"LCA height, top 1 vs real word, only if likely (5%) + self-certainty per token",fourier_transform,32/60,9,23
+max_prob_per_token + fisher_rao_per_token,max probability per token + Fisher-Rao distance per token,fourier_transform,32/60,17,15
+emb_likely_top3_20pct + max_prob_per_token,"Qwen-embedding distance, likely guesses, at most 3 (20%) + max probability per token",fourier_transform,32/60,9,23
+lca_top1 + lca_likely_top3_5pct,"LCA height, top 1 vs real word + LCA height, likely guesses, at most 3 (5%)",fourier_transform,32/60,7,25
+max_prob_per_word + max_prob_per_token,max probability per word + max probability per token,fourier_transform,32/60,15,17
+surprisal_per_word + self_certainty_per_word,surprisal per word + self-certainty per word,fourier_transform,32/60,16,16
+glove_likely_20pct + max_prob_per_token,"GloVe distance, likely guesses (20%) + max probability per token",fourier_transform,32/60,12,20
+surprisal_per_word + renyi_per_word,surprisal per word + Rényi divergence per word,fourier_transform,32/60,17,15
+lca_likely_20pct + renyi_per_token,"LCA height, likely guesses (20%) + Rényi divergence per token",fourier_transform,32/60,12,20
+lca_likely_20pct + fisher_rao_per_word,"LCA height, likely guesses (20%) + Fisher-Rao distance per word",fourier_transform,32/60,16,16
+glove_likely + lca_likely_top3_20pct,"GloVe distance, likely guesses + LCA height, likely guesses, at most 3 (20%)",fourier_transform,32/60,10,22
+glove_likely_top3_20pct + emb_likely_top3_5pct,"GloVe distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,32/60,12,20
+glove_top1_if_likely_10pct + fisher_rao_per_word,"GloVe distance, top 1 vs real word, only if likely (10%) + Fisher-Rao distance per word",fourier_transform,32/60,13,19
+emb_top5 + fisher_rao_per_word,"Qwen-embedding distance, top 5 guesses + Fisher-Rao distance per word",fourier_transform,32/60,20,12
+lca_likely_top3_5pct + fisher_rao_per_token,"LCA height, likely guesses, at most 3 (5%) + Fisher-Rao distance per token",fourier_transform,32/60,13,19
+glove_top1_if_likely_10pct + fisher_rao_per_token,"GloVe distance, top 1 vs real word, only if likely (10%) + Fisher-Rao distance per token",fourier_transform,32/60,21,11
+lca_likely_top3_5pct + emb_likely_top3_20pct,"LCA height, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,32/60,4,28
+glove_likely_top3_5pct + emb_likely_top3_10pct,"GloVe distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,32/60,18,14
+emb_likely_5pct + emb_likely_top3_20pct,"Qwen-embedding distance, likely guesses (5%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,32/60,17,15
+lca_top1_if_likely_20pct + self_certainty_per_token,"LCA height, top 1 vs real word, only if likely (20%) + self-certainty per token",fourier_transform,32/60,22,10
+emb_likely_top3_5pct + self_certainty_per_word,"Qwen-embedding distance, likely guesses, at most 3 (5%) + self-certainty per word",fourier_transform,32/60,11,21
+lca_top1 + glove_likely_top3_10pct,"LCA height, top 1 vs real word + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,32/60,17,15
+lca_top1 + self_certainty_per_token,"LCA height, top 1 vs real word + self-certainty per token",fourier_transform,32/60,17,15
+entropy_per_token + self_certainty_per_token,entropy per token + self-certainty per token,fourier_transform,32/60,12,20
+glove_top1 + emb_likely_top3_20pct,"GloVe distance, top 1 vs real word + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,32/60,11,21
+emb_likely + glove_likely_top3_5pct,"Qwen-embedding distance, likely guesses + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,32/60,20,12
+glove_top1_if_likely_10pct + emb_likely_top3_10pct,"GloVe distance, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,32/60,11,21
+glove_top1 + glove_likely_top3_20pct,"GloVe distance, top 1 vs real word + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,32/60,18,14
+emb_top1 + max_prob_per_token,"Qwen-embedding distance, top 1 vs real word + max probability per token",fourier_transform,32/60,3,29
+emb_likely_20pct + max_prob_per_word,"Qwen-embedding distance, likely guesses (20%) + max probability per word",fourier_transform,32/60,14,18
+glove_likely_20pct + renyi_per_token,"GloVe distance, likely guesses (20%) + Rényi divergence per token",fourier_transform,32/60,8,24
+glove_likely + self_certainty_per_token,"GloVe distance, likely guesses + self-certainty per token",fourier_transform,32/60,15,17
+lca_likely_5pct + lca_likely_top3_20pct,"LCA height, likely guesses (5%) + LCA height, likely guesses, at most 3 (20%)",fourier_transform,32/60,10,22
+lca_likely_20pct + emb_likely_20pct,"LCA height, likely guesses (20%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,32/60,19,13
+glove_likely_20pct + emb_likely_top3_10pct,"GloVe distance, likely guesses (20%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,31/60,11,20
+lca_top5 + lca_likely_top3_10pct,"LCA height, top 5 guesses + LCA height, likely guesses, at most 3 (10%)",fourier_transform,31/60,19,12
+surprisal_per_token + max_prob_per_token,surprisal per token + max probability per token,fourier_transform,31/60,13,18
+lca_top1 + emb_top1,"LCA height, top 1 vs real word + Qwen-embedding distance, top 1 vs real word",fourier_transform,31/60,6,25
+glove_likely_top3_20pct + max_prob_per_word,"GloVe distance, likely guesses, at most 3 (20%) + max probability per word",fourier_transform,31/60,22,9
+fisher_rao_per_word + surprisal_per_token,Fisher-Rao distance per word + surprisal per token,fourier_transform,31/60,22,9
+glove_likely_5pct + renyi_per_token,"GloVe distance, likely guesses (5%) + Rényi divergence per token",fourier_transform,31/60,10,21
+lca_top5 + glove_likely_top3_5pct,"LCA height, top 5 guesses + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,31/60,4,27
+emb_top3 + max_prob_per_word,"Qwen-embedding distance, top 3 guesses + max probability per word",fourier_transform,31/60,13,18
+lca_likely_top3_20pct + self_certainty_per_token,"LCA height, likely guesses, at most 3 (20%) + self-certainty per token",fourier_transform,31/60,9,22
+emb_top5 + glove_likely_top3_10pct,"Qwen-embedding distance, top 5 guesses + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,31/60,11,20
+lca_likely + emb_likely_top3_10pct,"LCA height, likely guesses + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,31/60,11,20
+glove_top1 + glove_likely_20pct,"GloVe distance, top 1 vs real word + GloVe distance, likely guesses (20%)",fourier_transform,31/60,13,18
+lca_top3 + emb_top1,"LCA height, top 3 guesses + Qwen-embedding distance, top 1 vs real word",fourier_transform,31/60,6,25
+lca_top3 + lca_likely_5pct,"LCA height, top 3 guesses + LCA height, likely guesses (5%)",fourier_transform,31/60,19,12
+lca_top3 + emb_top3,"LCA height, top 3 guesses + Qwen-embedding distance, top 3 guesses",fourier_transform,31/60,26,5
+self_certainty_per_word + fisher_rao_per_token,self-certainty per word + Fisher-Rao distance per token,fourier_transform,31/60,10,21
+emb_top3 + emb_likely_top3_5pct,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,31/60,23,8
+emb_top5 + renyi_per_word,"Qwen-embedding distance, top 5 guesses + Rényi divergence per word",fourier_transform,31/60,24,7
+glove_likely + lca_likely_20pct,"GloVe distance, likely guesses + LCA height, likely guesses (20%)",fourier_transform,31/60,13,18
+lca_top1_if_likely_10pct + emb_likely_top3_10pct,"LCA height, top 1 vs real word, only if likely (10%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,31/60,11,20
+lca_top1_if_likely_20pct + emb_likely_20pct,"LCA height, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,31/60,9,22
+glove_likely_top3_5pct + emb_likely_5pct,"GloVe distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,31/60,20,11
+lca_top3 + emb_likely_top3_5pct,"LCA height, top 3 guesses + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,31/60,23,8
+glove_top1 + fisher_rao_per_token,"GloVe distance, top 1 vs real word + Fisher-Rao distance per token",fourier_transform,31/60,17,14
+emb_top1 + glove_likely_top3_5pct,"Qwen-embedding distance, top 1 vs real word + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,31/60,5,26
+glove_likely_5pct + glove_likely_top3_5pct,"GloVe distance, likely guesses (5%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,31/60,17,14
+emb_likely + fisher_rao_per_word,"Qwen-embedding distance, likely guesses + Fisher-Rao distance per word",fourier_transform,31/60,10,21
+emb_likely + renyi_per_token,"Qwen-embedding distance, likely guesses + Rényi divergence per token",fourier_transform,31/60,24,7
+lca_top5 + glove_likely,"LCA height, top 5 guesses + GloVe distance, likely guesses",fourier_transform,31/60,3,28
+lca_likely_5pct + lca_top1_if_likely_10pct,"LCA height, likely guesses (5%) + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,31/60,12,19
+glove_likely_5pct + self_certainty_per_word,"GloVe distance, likely guesses (5%) + self-certainty per word",fourier_transform,31/60,12,19
+lca_likely + glove_likely_top3_10pct,"LCA height, likely guesses + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,31/60,13,18
+lca_likely + emb_likely,"LCA height, likely guesses + Qwen-embedding distance, likely guesses",fourier_transform,31/60,12,19
+glove_likely_top3_5pct + emb_likely_top3_20pct,"GloVe distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,31/60,9,22
+glove_likely_5pct + emb_likely_5pct,"GloVe distance, likely guesses (5%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,31/60,19,12
+glove_likely + emb_top5,"GloVe distance, likely guesses + Qwen-embedding distance, top 5 guesses",fourier_transform,31/60,11,20
+glove_likely_20pct + fisher_rao_per_token,"GloVe distance, likely guesses (20%) + Fisher-Rao distance per token",fourier_transform,31/60,15,16
+lca_likely_top3_5pct + glove_likely_top3_5pct,"LCA height, likely guesses, at most 3 (5%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,31/60,9,22
+lca_likely + emb_likely_5pct,"LCA height, likely guesses + Qwen-embedding distance, likely guesses (5%)",fourier_transform,31/60,14,17
+lca_top5 + emb_likely_5pct,"LCA height, top 5 guesses + Qwen-embedding distance, likely guesses (5%)",fourier_transform,30/60,6,24
+glove_likely + emb_likely_top3_10pct,"GloVe distance, likely guesses + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,30/60,17,13
+emb_likely_top3_20pct + max_prob_per_word,"Qwen-embedding distance, likely guesses, at most 3 (20%) + max probability per word",fourier_transform,30/60,12,18
+lca_top5 + max_prob_per_word,"LCA height, top 5 guesses + max probability per word",fourier_transform,30/60,5,25
+emb_likely + self_certainty_per_word,"Qwen-embedding distance, likely guesses + self-certainty per word",fourier_transform,30/60,13,17
+lca_likely_20pct + lca_likely_top3_5pct,"LCA height, likely guesses (20%) + LCA height, likely guesses, at most 3 (5%)",fourier_transform,30/60,9,21
+glove_likely_top3_5pct + fisher_rao_per_word,"GloVe distance, likely guesses, at most 3 (5%) + Fisher-Rao distance per word",fourier_transform,30/60,12,18
+emb_top1 + lca_likely_top3_5pct,"Qwen-embedding distance, top 1 vs real word + LCA height, likely guesses, at most 3 (5%)",fourier_transform,30/60,6,24
+glove_likely + renyi_per_word,"GloVe distance, likely guesses + Rényi divergence per word",fourier_transform,30/60,12,18
+lca_likely_5pct + glove_likely_top3_20pct,"LCA height, likely guesses (5%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,30/60,10,20
+glove_likely_top3_5pct + renyi_per_token,"GloVe distance, likely guesses, at most 3 (5%) + Rényi divergence per token",fourier_transform,30/60,8,22
+glove_likely + lca_likely_top3_10pct,"GloVe distance, likely guesses + LCA height, likely guesses, at most 3 (10%)",fourier_transform,30/60,10,20
+emb_likely_5pct + emb_likely_top3_5pct,"Qwen-embedding distance, likely guesses (5%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,30/60,18,12
+lca_top5 + renyi_per_token,"LCA height, top 5 guesses + Rényi divergence per token",fourier_transform,30/60,15,15
+emb_top1 + renyi_per_word,"Qwen-embedding distance, top 1 vs real word + Rényi divergence per word",fourier_transform,30/60,14,16
+emb_top1 + fisher_rao_per_word,"Qwen-embedding distance, top 1 vs real word + Fisher-Rao distance per word",fourier_transform,30/60,16,14
+emb_likely + lca_top1_if_likely_10pct,"Qwen-embedding distance, likely guesses + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,30/60,14,16
+emb_top3 + self_certainty_per_word,"Qwen-embedding distance, top 3 guesses + self-certainty per word",fourier_transform,30/60,14,16
+emb_likely + glove_likely_20pct,"Qwen-embedding distance, likely guesses + GloVe distance, likely guesses (20%)",fourier_transform,30/60,8,22
+glove_likely_top3_10pct + self_certainty_per_token,"GloVe distance, likely guesses, at most 3 (10%) + self-certainty per token",fourier_transform,30/60,15,15
+emb_top3 + emb_likely_5pct,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, likely guesses (5%)",fourier_transform,30/60,22,8
+emb_top3 + glove_likely_top3_5pct,"Qwen-embedding distance, top 3 guesses + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,30/60,25,5
+glove_likely_top3_10pct + fisher_rao_per_word,"GloVe distance, likely guesses, at most 3 (10%) + Fisher-Rao distance per word",fourier_transform,30/60,12,18
+glove_top1 + emb_likely_20pct,"GloVe distance, top 1 vs real word + Qwen-embedding distance, likely guesses (20%)",fourier_transform,30/60,11,19
+glove_likely_top3_20pct + fisher_rao_per_token,"GloVe distance, likely guesses, at most 3 (20%) + Fisher-Rao distance per token",fourier_transform,30/60,15,15
+lca_likely_top3_20pct + fisher_rao_per_token,"LCA height, likely guesses, at most 3 (20%) + Fisher-Rao distance per token",fourier_transform,30/60,7,23
+lca_top5 + lca_likely,"LCA height, top 5 guesses + LCA height, likely guesses",fourier_transform,30/60,11,19
+lca_top1 + renyi_per_token,"LCA height, top 1 vs real word + Rényi divergence per token",fourier_transform,30/60,7,23
+fisher_rao_per_word + entropy_per_token,Fisher-Rao distance per word + entropy per token,fourier_transform,30/60,18,12
+self_certainty_per_word + max_prob_per_token,self-certainty per word + max probability per token,fourier_transform,30/60,7,23
+lca_top1 + glove_likely_top3_20pct,"LCA height, top 1 vs real word + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,30/60,14,16
+lca_top1 + emb_likely_20pct,"LCA height, top 1 vs real word + Qwen-embedding distance, likely guesses (20%)",fourier_transform,30/60,14,16
+lca_likely_top3_20pct + glove_likely_20pct,"LCA height, likely guesses, at most 3 (20%) + GloVe distance, likely guesses (20%)",fourier_transform,29/60,17,12
+lca_top3 + self_certainty_per_word,"LCA height, top 3 guesses + self-certainty per word",fourier_transform,29/60,13,16
+emb_top1_if_likely_5pct + self_certainty_per_word,"Qwen-embedding distance, top 1 vs real word, only if likely (5%) + self-certainty per word",fourier_transform,29/60,19,10
+glove_top1 + surprisal_per_token,"GloVe distance, top 1 vs real word + surprisal per token",fourier_transform,29/60,22,7
+glove_top1 + fisher_rao_per_word,"GloVe distance, top 1 vs real word + Fisher-Rao distance per word",fourier_transform,29/60,18,11
+lca_top1 + lca_top1_if_likely_5pct,"LCA height, top 1 vs real word + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,29/60,0,29
+lca_top3 + glove_likely_5pct,"LCA height, top 3 guesses + GloVe distance, likely guesses (5%)",fourier_transform,29/60,21,8
+lca_top3 + lca_likely,"LCA height, top 3 guesses + LCA height, likely guesses",fourier_transform,29/60,16,13
+emb_top3 + emb_likely,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, likely guesses",fourier_transform,29/60,24,5
+lca_likely_top3_20pct + renyi_per_token,"LCA height, likely guesses, at most 3 (20%) + Rényi divergence per token",fourier_transform,29/60,9,20
+lca_likely_top3_20pct + fisher_rao_per_word,"LCA height, likely guesses, at most 3 (20%) + Fisher-Rao distance per word",fourier_transform,29/60,11,18
+lca_likely + lca_likely_top3_20pct,"LCA height, likely guesses + LCA height, likely guesses, at most 3 (20%)",fourier_transform,29/60,7,22
+glove_likely + max_prob_per_token,"GloVe distance, likely guesses + max probability per token",fourier_transform,29/60,1,28
+emb_top1 + emb_likely,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, likely guesses",fourier_transform,29/60,9,20
+lca_likely_5pct + glove_likely_top3_10pct,"LCA height, likely guesses (5%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,29/60,24,5
+lca_top5 + lca_likely_top3_5pct,"LCA height, top 5 guesses + LCA height, likely guesses, at most 3 (5%)",fourier_transform,29/60,7,22
+surprisal_per_token + renyi_per_token,surprisal per token + Rényi divergence per token,fourier_transform,29/60,15,14
+self_certainty_per_token + fisher_rao_per_token,self-certainty per token + Fisher-Rao distance per token,fourier_transform,29/60,26,3
+emb_likely_top3_20pct + fisher_rao_per_word,"Qwen-embedding distance, likely guesses, at most 3 (20%) + Fisher-Rao distance per word",fourier_transform,29/60,9,20
+lca_likely_20pct + glove_likely_top3_10pct,"LCA height, likely guesses (20%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,29/60,17,12
+lca_top5 + emb_likely,"LCA height, top 5 guesses + Qwen-embedding distance, likely guesses",fourier_transform,29/60,11,18
+lca_likely_20pct + self_certainty_per_token,"LCA height, likely guesses (20%) + self-certainty per token",fourier_transform,29/60,5,24
+lca_likely_20pct + self_certainty_per_word,"LCA height, likely guesses (20%) + self-certainty per word",fourier_transform,29/60,10,19
+lca_likely_20pct + emb_likely_top3_20pct,"LCA height, likely guesses (20%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,29/60,19,10
+emb_likely + max_prob_per_token,"Qwen-embedding distance, likely guesses + max probability per token",fourier_transform,29/60,11,18
+lca_likely_5pct + lca_likely_top3_10pct,"LCA height, likely guesses (5%) + LCA height, likely guesses, at most 3 (10%)",fourier_transform,29/60,10,19
+lca_likely + glove_likely,"LCA height, likely guesses + GloVe distance, likely guesses",fourier_transform,29/60,15,14
+glove_likely + emb_top1,"GloVe distance, likely guesses + Qwen-embedding distance, top 1 vs real word",fourier_transform,29/60,8,21
+glove_likely + lca_likely_5pct,"GloVe distance, likely guesses + LCA height, likely guesses (5%)",fourier_transform,29/60,20,9
+lca_likely_top3_5pct + emb_likely_top3_10pct,"LCA height, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,29/60,10,19
+emb_likely_20pct + fisher_rao_per_word,"Qwen-embedding distance, likely guesses (20%) + Fisher-Rao distance per word",fourier_transform,29/60,10,19
+emb_top1 + emb_likely_top3_20pct,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,29/60,3,26
+lca_likely_top3_10pct + lca_likely_top3_20pct,"LCA height, likely guesses, at most 3 (10%) + LCA height, likely guesses, at most 3 (20%)",fourier_transform,29/60,9,20
+glove_likely_top3_5pct + glove_likely_top3_20pct,"GloVe distance, likely guesses, at most 3 (5%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,29/60,12,17
+lca_top1_if_likely_20pct + emb_likely_top3_20pct,"LCA height, top 1 vs real word, only if likely (20%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,29/60,7,22
+glove_top1_if_likely_10pct + max_prob_per_token,"GloVe distance, top 1 vs real word, only if likely (10%) + max probability per token",fourier_transform,29/60,7,22
+lca_likely_top3_5pct + emb_likely_5pct,"LCA height, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,29/60,10,19
+lca_top3 + fisher_rao_per_token,"LCA height, top 3 guesses + Fisher-Rao distance per token",fourier_transform,28/60,18,10
+lca_top3 + emb_likely_top3_10pct,"LCA height, top 3 guesses + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,28/60,20,8
+glove_likely_top3_10pct + max_prob_per_token,"GloVe distance, likely guesses, at most 3 (10%) + max probability per token",fourier_transform,28/60,17,11
+lca_top1_if_likely_20pct + glove_likely_top3_10pct,"LCA height, top 1 vs real word, only if likely (20%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,28/60,4,24
+lca_likely_top3_10pct + glove_likely_20pct,"LCA height, likely guesses, at most 3 (10%) + GloVe distance, likely guesses (20%)",fourier_transform,28/60,8,20
+emb_top1 + glove_top1_if_likely_5pct,"Qwen-embedding distance, top 1 vs real word + GloVe distance, top 1 vs real word, only if likely (5%)",fourier_transform,28/60,10,18
+emb_likely_20pct + emb_likely_top3_20pct,"Qwen-embedding distance, likely guesses (20%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,28/60,14,14
+glove_likely + emb_top3,"GloVe distance, likely guesses + Qwen-embedding distance, top 3 guesses",fourier_transform,28/60,24,4
+glove_likely + emb_likely,"GloVe distance, likely guesses + Qwen-embedding distance, likely guesses",fourier_transform,28/60,17,11
+self_certainty_per_word + renyi_per_token,self-certainty per word + Rényi divergence per token,fourier_transform,28/60,11,17
+renyi_per_word + surprisal_per_token,Rényi divergence per word + surprisal per token,fourier_transform,28/60,17,11
+lca_top3 + emb_likely_5pct,"LCA height, top 3 guesses + Qwen-embedding distance, likely guesses (5%)",fourier_transform,28/60,23,5
+lca_top1_if_likely_5pct + glove_likely_top3_5pct,"LCA height, top 1 vs real word, only if likely (5%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,28/60,1,27
+emb_top3 + glove_likely_5pct,"Qwen-embedding distance, top 3 guesses + GloVe distance, likely guesses (5%)",fourier_transform,28/60,21,7
+renyi_per_word + fisher_rao_per_token,Rényi divergence per word + Fisher-Rao distance per token,fourier_transform,28/60,19,9
+lca_top1 + lca_likely_top3_20pct,"LCA height, top 1 vs real word + LCA height, likely guesses, at most 3 (20%)",fourier_transform,28/60,13,15
+lca_top3 + emb_likely,"LCA height, top 3 guesses + Qwen-embedding distance, likely guesses",fourier_transform,28/60,21,7
+glove_likely_20pct + self_certainty_per_word,"GloVe distance, likely guesses (20%) + self-certainty per word",fourier_transform,28/60,10,18
+lca_top3 + lca_top1_if_likely_10pct,"LCA height, top 3 guesses + LCA height, top 1 vs real word, only if likely (10%)",fourier_transform,28/60,15,13
+emb_likely_top3_10pct + fisher_rao_per_word,"Qwen-embedding distance, likely guesses, at most 3 (10%) + Fisher-Rao distance per word",fourier_transform,28/60,6,22
+entropy_per_token + fisher_rao_per_token,entropy per token + Fisher-Rao distance per token,fourier_transform,28/60,16,12
+glove_likely + emb_likely_5pct,"GloVe distance, likely guesses + Qwen-embedding distance, likely guesses (5%)",fourier_transform,28/60,19,9
+glove_likely_5pct + emb_likely_top3_5pct,"GloVe distance, likely guesses (5%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,28/60,19,9
+emb_likely + self_certainty_per_token,"Qwen-embedding distance, likely guesses + self-certainty per token",fourier_transform,28/60,20,8
+lca_likely_5pct + glove_likely_top3_5pct,"LCA height, likely guesses (5%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,28/60,21,7
+glove_likely_20pct + self_certainty_per_token,"GloVe distance, likely guesses (20%) + self-certainty per token",fourier_transform,27/60,13,14
+lca_likely_5pct + emb_likely_top3_5pct,"LCA height, likely guesses (5%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,27/60,13,14
+lca_top3 + glove_likely_top3_10pct,"LCA height, top 3 guesses + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,27/60,20,7
+lca_top3 + glove_likely_20pct,"LCA height, top 3 guesses + GloVe distance, likely guesses (20%)",fourier_transform,27/60,7,20
+glove_likely_top3_20pct + renyi_per_word,"GloVe distance, likely guesses, at most 3 (20%) + Rényi divergence per word",fourier_transform,27/60,6,21
+glove_likely_20pct + glove_likely_top3_10pct,"GloVe distance, likely guesses (20%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,27/60,16,11
+emb_likely_top3_5pct + fisher_rao_per_word,"Qwen-embedding distance, likely guesses, at most 3 (5%) + Fisher-Rao distance per word",fourier_transform,27/60,15,12
+glove_likely_20pct + emb_likely_20pct,"GloVe distance, likely guesses (20%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,27/60,12,15
+renyi_per_word + entropy_per_token,Rényi divergence per word + entropy per token,fourier_transform,27/60,12,15
+self_certainty_per_word + surprisal_per_token,self-certainty per word + surprisal per token,fourier_transform,27/60,22,5
+lca_likely_top3_5pct + glove_likely_5pct,"LCA height, likely guesses, at most 3 (5%) + GloVe distance, likely guesses (5%)",fourier_transform,27/60,11,16
+lca_likely_top3_5pct + emb_likely_top3_5pct,"LCA height, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,27/60,9,18
+glove_likely_top3_5pct + self_certainty_per_token,"GloVe distance, likely guesses, at most 3 (5%) + self-certainty per token",fourier_transform,27/60,18,9
+lca_likely + glove_likely_top3_5pct,"LCA height, likely guesses + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,27/60,12,15
+lca_likely + self_certainty_per_word,"LCA height, likely guesses + self-certainty per word",fourier_transform,27/60,4,23
+emb_top1 + emb_likely_20pct,"Qwen-embedding distance, top 1 vs real word + Qwen-embedding distance, likely guesses (20%)",fourier_transform,27/60,4,23
+emb_likely_5pct + emb_likely_top3_10pct,"Qwen-embedding distance, likely guesses (5%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,27/60,14,13
+lca_top5 + emb_likely_top3_5pct,"LCA height, top 5 guesses + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,27/60,1,26
+lca_likely_top3_5pct + lca_likely_top3_10pct,"LCA height, likely guesses, at most 3 (5%) + LCA height, likely guesses, at most 3 (10%)",fourier_transform,27/60,12,15
+glove_likely_5pct + glove_likely_top3_20pct,"GloVe distance, likely guesses (5%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,27/60,13,14
+emb_likely_5pct + fisher_rao_per_word,"Qwen-embedding distance, likely guesses (5%) + Fisher-Rao distance per word",fourier_transform,26/60,16,10
+lca_top1_if_likely_5pct + emb_likely_5pct,"LCA height, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,26/60,8,18
+lca_top1_if_likely_5pct + emb_likely_top3_10pct,"LCA height, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,26/60,11,15
+emb_likely + lca_top1_if_likely_5pct,"Qwen-embedding distance, likely guesses + LCA height, top 1 vs real word, only if likely (5%)",fourier_transform,26/60,11,15
+glove_likely_top3_20pct + fisher_rao_per_word,"GloVe distance, likely guesses, at most 3 (20%) + Fisher-Rao distance per word",fourier_transform,26/60,11,15
+glove_likely_20pct + glove_likely_top3_20pct,"GloVe distance, likely guesses (20%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,26/60,12,14
+emb_likely_top3_10pct + self_certainty_per_token,"Qwen-embedding distance, likely guesses, at most 3 (10%) + self-certainty per token",fourier_transform,26/60,21,5
+lca_likely + lca_likely_top3_5pct,"LCA height, likely guesses + LCA height, likely guesses, at most 3 (5%)",fourier_transform,26/60,8,18
+glove_likely_20pct + glove_likely_top3_5pct,"GloVe distance, likely guesses (20%) + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,26/60,6,20
+lca_top3 + lca_likely_top3_5pct,"LCA height, top 3 guesses + LCA height, likely guesses, at most 3 (5%)",fourier_transform,26/60,8,18
+lca_top5 + emb_likely_top3_10pct,"LCA height, top 5 guesses + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,26/60,3,23
+lca_likely_20pct + glove_likely_top3_20pct,"LCA height, likely guesses (20%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,26/60,21,5
+surprisal_per_token + fisher_rao_per_token,surprisal per token + Fisher-Rao distance per token,fourier_transform,26/60,12,14
+emb_top1 + glove_likely_top3_20pct,"Qwen-embedding distance, top 1 vs real word + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,26/60,7,19
+glove_likely_5pct + emb_likely_top3_10pct,"GloVe distance, likely guesses (5%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,26/60,16,10
+glove_likely + entropy_per_token,"GloVe distance, likely guesses + entropy per token",fourier_transform,26/60,9,17
+glove_likely_top3_20pct + self_certainty_per_token,"GloVe distance, likely guesses, at most 3 (20%) + self-certainty per token",fourier_transform,26/60,15,11
+lca_likely_top3_5pct + emb_likely_20pct,"LCA height, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,26/60,4,22
+glove_likely_top3_10pct + glove_likely_top3_20pct,"GloVe distance, likely guesses, at most 3 (10%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,26/60,9,17
+glove_likely_top3_20pct + max_prob_per_token,"GloVe distance, likely guesses, at most 3 (20%) + max probability per token",fourier_transform,26/60,11,15
+emb_likely + lca_likely_top3_5pct,"Qwen-embedding distance, likely guesses + LCA height, likely guesses, at most 3 (5%)",fourier_transform,26/60,8,18
+emb_top1 + fisher_rao_per_token,"Qwen-embedding distance, top 1 vs real word + Fisher-Rao distance per token",fourier_transform,26/60,10,16
+emb_top3 + fisher_rao_per_word,"Qwen-embedding distance, top 3 guesses + Fisher-Rao distance per word",fourier_transform,26/60,21,5
+glove_likely_top3_20pct + emb_likely_top3_20pct,"GloVe distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,26/60,14,12
+glove_likely_top3_20pct + emb_likely_top3_10pct,"GloVe distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses, at most 3 (10%)",fourier_transform,26/60,11,15
+lca_top3 + glove_likely_top3_20pct,"LCA height, top 3 guesses + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,26/60,10,16
+lca_top1 + fisher_rao_per_word,"LCA height, top 1 vs real word + Fisher-Rao distance per word",fourier_transform,26/60,7,19
+lca_top3 + fisher_rao_per_word,"LCA height, top 3 guesses + Fisher-Rao distance per word",fourier_transform,26/60,10,16
+max_prob_per_word + fisher_rao_per_word,max probability per word + Fisher-Rao distance per word,fourier_transform,26/60,1,25
+lca_likely_top3_20pct + self_certainty_per_word,"LCA height, likely guesses, at most 3 (20%) + self-certainty per word",fourier_transform,26/60,4,22
+lca_top1 + self_certainty_per_word,"LCA height, top 1 vs real word + self-certainty per word",fourier_transform,26/60,4,22
+lca_likely_top3_5pct + glove_likely_20pct,"LCA height, likely guesses, at most 3 (5%) + GloVe distance, likely guesses (20%)",fourier_transform,26/60,5,21
+glove_likely + lca_top1_if_likely_20pct,"GloVe distance, likely guesses + LCA height, top 1 vs real word, only if likely (20%)",fourier_transform,26/60,6,20
+glove_likely + emb_likely_top3_20pct,"GloVe distance, likely guesses + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,25/60,10,15
+max_prob_per_token + self_certainty_per_token,max probability per token + self-certainty per token,fourier_transform,25/60,18,7
+glove_likely + glove_likely_top3_10pct,"GloVe distance, likely guesses + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,25/60,15,10
+lca_top5 + lca_likely_20pct,"LCA height, top 5 guesses + LCA height, likely guesses (20%)",fourier_transform,25/60,9,16
+lca_top3 + lca_likely_20pct,"LCA height, top 3 guesses + LCA height, likely guesses (20%)",fourier_transform,25/60,3,22
+lca_top5 + glove_likely_5pct,"LCA height, top 5 guesses + GloVe distance, likely guesses (5%)",fourier_transform,25/60,3,22
+emb_likely + fisher_rao_per_token,"Qwen-embedding distance, likely guesses + Fisher-Rao distance per token",fourier_transform,25/60,19,6
+glove_likely + emb_likely_20pct,"GloVe distance, likely guesses + Qwen-embedding distance, likely guesses (20%)",fourier_transform,25/60,9,16
+lca_likely + lca_likely_5pct,"LCA height, likely guesses + LCA height, likely guesses (5%)",fourier_transform,25/60,7,18
+emb_top1 + lca_likely_5pct,"Qwen-embedding distance, top 1 vs real word + LCA height, likely guesses (5%)",fourier_transform,25/60,5,20
+glove_likely_top3_10pct + renyi_per_token,"GloVe distance, likely guesses, at most 3 (10%) + Rényi divergence per token",fourier_transform,25/60,13,12
+lca_likely_top3_10pct + glove_likely_top3_20pct,"LCA height, likely guesses, at most 3 (10%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,25/60,9,16
+emb_likely + emb_likely_5pct,"Qwen-embedding distance, likely guesses + Qwen-embedding distance, likely guesses (5%)",fourier_transform,25/60,14,11
+emb_top3 + emb_likely_top3_20pct,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,25/60,11,14
+lca_top1_if_likely_5pct + glove_likely_5pct,"LCA height, top 1 vs real word, only if likely (5%) + GloVe distance, likely guesses (5%)",fourier_transform,25/60,9,16
+lca_top3 + emb_likely_top3_20pct,"LCA height, top 3 guesses + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,25/60,9,16
+emb_top1 + self_certainty_per_token,"Qwen-embedding distance, top 1 vs real word + self-certainty per token",fourier_transform,25/60,12,13
+lca_top1 + glove_likely_20pct,"LCA height, top 1 vs real word + GloVe distance, likely guesses (20%)",fourier_transform,25/60,11,14
+fisher_rao_per_word + self_certainty_per_token,Fisher-Rao distance per word + self-certainty per token,fourier_transform,25/60,19,6
+glove_likely + glove_likely_top3_20pct,"GloVe distance, likely guesses + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,25/60,10,15
+glove_likely_20pct + fisher_rao_per_word,"GloVe distance, likely guesses (20%) + Fisher-Rao distance per word",fourier_transform,25/60,10,15
+lca_likely_top3_5pct + glove_likely_top3_20pct,"LCA height, likely guesses, at most 3 (5%) + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,25/60,4,21
+lca_likely + glove_likely_5pct,"LCA height, likely guesses + GloVe distance, likely guesses (5%)",fourier_transform,25/60,12,13
+lca_top1 + lca_likely,"LCA height, top 1 vs real word + LCA height, likely guesses",fourier_transform,24/60,0,24
+renyi_per_word + renyi_per_token,Rényi divergence per word + Rényi divergence per token,fourier_transform,24/60,13,11
+self_certainty_per_word + fisher_rao_per_word,self-certainty per word + Fisher-Rao distance per word,fourier_transform,24/60,19,5
+glove_likely_5pct + fisher_rao_per_word,"GloVe distance, likely guesses (5%) + Fisher-Rao distance per word",fourier_transform,24/60,15,9
+emb_top3 + emb_likely_20pct,"Qwen-embedding distance, top 3 guesses + Qwen-embedding distance, likely guesses (20%)",fourier_transform,24/60,12,12
+lca_likely_top3_5pct + fisher_rao_per_word,"LCA height, likely guesses, at most 3 (5%) + Fisher-Rao distance per word",fourier_transform,24/60,12,12
+glove_likely + glove_likely_top3_5pct,"GloVe distance, likely guesses + GloVe distance, likely guesses, at most 3 (5%)",fourier_transform,24/60,15,9
+glove_likely + emb_likely_top3_5pct,"GloVe distance, likely guesses + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,24/60,20,4
+lca_likely + glove_likely_20pct,"LCA height, likely guesses + GloVe distance, likely guesses (20%)",fourier_transform,24/60,13,11
+self_certainty_per_token + renyi_per_token,self-certainty per token + Rényi divergence per token,fourier_transform,24/60,6,18
+glove_likely_20pct + emb_likely_top3_20pct,"GloVe distance, likely guesses (20%) + Qwen-embedding distance, likely guesses, at most 3 (20%)",fourier_transform,24/60,15,9
+emb_likely + emb_likely_top3_5pct,"Qwen-embedding distance, likely guesses + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,24/60,14,10
+glove_likely + lca_likely_top3_5pct,"GloVe distance, likely guesses + LCA height, likely guesses, at most 3 (5%)",fourier_transform,23/60,10,13
+glove_likely_20pct + renyi_per_word,"GloVe distance, likely guesses (20%) + Rényi divergence per word",fourier_transform,23/60,14,9
+emb_likely + glove_likely_top3_20pct,"Qwen-embedding distance, likely guesses + GloVe distance, likely guesses, at most 3 (20%)",fourier_transform,23/60,7,16
+emb_likely + glove_likely_5pct,"Qwen-embedding distance, likely guesses + GloVe distance, likely guesses (5%)",fourier_transform,23/60,16,7
+lca_top5 + glove_likely_top3_10pct,"LCA height, top 5 guesses + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,23/60,2,21
+emb_likely_top3_20pct + self_certainty_per_word,"Qwen-embedding distance, likely guesses, at most 3 (20%) + self-certainty per word",fourier_transform,23/60,10,13
+lca_top5 + fisher_rao_per_word,"LCA height, top 5 guesses + Fisher-Rao distance per word",fourier_transform,23/60,4,19
+lca_likely_top3_10pct + glove_likely_top3_10pct,"LCA height, likely guesses, at most 3 (10%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,23/60,9,14
+glove_likely + fisher_rao_per_word,"GloVe distance, likely guesses + Fisher-Rao distance per word",fourier_transform,23/60,12,11
+lca_likely + fisher_rao_per_word,"LCA height, likely guesses + Fisher-Rao distance per word",fourier_transform,23/60,6,17
+lca_top3 + emb_likely_20pct,"LCA height, top 3 guesses + Qwen-embedding distance, likely guesses (20%)",fourier_transform,23/60,7,16
+lca_top1_if_likely_5pct + emb_likely_top3_5pct,"LCA height, top 1 vs real word, only if likely (5%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,23/60,7,16
+fisher_rao_per_word + renyi_per_token,Fisher-Rao distance per word + Rényi divergence per token,fourier_transform,23/60,20,3
+lca_top3 + glove_likely,"LCA height, top 3 guesses + GloVe distance, likely guesses",fourier_transform,23/60,19,4
+emb_likely_20pct + self_certainty_per_word,"Qwen-embedding distance, likely guesses (20%) + self-certainty per word",fourier_transform,22/60,7,15
+glove_likely_top3_20pct + self_certainty_per_word,"GloVe distance, likely guesses, at most 3 (20%) + self-certainty per word",fourier_transform,22/60,5,17
+self_certainty_per_word + self_certainty_per_token,self-certainty per word + self-certainty per token,fourier_transform,22/60,12,10
+lca_top1 + glove_likely,"LCA height, top 1 vs real word + GloVe distance, likely guesses",fourier_transform,22/60,5,17
+lca_likely_5pct + emb_likely_5pct,"LCA height, likely guesses (5%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,22/60,12,10
+lca_likely_20pct + glove_likely_20pct,"LCA height, likely guesses (20%) + GloVe distance, likely guesses (20%)",fourier_transform,22/60,15,7
+glove_likely + glove_likely_20pct,"GloVe distance, likely guesses + GloVe distance, likely guesses (20%)",fourier_transform,22/60,6,16
+emb_top1 + glove_likely_20pct,"Qwen-embedding distance, top 1 vs real word + GloVe distance, likely guesses (20%)",fourier_transform,22/60,4,18
+lca_likely_5pct + renyi_per_token,"LCA height, likely guesses (5%) + Rényi divergence per token",fourier_transform,22/60,21,1
+glove_likely + renyi_per_token,"GloVe distance, likely guesses + Rényi divergence per token",fourier_transform,22/60,9,13
+glove_likely_5pct + glove_likely_20pct,"GloVe distance, likely guesses (5%) + GloVe distance, likely guesses (20%)",fourier_transform,22/60,8,14
+emb_top1 + glove_top1_if_likely_10pct,"Qwen-embedding distance, top 1 vs real word + GloVe distance, top 1 vs real word, only if likely (10%)",fourier_transform,22/60,9,13
+glove_likely_top3_5pct + emb_likely_top3_5pct,"GloVe distance, likely guesses, at most 3 (5%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,22/60,16,6
+emb_top1 + self_certainty_per_word,"Qwen-embedding distance, top 1 vs real word + self-certainty per word",fourier_transform,22/60,9,13
+renyi_per_word + self_certainty_per_token,Rényi divergence per word + self-certainty per token,fourier_transform,21/60,11,10
+surprisal_per_token + self_certainty_per_token,surprisal per token + self-certainty per token,fourier_transform,21/60,5,16
+glove_top1_if_likely_10pct + self_certainty_per_token,"GloVe distance, top 1 vs real word, only if likely (10%) + self-certainty per token",fourier_transform,21/60,4,17
+emb_likely_20pct + self_certainty_per_token,"Qwen-embedding distance, likely guesses (20%) + self-certainty per token",fourier_transform,21/60,9,12
+lca_likely_top3_5pct + glove_likely_top3_10pct,"LCA height, likely guesses, at most 3 (5%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,21/60,10,11
+glove_likely_top3_20pct + emb_likely_20pct,"GloVe distance, likely guesses, at most 3 (20%) + Qwen-embedding distance, likely guesses (20%)",fourier_transform,21/60,14,7
+glove_likely + glove_likely_5pct,"GloVe distance, likely guesses + GloVe distance, likely guesses (5%)",fourier_transform,21/60,16,5
+emb_likely_top3_10pct + renyi_per_token,"Qwen-embedding distance, likely guesses, at most 3 (10%) + Rényi divergence per token",fourier_transform,21/60,15,6
+glove_likely_5pct + surprisal_per_token,"GloVe distance, likely guesses (5%) + surprisal per token",fourier_transform,21/60,5,16
+lca_likely_5pct + glove_likely_5pct,"LCA height, likely guesses (5%) + GloVe distance, likely guesses (5%)",fourier_transform,21/60,16,5
+lca_likely_top3_5pct + self_certainty_per_word,"LCA height, likely guesses, at most 3 (5%) + self-certainty per word",fourier_transform,21/60,1,20
+glove_likely_top3_10pct + entropy_per_token,"GloVe distance, likely guesses, at most 3 (10%) + entropy per token",fourier_transform,20/60,10,10
+glove_top1 + renyi_per_word,"GloVe distance, top 1 vs real word + Rényi divergence per word",fourier_transform,20/60,5,15
+emb_likely_top3_20pct + self_certainty_per_token,"Qwen-embedding distance, likely guesses, at most 3 (20%) + self-certainty per token",fourier_transform,19/60,8,11
+glove_top1_if_likely_10pct + renyi_per_token,"GloVe distance, top 1 vs real word, only if likely (10%) + Rényi divergence per token",fourier_transform,19/60,2,17
+glove_likely_top3_10pct + emb_likely_top3_5pct,"GloVe distance, likely guesses, at most 3 (10%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,19/60,17,2
+lca_likely_5pct + fisher_rao_per_word,"LCA height, likely guesses (5%) + Fisher-Rao distance per word",fourier_transform,18/60,16,2
+glove_likely_20pct + emb_likely_top3_5pct,"GloVe distance, likely guesses (20%) + Qwen-embedding distance, likely guesses, at most 3 (5%)",fourier_transform,18/60,7,11
+lca_top1_if_likely_5pct + glove_likely_top3_10pct,"LCA height, top 1 vs real word, only if likely (5%) + GloVe distance, likely guesses, at most 3 (10%)",fourier_transform,17/60,10,7
+emb_top3 + lca_likely_5pct,"Qwen-embedding distance, top 3 guesses + LCA height, likely guesses (5%)",fourier_transform,16/60,5,11
+glove_likely_20pct + emb_likely_5pct,"GloVe distance, likely guesses (20%) + Qwen-embedding distance, likely guesses (5%)",fourier_transform,16/60,7,9
+renyi_per_word + fisher_rao_per_word,Rényi divergence per word + Fisher-Rao distance per word,fourier_transform,12/60,4,8
