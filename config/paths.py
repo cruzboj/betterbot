@@ -8,6 +8,7 @@ DATA_DIR = REPO_ROOT / "data"
 # ---- input texts: data/text_inputs/ (one .txt per text; the name starts with its kind) ----
 TEXT_INPUTS_DIR = DATA_DIR / "text_inputs"
 REAL_TEXTS_DIR = TEXT_INPUTS_DIR / "real"                                   # the human-written texts
+REAL2_TEXTS_DIR = TEXT_INPUTS_DIR / "real2" 
 HALLUCINATED_DIR = TEXT_INPUTS_DIR / "hallucinated"
 BURST_TEXTS_DIR = HALLUCINATED_DIR / "burst"                                # clean + burst texts, bursts.csv
 MANUAL_TEXTS_DIR = HALLUCINATED_DIR / "manual_hallucinations"               # {name}_manual.txt + original/
@@ -19,6 +20,11 @@ PROB_RESULTS_DIR = DATA_DIR / "prob_results"
 PROB_RUN_DIR = PROB_RESULTS_DIR / "run"                                     # the real texts
 PROB_RUN_WORDS_DIR = PROB_RUN_DIR / "words"                                 # one row per measured noun/verb
 PROB_RUN_TOKENS_DIR = PROB_RUN_DIR / "tokens"                               # one row per token
+
+PROB_RUN2_DIR = PROB_RESULTS_DIR / "run2"                                   # the 60 new texts
+PROB_RUN2_WORDS_DIR = PROB_RUN2_DIR / "words"
+PROB_RUN2_TOKENS_DIR = PROB_RUN2_DIR / "tokens"
+
 PROB_RUN_BURST_DIR = PROB_RESULTS_DIR / "run_burst"                         # the burst texts
 BURST_WORDS_DIR = PROB_RUN_BURST_DIR / "words"
 BURST_TOKENS_DIR = PROB_RUN_BURST_DIR / "tokens"

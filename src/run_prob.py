@@ -16,12 +16,19 @@ import time
 import pandas as pd
 import torch
 
-from config.paths import PROB_RUN_DIR, REAL_TEXTS_DIR
+from config.paths import PROB_RUN2_DIR, PROB_RUN_DIR, REAL_TEXTS_DIR ,REAL2_TEXTS_DIR
 from src.tools.wordnet import STOP, candidate_lemma, content_words, lca, name_of
 from src.load_model import load_model #for main , run as a script
 
-TEXTS_DIR = REAL_TEXTS_DIR      # which texts to run (folders: config/paths.py)
-OUT_DIR = PROB_RUN_DIR          # where their tokens/ and words/ CSVs go
+#test1
+# TEXTS_DIR = REAL_TEXTS_DIR      # which texts to run (folders: config/paths.py)
+# OUT_DIR = PROB_RUN_DIR          # where their tokens/ and words/ CSVs go
+
+#test2
+TEXTS_DIR = REAL2_TEXTS_DIR     # which texts to run (folders: config/paths.py)
+OUT_DIR = PROB_RUN2_DIR         # where their tokens/ and words/ CSVs go
+
+
 VOCAB_SLICE = 16384   # vocabulary rows turned into float32 at once (the whole output layer in float32 is ~2 GB)
 TOKEN_STAT_COLUMNS = ["surprisal", "max_prob", "entropy", "self_certainty", "renyi", "fisher_rao"]  # = lca_core
 WORD_START_MARKERS = ("Ġ", "▁")   # how tokens mark a leading space: Ġ (GPT-2 / Qwen), ▁ (SentencePiece)
@@ -329,7 +336,7 @@ if __name__ == "__main__":          # only when run with: python -m src.run_prob
     PROGRESS_PATH = OUT_DIR / "progress_texts_done.csv"  # one row per finished text: size + seconds
     TOKENS_OUT.mkdir(parents=True, exist_ok=True)
     WORDS_OUT.mkdir(parents=True, exist_ok=True)
-
+    
     if PROGRESS_PATH.exists():
         progress_rows = pd.read_csv(PROGRESS_PATH).to_dict("records")
     else:

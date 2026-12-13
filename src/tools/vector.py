@@ -22,6 +22,7 @@ import pandas as pd
 TOKEN_METRICS = ["surprisal", "max_prob", "entropy", "self_certainty", "renyi", "fisher_rao"]
 
 # how each metric is turned so that high = unsure (the others already are)
+# A lambda is function in 1 line, e.g lambda x: 1 - x || f(x) = -x
 FLIPS = {
     "max_prob": lambda values: 1 - values,          # 1 = sure of the top choice  -> 0
     "renyi": lambda values: -values,                # high = far from "no idea"   -> low
@@ -64,8 +65,8 @@ def read_tables(tokens_dir, names):
 
 def prepared_values(values, metric, flip=True, log=True):
     """One metric's token values with the missing ones dropped, then flipped and logged as set above."""
-    values = np.asarray(values, dtype=float)
-    values = values[~np.isnan(values)]
+    values = np.asarray(values, dtype=float)    #convert to numpy array
+    values = values[~np.isnan(values)]          #remove NaN values,
     if flip and metric in FLIPS:
         values = FLIPS[metric](values)
     if log and metric in LOGGED:
@@ -113,7 +114,7 @@ def summary_vectors(tables, metrics=TOKEN_METRICS, summaries=("mean", "lag1"), f
     for name, table in tables.items():
         row = {}
         for metric in metrics:
-            values = prepared_values(table[metric], metric, flip, log)
+            values = prepared_values(table[metric], metric, flip, log) #table[metric] is one column
             for summary in summaries:
                 row[f"{metric} {summary}"] = SUMMARIES[summary](values)
         rows[name] = row
