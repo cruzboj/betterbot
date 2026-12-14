@@ -1,5 +1,5 @@
-score,"references, factual right","references, creative right",references right,references of,"new texts, factual right","new texts, creative right",new texts right,new texts of
-new,29/29,25/26,54,55,30/30,26/26,56,56
-old top 1,26/29,24/26,50,55,24/30,13/26,37,56
-old top 2,27/29,23/26,50,55,27/30,20/26,47,56
-old top 3,25/29,24/26,49,55,24/30,21/26,45,56
+score,references right,references of,"references, creative right","references, factual right",new texts right,new texts of,"new texts, creative right","new texts, factual right"
+new,57,58,28/29,29/29,60,60,30/30,30/30
+old top 1,51,58,25/29,26/29,38,60,14/30,24/30
+old top 2,51,58,24/29,27/29,47,60,20/30,27/30
+old top 3,50,58,25/29,25/29,45,60,21/30,24/30

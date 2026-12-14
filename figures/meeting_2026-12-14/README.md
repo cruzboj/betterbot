@@ -1,7 +1,7 @@
 # Meeting of 2026-12-14: the two scores, and how they compare with the old one
 
-The graphs are numbered in the order to present them. The 7 texts the model seems to know by heart are left out of
-graphs 1-4, except on the left side of graphs 1 and 2, which use the same 60 reference texts as the last meeting.
+The graphs are numbered in the order to present them. Graphs 1-3 use all the texts: the 58 references
+(`data/text_inputs/real`) and the 60 new texts (`real2`). Graph 4 leaves out the 7 texts the model seems to know by heart.
 
 ## Who made what
 
@@ -15,10 +15,9 @@ graphs 1-4, except on the left side of graphs 1 and 2, which use the same 60 ref
 
 | # | graph | say |
 |---|---|---|
-| 1 | `1_old_vs_new_right_labels.png` | "Last week's score compared a text with two typical texts. Now the same 0-100 scale sits on Daniel's classifier. On 56 texts neither score had seen, the new one gets all 56 right; last week's get 37, 47 and 45." |
+| 1 | `1_old_vs_new_right_labels.png` | "Last week's score compared a text with two typical texts. Now the same 0-100 scale sits on Daniel's classifier. On 60 texts neither score had seen, the new one gets all 60 right; last week's get 38, 47 and 45." |
 | 2 | `2_old_vs_new_every_text.png` | "On the left, the texts from last week: the old scores already separate the two kinds quite well. On the right, new texts: the old scores mix them more, top 1 the most, and the new score keeps them apart." |
-| 3 | `3_what_the_new_score_leans_on.png` | "Most of this comes from common words: alone they do as well. So this score tells us the writing style, not how original a text is. That is why we need a second score." |
-| 4 | `4_two_scores_map.png` | "The second score is surprisal: how unexpected the words are to Qwen. Left to right: factual or story. Bottom to top: expected or unusual wording." |
+| 4 | `4_two_scores_map.png` | "The creativity score mostly tells the writing style, so we added a second score: surprisal, how unexpected the words are to Qwen. Left to right: factual or story. Bottom to top: expected or unusual wording." |
 | 5 | `5_what_the_writers_did.png` | "To check if a score says something about creativity we need people. In this dataset professional writers read 110 stories and judged their expressions. An expression is creative if it is new, makes sense and fits the story. So every story gets a number: how much of it the writers marked creative." |
 | 6 | `6_more_unusual_more_creative.png` | "We sorted the 110 stories by our score into four equal groups. The more unusual the wording, the more the writers marked as creative: from 2.6% up to 6.8%. With the creativity score it stays flat, as we expected: it tells stories from facts, and these are all stories." |
 | 7 | `7_where_it_fails_gpt5.png` | "It is not enough alone. GPT-5 has the most unusual wording, and the writers marked it the least. Unusual is not the same as creative: next we need a measure of whether the writing makes sense and fits." |
@@ -64,22 +63,20 @@ Right labels:
 
 | | new | old top 1 | old top 2 | old top 3 |
 |---|---|---|---|---|
-| **60 reference texts** (as in the last meeting) | **59** | 53 | 52 | 51 |
-| **16 fresh texts** (as in the last meeting) | **16** | 12 | 16 | 14 |
-| **56 new texts** | **56** | 37 | 47 | 45 |
+| **58 reference texts** (`real`) | **57** | 51 | 51 | 50 |
+| **60 new texts** (`real2`) | **60** | 38 | 47 | 45 |
 | of them 30 factual | **30** | 24 | 27 | 24 |
-| of them 26 creative | **26** | 13 | 20 | 21 |
+| of them 30 creative | **30** | 14 | 20 | 21 |
 
-- The per-text tables and graph 3 have 55 reference texts, not 60: *The Life of the Spider* and the second jokes text were
-  taken out of the references after the last meeting, and *Alice*, *Hamlet* and *The Raven* are known by heart. On those 55 the old
-  counts are 50, 50 and 49. Every text's own score is the same as last week.
+- The last meeting showed 53, 52 and 51 of 60 references. The two texts that are not here, *The Life of the Spider* and the second jokes
+  text, were taken out of the references after it. Every text's own old score is the same as last week.
 - The new texts are the fair test. The old pairs of signals were chosen by their results on the reference texts.
-- The 4 new poems left out were right with the new score. With them it is 60 of 60 against 38, 47 and 45.
+- 4 of the new poems seem to be known by heart (Ancient Mariner, Goblin Market, Prufrock, Shalott). Without them: 56 of 56 against 37, 47, 45.
 
 ## Questions to expect
 
 - **"Why use Qwen if common words are enough?"** For story or factual, the words are nearly enough. Qwen's 13 numbers alone
-  also work (53 of 56). For agreeing with the writers it is the surprisal score that works, and it comes only from Qwen.
+  also work (57 of 60), and the common words alone get 59 of 60 (`extra/3_what_the_new_score_leans_on.png`). For agreeing with the writers it is the surprisal score that works, and it comes only from Qwen.
 - **"Only 6.8%?"** The writers are strict: they marked about 4.5% of all expressions. What matters is that the top group gets
   more than twice as much as the bottom one.
 - **"Isn't it only because human stories are in the top groups?"** Partly: 21 of the 28 top stories are human. But among the 50 human
@@ -102,7 +99,7 @@ Right labels:
 - `extra/`: two harder graphs on the writers, for questions: which of two stories (`tables/agreement_with_writers.csv`) and how each
   story's place changes (`tables/our_scores_vs_writers.csv`).
 - Graphs 1-4: `note_books/07_creativity_score.ipynb` (sections 4, 5 and 6). It reads the old scores of the new texts, made by
-  `scripts/old_scores_new_texts.py`. `scripts/old_vs_new.py` makes the same graphs 1-3 and the two `old_vs_new` tables.
+  `scripts/old_scores_new_texts.py`. `scripts/old_vs_new.py` counts the right labels.
 - Graphs 5-7: `scripts/writers.py`. Excel file: `scripts/dataset_with_our_scores.py`.
 - The notebook was trimmed on 2026-12-14. The side checks (hallucinations, fairy tales, story by story, the `extra/` graphs) are in its
   longer version in git, commit 7c1842d.
