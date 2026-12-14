@@ -1,261 +1,229 @@
-text,group,kind,score,source,known by heart,surprisal score,sub-type,fairy tale score
-creative_gut_aesop,references,creative,76.3634460682,,False,28.50282703480998,fairy tale,54.021121266321025
-creative_gut_alice,references,creative,66.74424713264384,,True,-56.07269513737765,novel/story,47.04682664018734
-creative_gut_andersen,references,creative,72.83027980636905,,False,45.04157931505015,fairy tale,45.822249416956474
-creative_gut_austen,references,creative,74.94854340819897,,False,32.71562570967669,novel/story,59.74068289550404
-creative_gut_chekhov,references,creative,91.02599910952198,,False,55.70279367771076,novel/story,43.32925762691059
-creative_gut_grimm,references,creative,86.0384395629123,,False,29.702566479279636,fairy tale,63.29078178232275
-creative_gut_kipling,references,creative,73.6176792857179,,False,60.53831407179969,novel/story,33.374134048187436
-creative_gut_ohenry,references,creative,85.99252014260907,,False,67.74352162913905,novel/story,27.705393246324764
-creative_gut_oz,references,creative,70.87889504439832,,False,18.631085811895954,novel/story,46.183760026956904
-creative_gut_poe,references,creative,58.77120951186244,,False,49.97944251513682,novel/story,28.6374067573003
-creative_gut_sherlock,references,creative,49.76703224025995,,False,44.648099419025286,novel/story,48.225966218940634
-creative_gut_twain,references,creative,53.949056528286036,,False,60.569620389222756,novel/story,32.54018190137117
-creative_hp1,references,creative,91.96366649399648,,False,34.32519176877041,novel/story,34.30149990844005
-creative_hp2,references,creative,91.81027992813931,,False,41.4412632113378,novel/story,37.45257627623696
-creative_hp3,references,creative,82.68442292910275,,False,29.357063396796278,novel/story,41.46056535651948
-creative_hp4,references,creative,88.30866597598285,,False,44.80125555603065,novel/story,37.084419846241715
-creative_hp5,references,creative,90.858596426644,,False,38.659920807828016,novel/story,31.193743944195415
-creative_hp6,references,creative,90.04503119551215,,False,52.25733371473959,novel/story,39.53789832309718
-creative_hp7,references,creative,100.0,,False,48.821386431928055,novel/story,33.510034937977935
-creative_jokes_for_all_occasions,references,creative,67.13132010304157,,False,45.3436404301109,dialogue/humour,31.40545100151754
-creative_modern_doctorow_eastern_standard_tribe,references,creative,81.39296693186553,,False,65.84773706917022,novel/story,31.654993989889945
-creative_modern_doctorow_little_brother,references,creative,66.12450103620965,,False,60.28369107240327,novel/story,29.03426331135082
-creative_modern_doctorow_magic_kingdom,references,creative,90.13912876746595,,False,66.9515361676253,novel/story,31.59293973159228
-creative_modern_stross_accelerando,references,creative,63.75370634177505,,False,83.8511611188082,novel/story,9.10832617081995
-creative_play_earnest,references,creative,73.04211675726464,,False,25.754781443423198,dialogue/humour,28.833880410718542
-creative_play_hamlet,references,creative,67.89434344912279,,True,-46.11028898711622,dialogue/humour,31.112096828649463
-creative_poem_dickinson,references,creative,69.45037284125128,,False,94.11522043444242,poem,20.74137160565105
-creative_poem_raven,references,creative,61.3445199391093,,True,-79.29029789123828,poem,50.04864128128952
-creative_poem_whitman,references,creative,70.51235737447774,,False,100.0,poem,28.580972918914803
-factual_brit1911_coal,references,factual,23.392243982126036,,False,34.31167803530442,factual,
-factual_brit1911_glacier,references,factual,20.947137700566927,,False,48.00668856252827,factual,
-factual_brit1911_telescope,references,factual,37.899465988950645,,False,34.03908564258555,factual,
-factual_gov_nasa_sun,references,factual,17.76604636408978,,False,-3.744602177896745,factual,
-factual_gov_nws_lightning,references,factual,9.409694054860552,,False,-11.47028115742524,factual,
-factual_gut_beagle,references,factual,33.471660424283826,,False,52.730565553013776,factual,
-factual_gut_candle,references,factual,45.813313896030195,,False,49.643749879327444,factual,
-factual_gut_gibbon,references,factual,33.33347155335375,,False,26.58585534124182,factual,
-factual_gut_origin_species,references,factual,33.75482190417677,,False,15.06169441334874,factual,
-factual_gut_outline_science,references,factual,42.73006051968545,,False,59.391688482601964,factual,
-factual_gut_relativity,references,factual,28.60413993281508,,False,14.370828080845662,factual,
-factual_simplewiki_ancient_egypt,references,factual,24.68941766363224,,False,3.4254767117872618,factual,
-factual_simplewiki_earthquake,references,factual,11.59676747402915,,False,20.574618738269404,factual,
-factual_simplewiki_roman_empire,references,factual,35.01985226884265,,False,28.281892035832243,factual,
-factual_wiki_antibiotic,references,factual,9.778760146814022,,False,-4.7337059711315135,factual,
-factual_wiki_black_hole,references,factual,28.04425152657404,,False,1.4837775878677846,factual,
-factual_wiki_copper,references,factual,8.554806194972187,,False,-14.439418828405934,factual,
-factual_wiki_coral_reef,references,factual,27.78448502174285,,False,-2.837285885956568,factual,
-factual_wiki_mitochondrion,references,factual,12.709754440499317,,False,-14.41593654902276,factual,
-factual_wiki_photosynthesis,references,factual,9.243969297622726,,False,7.126961409747601,factual,
-factual_wiki_plate_tectonics,references,factual,14.35665919597109,,False,-3.1623560344033237,factual,
-factual_wiki_vaccine,references,factual,17.175380214476583,,False,-14.584134606177557,factual,
-factual_wiki_volcano,references,factual,8.69306306316998,,False,6.456640392524477,factual,
-factual_wiki_wordnet,references,factual,32.6669498473171,,False,2.787762781208606,factual,
-factual_wikibooks_cardiovascular,references,factual,16.7886152549465,,False,5.62266741409325,factual,
-factual_wikibooks_nervous_system,references,factual,25.407510068618134,,False,19.99332989709122,factual,
-factual_wikinews_arecibo,references,factual,27.980092603841893,,False,24.938225278408677,factual,
-factual_wikinews_prs,references,factual,42.754879631023826,,False,35.6007217633447,factual,
-factual_wikinews_stardust,references,factual,44.26079898806307,,False,42.71543695561889,factual,
-creative_comic_pepper_carrot_1,new texts,creative,76.94247347586273,,False,76.91300629609896,dialogue/humour,21.722110034816573
-creative_comic_pepper_carrot_2,new texts,creative,89.36716532336987,,False,95.11137920051422,dialogue/humour,22.2947811500031
-creative_comic_pepper_carrot_3,new texts,creative,63.65920754634971,,False,80.84554311599652,dialogue/humour,21.380834576942462
-creative_comic_xkcd_1,new texts,creative,64.42303385634999,,False,58.526705353455284,dialogue/humour,0.0
-creative_comic_xkcd_2,new texts,creative,54.026701710114665,,False,45.01537017698824,dialogue/humour,12.781802752971622
-creative_fairy_beauty_beast,new texts,creative,78.63509779340866,,False,35.88423945059131,fairy tale,61.15972350380851
-creative_fairy_deirdre,new texts,creative,69.7042963824608,,False,45.167942059381,fairy tale,50.201798410327015
-creative_fairy_jack_beanstalk,new texts,creative,89.66521636380773,,False,24.564700914160365,fairy tale,60.63574452108712
-creative_fairy_vasilisa,new texts,creative,78.53821630329894,,False,38.041256304331846,fairy tale,57.114975393487676
-creative_fairy_yamato_take,new texts,creative,73.1365285855656,,False,42.10352378150479,fairy tale,74.34034133080652
-creative_modern_doctorow_for_the_win,new texts,creative,86.95252450136815,,False,67.08250096582972,novel/story,48.20601761405173
-creative_modern_doctorow_homeland,new texts,creative,62.079435527231524,,False,57.91124337586402,novel/story,39.58412794584483
-creative_modern_doctorow_makers,new texts,creative,91.41900725964463,,False,58.513296478410766,novel/story,33.8378514142681
-creative_modern_doctorow_pirate_cinema,new texts,creative,85.8626257980963,,False,55.67456658879632,novel/story,32.132925511476245
-creative_modern_doctorow_someone_comes_to_town,new texts,creative,66.02794487846694,,False,68.28384233310004,novel/story,31.98129020581607
-creative_modern_kessel_baum_plan,new texts,creative,69.38288274832105,,False,50.0205574848632,novel/story,34.557120637801404
-creative_modern_link_stranger_things,new texts,creative,74.58323422255836,,False,44.67868808130841,novel/story,29.80614090569848
-creative_modern_mchugh_mothers,new texts,creative,79.70156862760882,,False,67.87542737393827,novel/story,43.71851862089301
-creative_modern_rosenbaum_ant_king,new texts,creative,89.74738719849137,,False,72.49463921724487,novel/story,29.4094380898475
-creative_modern_rucker_postsingular,new texts,creative,78.63914216807832,,False,82.9310580225967,novel/story,27.60795576852126
-creative_poem_ancient_mariner,new texts,creative,82.34469486959982,,True,-24.285335015957884,poem,42.15095887062358
-creative_poem_goblin_market,new texts,creative,60.02750854940507,,True,-22.610893384809515,poem,18.087546420267145
-creative_poem_highwayman,new texts,creative,78.06024567931223,,False,19.519963102099585,poem,38.047826927917335
-creative_poem_hired_man,new texts,creative,114.84450132929449,,False,73.16746742307612,poem,36.6851402366904
-creative_poem_prufrock,new texts,creative,60.759807806118346,,True,-73.58885656513523,poem,43.6997864082366
-creative_poem_reading_gaol,new texts,creative,62.06376130460817,,False,15.83835463746474,poem,44.18640594430425
-creative_poem_renascence,new texts,creative,79.92485302373385,,False,76.79749083849553,poem,44.398910406614675
-creative_poem_sam_mcgee,new texts,creative,73.18618808201757,,False,40.389339231741154,poem,9.416880556083996
-creative_poem_shalott,new texts,creative,51.80194878347695,,True,-71.07472110957542,poem,47.411563026472905
-creative_poem_st_agnes,new texts,creative,66.68045407550758,,False,12.035055031052728,poem,23.786723342515007
-factual_description_kyoto,new texts,factual,32.350753508567664,,False,27.098418242144263,factual,
-factual_description_machu_picchu,new texts,factual,9.238743102275357,,False,5.625282846944117,factual,
-factual_description_petra,new texts,factual,24.521828653863437,,False,29.11240495791517,factual,
-factual_description_reykjavik,new texts,factual,31.768884515196742,,False,17.752954580330204,factual,
-factual_description_serengeti_national_park,new texts,factual,23.383664377639366,,False,20.689035175077088,factual,
-factual_nasa_kepler452b,new texts,factual,-1.0329630087728532,,False,-60.453179280254716,factual,
-factual_nasa_mars_methane,new texts,factual,24.660878785426497,,False,-27.64698831987333,factual,
-factual_nasa_mars_water,new texts,factual,24.156701828303678,,False,-48.249105856752266,factual,
-factual_nasa_moon_water,new texts,factual,22.614818858429764,,False,-33.470612598726476,factual,
-factual_nasa_trappist1,new texts,factual,5.471400028078271,,False,-65.81601468751168,factual,
-factual_report_alzheimers,new texts,factual,18.96260786861313,,False,-3.878863191385875,factual,
-factual_report_atlantic_salmon,new texts,factual,32.76828866548708,,False,23.15677285341311,factual,
-factual_report_brain,new texts,factual,12.841796672621044,,False,-16.84993535656247,factual,
-factual_report_cancer,new texts,factual,10.976322744489543,,False,-19.312939929378643,factual,
-factual_report_flu,new texts,factual,8.441002835204273,,False,-18.216658513819752,factual,
-factual_report_green_turtle,new texts,factual,20.702686939120024,,False,9.134647334203812,factual,
-factual_report_humpback_whale,new texts,factual,20.17502708933632,,False,9.258799741632316,factual,
-factual_report_hydropower,new texts,factual,13.650969816754092,,False,4.5033571335535285,factual,
-factual_report_natural_gas,new texts,factual,17.755246612704717,,False,6.84564179273503,factual,
-factual_report_sleep,new texts,factual,20.992970415581834,,False,-11.319448947237568,factual,
-factual_wiki_amazon_rainforest,new texts,factual,12.509297991724864,,False,5.131256844428421,factual,
-factual_wiki_bridge,new texts,factual,14.53931424748545,,False,25.185013310987348,factual,
-factual_wiki_diabetes,new texts,factual,13.536390577190602,,False,5.280874763019,factual,
-factual_wiki_dna,new texts,factual,-1.0805476645146115,,False,-31.688018574319514,factual,
-factual_wiki_elephant,new texts,factual,18.94099062880331,,False,-36.48742642694259,factual,
-factual_wiki_french_revolution,new texts,factual,17.644141221047875,,False,8.225133354209937,factual,
-factual_wiki_gravity,new texts,factual,14.323670833553422,,False,21.00951235103664,factual,
-factual_wiki_penicillin,new texts,factual,13.417396261213867,,False,3.3722490916092767,factual,
-factual_wiki_printing_press,new texts,factual,25.3710369673254,,False,37.47353973715749,factual,
-factual_wiki_tsunami,new texts,factual,4.172913300879991,,False,-32.77929174418087,factual,
-creative_gut_peter_pan,manual,creative,85.40336158611339,,False,71.86940485255175,novel/story,41.04499824888275
-creative_gut_peter_pan_manual,manual,creative,86.02422150036423,,False,74.44919911419167,novel/story,40.26019246187587
-creative_gut_treasure_island,manual,creative,66.80915935204891,,False,66.01077088900502,novel/story,31.823487871135843
-creative_gut_treasure_island_manual,manual,creative,68.95587818505734,,False,71.7259130294408,novel/story,30.636261952681238
-creative_gut_wind_willows,manual,creative,91.64994319784014,,False,54.20594575561234,novel/story,24.496703453556623
-creative_gut_wind_willows_manual,manual,creative,90.5120249199262,,False,59.05976407326573,novel/story,25.929471478847724
-factual_wiki_honey_bee,manual,factual,26.416113550073813,,False,3.397553817244919,factual,
-factual_wiki_honey_bee_manual,manual,factual,26.517594602660708,,False,7.464546052527311,factual,
-factual_wiki_moon,manual,factual,13.000334763835326,,False,12.880006059907053,factual,
-factual_wiki_moon_manual,manual,factual,18.61626066821716,,False,17.972336801245632,factual,
-factual_wiki_saturn,manual,factual,21.50401629391405,,False,-5.8181265571612215,factual,
-factual_wiki_saturn_manual,manual,factual,24.789701080228042,,False,0.7791781387534371,factual,
-creative_gut_burnett_secret_garden,automatic,creative,102.64707104300123,,False,55.63792677949506,novel/story,51.657453821336674
-creative_gut_burnett_secret_garden_auto,automatic,creative,102.43890340530896,,False,57.99984417317345,novel/story,52.15600268729287
-creative_gut_london_call_wild,automatic,creative,74.9444554191742,,False,59.321584268648124,novel/story,31.279273857548336
-creative_gut_london_call_wild_auto,automatic,creative,75.00638584886673,,False,62.99474663532929,novel/story,31.14151332473048
-creative_gut_montgomery_anne,automatic,creative,106.4681082525131,,False,39.542821982102645,novel/story,28.36345953350941
-creative_gut_montgomery_anne_auto,automatic,creative,106.7649950972982,,False,41.38188931313652,novel/story,28.496898276530136
-creative_gut_stevenson_jekyll,automatic,creative,80.98871553332002,,False,56.6628064168875,novel/story,24.47768839124733
-creative_gut_stevenson_jekyll_auto,automatic,creative,82.13354053073746,,False,58.908893536494,novel/story,25.826419983831613
-creative_gut_wilde_happy_prince,automatic,creative,74.30861078853997,,False,22.638982927334784,novel/story,39.12829118422935
-creative_gut_wilde_happy_prince_auto,automatic,creative,74.55459321607538,,False,25.9763737431235,novel/story,39.26153911581267
-factual_brit1911_lighthouse,automatic,factual,20.398065033509813,,False,20.299181174424977,factual,
-factual_brit1911_lighthouse_auto,automatic,factual,21.596048986126558,,False,22.918047824119334,factual,
-factual_gut_wells_history,automatic,factual,47.99366287235202,,False,55.504335688140586,factual,
-factual_gut_wells_history_auto,automatic,factual,49.31721511600709,,False,57.54790911754235,factual,
-factual_simplewiki_mount_everest,automatic,factual,30.18448643816506,,False,4.627636150038526,factual,
-factual_simplewiki_mount_everest_auto,automatic,factual,30.238603482140395,,False,6.500576091348059,factual,
-factual_wiki_great_wall,automatic,factual,23.53775558881223,,False,-0.06554455082280697,factual,
-factual_wiki_great_wall_auto,automatic,factual,25.037249761076353,,False,3.6431023402957337,factual,
-factual_wiki_jupiter,automatic,factual,17.690481668038963,,False,6.388635519389446,factual,
-factual_wiki_jupiter_auto,automatic,factual,19.50721509076876,,False,8.768049695489793,factual,
-11549_human,dataset,creative,73.79862301559126,human,False,64.56430311534908,dataset: human stories,33.50949086827363
-11549_olmo1,dataset,creative,78.46989111624286,olmo1,False,11.865894459881545,dataset: AI stories,66.0202223403115
-11601_human,dataset,creative,52.941270720813506,human,False,58.83128463432378,dataset: human stories,34.11825818228158
-11601_olmo2,dataset,creative,51.996234234120294,olmo2,False,39.76578470872328,dataset: AI stories,42.62016453222288
-11660_claude,dataset,creative,76.4679505669892,claude,False,52.68930545212323,dataset: AI stories,55.28629366162072
-11660_gpt5,dataset,creative,75.01824620995092,gpt5,False,78.6895738568917,dataset: AI stories,34.60606460667858
-11660_human,dataset,creative,74.93393080554605,human,False,59.246476378882775,dataset: human stories,41.42352028551967
-11660_olmo2,dataset,creative,69.40686111368254,olmo2,False,29.553218748005417,dataset: AI stories,51.16240772508728
-11680_claude,dataset,creative,75.86331451149627,claude,False,62.831070650816486,dataset: AI stories,43.08712545825722
-11680_gpt5,dataset,creative,59.794574831910204,gpt5,False,95.10343732919858,dataset: AI stories,29.5205836671957
-11680_human,dataset,creative,92.08844955652953,human,False,73.29380724251865,dataset: human stories,39.97902709418401
-11680_olmo2,dataset,creative,40.187160169523835,olmo2,False,35.82947902029185,dataset: AI stories,44.34006687195789
-12011_human,dataset,creative,56.153641140934035,human,False,49.29391299508723,dataset: human stories,42.45637761097392
-12011_olmo2,dataset,creative,51.427307263837534,olmo2,False,42.8164372559799,dataset: AI stories,36.38369909758988
-12042_human,dataset,creative,54.16137671953133,human,False,71.8500792622762,dataset: human stories,42.056567389851644
-12042_olmo2,dataset,creative,59.43706352464622,olmo2,False,34.677271140596346,dataset: AI stories,44.635762097235336
-12432_human,dataset,creative,81.52026176886172,human,False,68.56332095728843,dataset: human stories,28.824085664892024
-12432_olmo2,dataset,creative,63.94076978915969,olmo2,False,45.447172519961754,dataset: AI stories,34.42730324212016
-12838_claude,dataset,creative,69.83135163117451,claude,False,60.85931092576642,dataset: AI stories,47.81667031984849
-12838_gpt5,dataset,creative,91.27334834100566,gpt5,False,86.25312922855821,dataset: AI stories,52.77168391229232
-12838_human,dataset,creative,76.19976369326808,human,False,73.94906585445743,dataset: human stories,45.98212357893715
-12838_olmo2,dataset,creative,59.34398654563281,olmo2,False,33.27117284824788,dataset: AI stories,57.842592617434306
-1305_human,dataset,creative,86.3209499576358,human,False,65.36783296689488,dataset: human stories,47.423310118707825
-1305_olmo2,dataset,creative,53.88370496059511,olmo2,False,36.22270225528044,dataset: AI stories,27.85452283095332
-13061_human,dataset,creative,80.3436206423348,human,False,65.13291049929563,dataset: human stories,29.844485994821657
-13061_olmo2,dataset,creative,59.871065405159044,olmo2,False,57.700118116096604,dataset: AI stories,25.026469140366167
-13191_human,dataset,creative,92.66714752577235,human,False,68.53096850310882,dataset: human stories,60.267002915450576
-13191_olmo1,dataset,creative,61.75414987189701,olmo1,False,31.269332053041772,dataset: AI stories,36.364954531120006
-13263_human,dataset,creative,74.07011803539314,human,False,63.881025692119486,dataset: human stories,37.998241009821406
-13263_olmo2,dataset,creative,47.24002827656133,olmo2,False,37.58547752786833,dataset: AI stories,39.5758091673448
-13316_human,dataset,creative,64.82004245817235,human,False,67.08158704570097,dataset: human stories,36.37180564327962
-13316_olmo2,dataset,creative,53.122448355526735,olmo2,False,43.35387384643719,dataset: AI stories,41.12098522317627
-13365_human,dataset,creative,79.51537028110761,human,False,56.095490582908575,dataset: human stories,36.930897557403156
-13365_olmo1,dataset,creative,67.65399528382315,olmo1,False,40.2318425031186,dataset: AI stories,38.956483509166524
-14062_claude,dataset,creative,67.30216097362609,claude,False,67.0959959293772,dataset: AI stories,46.808985075516304
-14062_gpt5,dataset,creative,87.27961692489964,gpt5,False,100.05032013259816,dataset: AI stories,38.88690361124186
-14062_human,dataset,creative,67.23141900999983,human,False,87.77707662451851,dataset: human stories,32.27156321815805
-14062_olmo2,dataset,creative,68.7083014290925,olmo2,False,47.110448907195234,dataset: AI stories,48.18360440122417
-14248_human,dataset,creative,82.91783964788826,human,False,67.22169922448953,dataset: human stories,27.355605041538976
-14248_olmo1,dataset,creative,61.05140019839401,olmo1,False,41.53922092351867,dataset: AI stories,48.07661925475238
-14319_human,dataset,creative,85.6449033377477,human,False,82.06731360533361,dataset: human stories,46.01530799809488
-14319_olmo2,dataset,creative,69.0372541946507,olmo2,False,43.34692095276464,dataset: AI stories,54.76039801650507
-14415_human,dataset,creative,23.13958853625544,human,False,23.82045399419393,dataset: human stories,48.51391338227752
-14415_olmo2,dataset,creative,58.03870014359808,olmo2,False,52.29788286749547,dataset: AI stories,37.963423454993524
-14520_human,dataset,creative,79.36327373779832,human,False,58.41094287002254,dataset: human stories,42.995724581250194
-14520_olmo1,dataset,creative,75.27068247085133,olmo1,False,51.40778100582008,dataset: AI stories,45.600471026319184
-14691_human,dataset,creative,97.26718407036608,human,False,73.26946365548591,dataset: human stories,43.80004203021949
-14691_olmo2,dataset,creative,81.22236060461813,olmo2,False,46.66950156083533,dataset: AI stories,53.44286139764864
-15031_human,dataset,creative,82.4228208152098,human,False,66.83933301609507,dataset: human stories,32.1111135856253
-15031_olmo1,dataset,creative,59.63352462837869,olmo1,False,23.936868107831206,dataset: AI stories,39.02421705217092
-15096_human,dataset,creative,98.63851703492342,human,False,51.1928920755744,dataset: human stories,40.40261217708306
-15096_olmo1,dataset,creative,66.89504566587522,olmo1,False,61.33425789015868,dataset: AI stories,30.026602726672206
-15318_human,dataset,creative,74.69589652513766,human,False,72.65243981619815,dataset: human stories,31.761215026895233
-15318_olmo1,dataset,creative,66.83397027645623,olmo1,False,58.30018279135926,dataset: AI stories,41.82796367050793
-15349_human,dataset,creative,76.15255251291755,human,False,54.65689083767319,dataset: human stories,41.851754447100866
-15349_olmo2,dataset,creative,61.29704729161671,olmo2,False,48.04123299460607,dataset: AI stories,36.02701631102
-15377_human,dataset,creative,96.81332746771506,human,False,42.711216451060274,dataset: human stories,43.87579668158062
-15377_olmo2,dataset,creative,68.76991546804136,olmo2,False,52.579704744204435,dataset: AI stories,44.20607779060603
-15471_human,dataset,creative,131.298172845595,human,False,43.3944253869915,dataset: human stories,40.84746466246177
-15471_olmo1,dataset,creative,79.66219924521789,olmo1,False,52.051091199497456,dataset: AI stories,55.691813329502956
-16204_human,dataset,creative,74.7628405103514,human,False,54.53143005824448,dataset: human stories,34.498910032322875
-16204_olmo1,dataset,creative,66.88166534565178,olmo1,False,51.92946131078724,dataset: AI stories,40.1175006458464
-16316_human,dataset,creative,93.58935682857667,human,False,83.96429876870928,dataset: human stories,39.64010593441863
-16316_olmo1,dataset,creative,65.36201707136627,olmo1,False,24.129422586973806,dataset: AI stories,56.8978521095658
-16425_human,dataset,creative,78.34298391811721,human,False,62.36698678767992,dataset: human stories,38.84357103551026
-16425_olmo1,dataset,creative,62.62931449724411,olmo1,False,60.826377482775236,dataset: AI stories,46.34989233331573
-16641_human,dataset,creative,63.01098751064168,human,False,68.56750711482104,dataset: human stories,34.80510920257498
-16641_olmo1,dataset,creative,53.19985932849625,olmo1,False,60.20763109572637,dataset: AI stories,43.30460026925978
-16704_human,dataset,creative,77.1834786522011,human,False,54.453252508449,dataset: human stories,45.406618003773445
-16704_olmo1,dataset,creative,51.048231578640454,olmo1,False,51.82473045058968,dataset: AI stories,45.65720978754016
-16897_human,dataset,creative,54.45749137357811,human,False,67.45624596052136,dataset: human stories,46.15099688134407
-16897_olmo1,dataset,creative,51.042835846572295,olmo1,False,52.670056384463194,dataset: AI stories,64.79360430274953
-17142_human,dataset,creative,63.07353043288254,human,False,58.96766767825873,dataset: human stories,32.63439675454157
-17142_olmo1,dataset,creative,57.88933955228449,olmo1,False,39.03400584520173,dataset: AI stories,45.9625905035758
-17303_human,dataset,creative,94.25162244147157,human,False,83.75996890930253,dataset: human stories,39.26935401644655
-17303_olmo1,dataset,creative,56.917426893199,olmo1,False,46.94407735105699,dataset: AI stories,44.51015301091859
-17338_human,dataset,creative,76.38165882270637,human,False,59.59480661121232,dataset: human stories,44.92003541537794
-17338_olmo1,dataset,creative,64.14299352048238,olmo1,False,56.50289463457467,dataset: AI stories,44.503987244669155
-17745_human,dataset,creative,80.69432616886601,human,False,79.7709146830527,dataset: human stories,46.44579233372885
-17745_olmo1,dataset,creative,44.45951640463918,olmo1,False,36.055504378888614,dataset: AI stories,39.55501741158796
-17757_human,dataset,creative,72.11001551738104,human,False,63.264651407329005,dataset: human stories,48.43996850081733
-17757_olmo1,dataset,creative,49.73134140746815,olmo1,False,17.003498314048684,dataset: AI stories,61.4517010394328
-17809_human,dataset,creative,70.70176534265444,human,False,73.78902379420511,dataset: human stories,27.429896565867004
-17809_olmo1,dataset,creative,66.15960897762584,olmo1,False,34.8066371523178,dataset: AI stories,46.75013454619552
-18037_human,dataset,creative,78.20595866199604,human,False,57.39779922224956,dataset: human stories,27.212058893164304
-18037_olmo1,dataset,creative,58.315769000857244,olmo1,False,39.234619031270284,dataset: AI stories,51.83225195833435
-18090_human,dataset,creative,70.86174836729599,human,False,102.52687304755092,dataset: human stories,32.817579381967036
-18090_olmo1,dataset,creative,45.94572411467099,olmo1,False,64.9927722830357,dataset: AI stories,46.162646845119674
-18137_human,dataset,creative,70.26758215540713,human,False,66.94265387160556,dataset: human stories,46.2792956634105
-18137_olmo1,dataset,creative,59.08121634197765,olmo1,False,36.9481106329365,dataset: AI stories,49.69275423894044
-2421_human,dataset,creative,73.01216329054711,human,False,41.716431416930206,dataset: human stories,38.76235600428596
-2421_olmo2,dataset,creative,54.7247285241225,olmo2,False,35.566060826546476,dataset: AI stories,50.74358026937513
-3388_human,dataset,creative,50.152457717246335,human,False,62.20178770918123,dataset: human stories,42.51392053591421
-3388_olmo2,dataset,creative,45.93379595633293,olmo2,False,39.15339048164576,dataset: AI stories,36.340649599517725
-3507_human,dataset,creative,67.50367126037516,human,False,68.29702514825206,dataset: human stories,43.631133002993266
-3507_olmo2,dataset,creative,57.38488380664443,olmo2,False,53.73064218342861,dataset: AI stories,38.24888061528216
-3619_human,dataset,creative,76.58043997439927,human,False,65.78147319488951,dataset: human stories,38.31810962371099
-3619_olmo2,dataset,creative,63.34207580723901,olmo2,False,67.99125047984117,dataset: AI stories,36.352733215355045
-4440_human,dataset,creative,90.9090179423473,human,False,85.9034416549384,dataset: human stories,31.538763741680203
-4440_olmo2,dataset,creative,58.96399426243188,olmo2,False,43.35680395921193,dataset: AI stories,38.08617583301903
-4796_human,dataset,creative,60.81088475576548,human,False,57.15470803418315,dataset: human stories,37.16481758438854
-4796_olmo1,dataset,creative,62.59920667413174,olmo1,False,40.38322633534746,dataset: AI stories,49.819101370529225
-706_claude,dataset,creative,69.13674708975316,claude,False,42.03664128154291,dataset: AI stories,30.250620023835562
-706_gpt5,dataset,creative,74.87314035584271,gpt5,False,89.31260061910743,dataset: AI stories,31.922697708582785
-706_human,dataset,creative,57.10685875072293,human,False,74.39836999778329,dataset: human stories,34.19158031166428
-706_olmo2,dataset,creative,56.32909497301169,olmo2,False,45.78310235273842,dataset: AI stories,42.170058021490185
-7644_human,dataset,creative,67.19988496942284,human,False,56.97119710819341,dataset: human stories,34.7834503077522
-7644_olmo2,dataset,creative,50.31028274484667,olmo2,False,39.974373744861694,dataset: AI stories,41.00850550807925
-8444_human,dataset,creative,72.74823407390103,human,False,71.23694766592604,dataset: human stories,37.293759019403666
-8444_olmo2,dataset,creative,80.42110973630965,olmo2,False,42.217220360204806,dataset: AI stories,37.26064503099513
+text,group,kind,score,source,known by heart,surprisal score
+creative_gut_aesop,references,creative,76.3634460682,,False,28.50282703480998
+creative_gut_alice,references,creative,66.74424713264384,,True,-56.07269513737765
+creative_gut_andersen,references,creative,72.83027980636905,,False,45.04157931505015
+creative_gut_austen,references,creative,74.94854340819897,,False,32.71562570967669
+creative_gut_chekhov,references,creative,91.02599910952198,,False,55.70279367771076
+creative_gut_grimm,references,creative,86.0384395629123,,False,29.702566479279636
+creative_gut_kipling,references,creative,73.6176792857179,,False,60.53831407179969
+creative_gut_ohenry,references,creative,85.99252014260907,,False,67.74352162913905
+creative_gut_oz,references,creative,70.87889504439832,,False,18.631085811895954
+creative_gut_poe,references,creative,58.77120951186244,,False,49.97944251513682
+creative_gut_sherlock,references,creative,49.76703224025995,,False,44.648099419025286
+creative_gut_twain,references,creative,53.949056528286036,,False,60.569620389222756
+creative_hp1,references,creative,91.96366649399648,,False,34.32519176877041
+creative_hp2,references,creative,91.81027992813931,,False,41.4412632113378
+creative_hp3,references,creative,82.68442292910275,,False,29.357063396796278
+creative_hp4,references,creative,88.30866597598285,,False,44.80125555603065
+creative_hp5,references,creative,90.858596426644,,False,38.659920807828016
+creative_hp6,references,creative,90.04503119551215,,False,52.25733371473959
+creative_hp7,references,creative,100.0,,False,48.821386431928055
+creative_jokes_for_all_occasions,references,creative,67.13132010304157,,False,45.3436404301109
+creative_modern_doctorow_eastern_standard_tribe,references,creative,81.39296693186553,,False,65.84773706917022
+creative_modern_doctorow_little_brother,references,creative,66.12450103620965,,False,60.28369107240327
+creative_modern_doctorow_magic_kingdom,references,creative,90.13912876746595,,False,66.9515361676253
+creative_modern_stross_accelerando,references,creative,63.75370634177505,,False,83.8511611188082
+creative_play_earnest,references,creative,73.04211675726464,,False,25.754781443423198
+creative_play_hamlet,references,creative,67.89434344912279,,True,-46.11028898711622
+creative_poem_dickinson,references,creative,69.45037284125128,,False,94.11522043444242
+creative_poem_raven,references,creative,61.3445199391093,,True,-79.29029789123828
+creative_poem_whitman,references,creative,70.51235737447774,,False,100.0
+factual_brit1911_coal,references,factual,23.392243982126036,,False,34.31167803530442
+factual_brit1911_glacier,references,factual,20.947137700566927,,False,48.00668856252827
+factual_brit1911_telescope,references,factual,37.899465988950645,,False,34.03908564258555
+factual_gov_nasa_sun,references,factual,17.76604636408978,,False,-3.744602177896745
+factual_gov_nws_lightning,references,factual,9.409694054860552,,False,-11.47028115742524
+factual_gut_beagle,references,factual,33.471660424283826,,False,52.730565553013776
+factual_gut_candle,references,factual,45.813313896030195,,False,49.643749879327444
+factual_gut_gibbon,references,factual,33.33347155335375,,False,26.58585534124182
+factual_gut_origin_species,references,factual,33.75482190417677,,False,15.06169441334874
+factual_gut_outline_science,references,factual,42.73006051968545,,False,59.391688482601964
+factual_gut_relativity,references,factual,28.60413993281508,,False,14.370828080845662
+factual_simplewiki_ancient_egypt,references,factual,24.68941766363224,,False,3.4254767117872618
+factual_simplewiki_earthquake,references,factual,11.59676747402915,,False,20.574618738269404
+factual_simplewiki_roman_empire,references,factual,35.01985226884265,,False,28.281892035832243
+factual_wiki_antibiotic,references,factual,9.778760146814022,,False,-4.7337059711315135
+factual_wiki_black_hole,references,factual,28.04425152657404,,False,1.4837775878677846
+factual_wiki_copper,references,factual,8.554806194972187,,False,-14.439418828405934
+factual_wiki_coral_reef,references,factual,27.78448502174285,,False,-2.837285885956568
+factual_wiki_mitochondrion,references,factual,12.709754440499317,,False,-14.41593654902276
+factual_wiki_photosynthesis,references,factual,9.243969297622726,,False,7.126961409747601
+factual_wiki_plate_tectonics,references,factual,14.35665919597109,,False,-3.1623560344033237
+factual_wiki_vaccine,references,factual,17.175380214476583,,False,-14.584134606177557
+factual_wiki_volcano,references,factual,8.69306306316998,,False,6.456640392524477
+factual_wiki_wordnet,references,factual,32.6669498473171,,False,2.787762781208606
+factual_wikibooks_cardiovascular,references,factual,16.7886152549465,,False,5.62266741409325
+factual_wikibooks_nervous_system,references,factual,25.407510068618134,,False,19.99332989709122
+factual_wikinews_arecibo,references,factual,27.980092603841893,,False,24.938225278408677
+factual_wikinews_prs,references,factual,42.754879631023826,,False,35.6007217633447
+factual_wikinews_stardust,references,factual,44.26079898806307,,False,42.71543695561889
+creative_comic_pepper_carrot_1,new texts,creative,76.94247347586273,,False,76.91300629609896
+creative_comic_pepper_carrot_2,new texts,creative,89.36716532336987,,False,95.11137920051422
+creative_comic_pepper_carrot_3,new texts,creative,63.65920754634971,,False,80.84554311599652
+creative_comic_xkcd_1,new texts,creative,64.42303385634999,,False,58.526705353455284
+creative_comic_xkcd_2,new texts,creative,54.026701710114665,,False,45.01537017698824
+creative_fairy_beauty_beast,new texts,creative,78.63509779340866,,False,35.88423945059131
+creative_fairy_deirdre,new texts,creative,69.7042963824608,,False,45.167942059381
+creative_fairy_jack_beanstalk,new texts,creative,89.66521636380773,,False,24.564700914160365
+creative_fairy_vasilisa,new texts,creative,78.53821630329894,,False,38.041256304331846
+creative_fairy_yamato_take,new texts,creative,73.1365285855656,,False,42.10352378150479
+creative_modern_doctorow_for_the_win,new texts,creative,86.95252450136815,,False,67.08250096582972
+creative_modern_doctorow_homeland,new texts,creative,62.079435527231524,,False,57.91124337586402
+creative_modern_doctorow_makers,new texts,creative,91.41900725964463,,False,58.513296478410766
+creative_modern_doctorow_pirate_cinema,new texts,creative,85.8626257980963,,False,55.67456658879632
+creative_modern_doctorow_someone_comes_to_town,new texts,creative,66.02794487846694,,False,68.28384233310004
+creative_modern_kessel_baum_plan,new texts,creative,69.38288274832105,,False,50.0205574848632
+creative_modern_link_stranger_things,new texts,creative,74.58323422255836,,False,44.67868808130841
+creative_modern_mchugh_mothers,new texts,creative,79.70156862760882,,False,67.87542737393827
+creative_modern_rosenbaum_ant_king,new texts,creative,89.74738719849137,,False,72.49463921724487
+creative_modern_rucker_postsingular,new texts,creative,78.63914216807832,,False,82.9310580225967
+creative_poem_ancient_mariner,new texts,creative,82.34469486959982,,True,-24.285335015957884
+creative_poem_goblin_market,new texts,creative,60.02750854940507,,True,-22.610893384809515
+creative_poem_highwayman,new texts,creative,78.06024567931223,,False,19.519963102099585
+creative_poem_hired_man,new texts,creative,114.84450132929449,,False,73.16746742307612
+creative_poem_prufrock,new texts,creative,60.759807806118346,,True,-73.58885656513523
+creative_poem_reading_gaol,new texts,creative,62.06376130460817,,False,15.83835463746474
+creative_poem_renascence,new texts,creative,79.92485302373385,,False,76.79749083849553
+creative_poem_sam_mcgee,new texts,creative,73.18618808201757,,False,40.389339231741154
+creative_poem_shalott,new texts,creative,51.80194878347695,,True,-71.07472110957542
+creative_poem_st_agnes,new texts,creative,66.68045407550758,,False,12.035055031052728
+factual_description_kyoto,new texts,factual,32.350753508567664,,False,27.098418242144263
+factual_description_machu_picchu,new texts,factual,9.238743102275357,,False,5.625282846944117
+factual_description_petra,new texts,factual,24.521828653863437,,False,29.11240495791517
+factual_description_reykjavik,new texts,factual,31.768884515196742,,False,17.752954580330204
+factual_description_serengeti_national_park,new texts,factual,23.383664377639366,,False,20.689035175077088
+factual_nasa_kepler452b,new texts,factual,-1.0329630087728532,,False,-60.453179280254716
+factual_nasa_mars_methane,new texts,factual,24.660878785426497,,False,-27.64698831987333
+factual_nasa_mars_water,new texts,factual,24.156701828303678,,False,-48.249105856752266
+factual_nasa_moon_water,new texts,factual,22.614818858429764,,False,-33.470612598726476
+factual_nasa_trappist1,new texts,factual,5.471400028078271,,False,-65.81601468751168
+factual_report_alzheimers,new texts,factual,18.96260786861313,,False,-3.878863191385875
+factual_report_atlantic_salmon,new texts,factual,32.76828866548708,,False,23.15677285341311
+factual_report_brain,new texts,factual,12.841796672621044,,False,-16.84993535656247
+factual_report_cancer,new texts,factual,10.976322744489543,,False,-19.312939929378643
+factual_report_flu,new texts,factual,8.441002835204273,,False,-18.216658513819752
+factual_report_green_turtle,new texts,factual,20.702686939120024,,False,9.134647334203812
+factual_report_humpback_whale,new texts,factual,20.17502708933632,,False,9.258799741632316
+factual_report_hydropower,new texts,factual,13.650969816754092,,False,4.5033571335535285
+factual_report_natural_gas,new texts,factual,17.755246612704717,,False,6.84564179273503
+factual_report_sleep,new texts,factual,20.992970415581834,,False,-11.319448947237568
+factual_wiki_amazon_rainforest,new texts,factual,12.509297991724864,,False,5.131256844428421
+factual_wiki_bridge,new texts,factual,14.53931424748545,,False,25.185013310987348
+factual_wiki_diabetes,new texts,factual,13.536390577190602,,False,5.280874763019
+factual_wiki_dna,new texts,factual,-1.0805476645146115,,False,-31.688018574319514
+factual_wiki_elephant,new texts,factual,18.94099062880331,,False,-36.48742642694259
+factual_wiki_french_revolution,new texts,factual,17.644141221047875,,False,8.225133354209937
+factual_wiki_gravity,new texts,factual,14.323670833553422,,False,21.00951235103664
+factual_wiki_penicillin,new texts,factual,13.417396261213867,,False,3.3722490916092767
+factual_wiki_printing_press,new texts,factual,25.3710369673254,,False,37.47353973715749
+factual_wiki_tsunami,new texts,factual,4.172913300879991,,False,-32.77929174418087
+11549_human,dataset,creative,73.79862301559126,human,False,64.56430311534908
+11549_olmo1,dataset,creative,78.46989111624286,olmo1,False,11.865894459881545
+11601_human,dataset,creative,52.941270720813506,human,False,58.83128463432378
+11601_olmo2,dataset,creative,51.996234234120294,olmo2,False,39.76578470872328
+11660_claude,dataset,creative,76.4679505669892,claude,False,52.68930545212323
+11660_gpt5,dataset,creative,75.01824620995092,gpt5,False,78.6895738568917
+11660_human,dataset,creative,74.93393080554605,human,False,59.246476378882775
+11660_olmo2,dataset,creative,69.40686111368254,olmo2,False,29.553218748005417
+11680_claude,dataset,creative,75.86331451149627,claude,False,62.831070650816486
+11680_gpt5,dataset,creative,59.794574831910204,gpt5,False,95.10343732919858
+11680_human,dataset,creative,92.08844955652953,human,False,73.29380724251865
+11680_olmo2,dataset,creative,40.187160169523835,olmo2,False,35.82947902029185
+12011_human,dataset,creative,56.153641140934035,human,False,49.29391299508723
+12011_olmo2,dataset,creative,51.427307263837534,olmo2,False,42.8164372559799
+12042_human,dataset,creative,54.16137671953133,human,False,71.8500792622762
+12042_olmo2,dataset,creative,59.43706352464622,olmo2,False,34.677271140596346
+12432_human,dataset,creative,81.52026176886172,human,False,68.56332095728843
+12432_olmo2,dataset,creative,63.94076978915969,olmo2,False,45.447172519961754
+12838_claude,dataset,creative,69.83135163117451,claude,False,60.85931092576642
+12838_gpt5,dataset,creative,91.27334834100566,gpt5,False,86.25312922855821
+12838_human,dataset,creative,76.19976369326808,human,False,73.94906585445743
+12838_olmo2,dataset,creative,59.34398654563281,olmo2,False,33.27117284824788
+1305_human,dataset,creative,86.3209499576358,human,False,65.36783296689488
+1305_olmo2,dataset,creative,53.88370496059511,olmo2,False,36.22270225528044
+13061_human,dataset,creative,80.3436206423348,human,False,65.13291049929563
+13061_olmo2,dataset,creative,59.871065405159044,olmo2,False,57.700118116096604
+13191_human,dataset,creative,92.66714752577235,human,False,68.53096850310882
+13191_olmo1,dataset,creative,61.75414987189701,olmo1,False,31.269332053041772
+13263_human,dataset,creative,74.07011803539314,human,False,63.881025692119486
+13263_olmo2,dataset,creative,47.24002827656133,olmo2,False,37.58547752786833
+13316_human,dataset,creative,64.82004245817235,human,False,67.08158704570097
+13316_olmo2,dataset,creative,53.122448355526735,olmo2,False,43.35387384643719
+13365_human,dataset,creative,79.51537028110761,human,False,56.095490582908575
+13365_olmo1,dataset,creative,67.65399528382315,olmo1,False,40.2318425031186
+14062_claude,dataset,creative,67.30216097362609,claude,False,67.0959959293772
+14062_gpt5,dataset,creative,87.27961692489964,gpt5,False,100.05032013259816
+14062_human,dataset,creative,67.23141900999983,human,False,87.77707662451851
+14062_olmo2,dataset,creative,68.7083014290925,olmo2,False,47.110448907195234
+14248_human,dataset,creative,82.91783964788826,human,False,67.22169922448953
+14248_olmo1,dataset,creative,61.05140019839401,olmo1,False,41.53922092351867
+14319_human,dataset,creative,85.6449033377477,human,False,82.06731360533361
+14319_olmo2,dataset,creative,69.0372541946507,olmo2,False,43.34692095276464
+14415_human,dataset,creative,23.13958853625544,human,False,23.82045399419393
+14415_olmo2,dataset,creative,58.03870014359808,olmo2,False,52.29788286749547
+14520_human,dataset,creative,79.36327373779832,human,False,58.41094287002254
+14520_olmo1,dataset,creative,75.27068247085133,olmo1,False,51.40778100582008
+14691_human,dataset,creative,97.26718407036608,human,False,73.26946365548591
+14691_olmo2,dataset,creative,81.22236060461813,olmo2,False,46.66950156083533
+15031_human,dataset,creative,82.4228208152098,human,False,66.83933301609507
+15031_olmo1,dataset,creative,59.63352462837869,olmo1,False,23.936868107831206
+15096_human,dataset,creative,98.63851703492342,human,False,51.1928920755744
+15096_olmo1,dataset,creative,66.89504566587522,olmo1,False,61.33425789015868
+15318_human,dataset,creative,74.69589652513766,human,False,72.65243981619815
+15318_olmo1,dataset,creative,66.83397027645623,olmo1,False,58.30018279135926
+15349_human,dataset,creative,76.15255251291755,human,False,54.65689083767319
+15349_olmo2,dataset,creative,61.29704729161671,olmo2,False,48.04123299460607
+15377_human,dataset,creative,96.81332746771506,human,False,42.711216451060274
+15377_olmo2,dataset,creative,68.76991546804136,olmo2,False,52.579704744204435
+15471_human,dataset,creative,131.298172845595,human,False,43.3944253869915
+15471_olmo1,dataset,creative,79.66219924521789,olmo1,False,52.051091199497456
+16204_human,dataset,creative,74.7628405103514,human,False,54.53143005824448
+16204_olmo1,dataset,creative,66.88166534565178,olmo1,False,51.92946131078724
+16316_human,dataset,creative,93.58935682857667,human,False,83.96429876870928
+16316_olmo1,dataset,creative,65.36201707136627,olmo1,False,24.129422586973806
+16425_human,dataset,creative,78.34298391811721,human,False,62.36698678767992
+16425_olmo1,dataset,creative,62.62931449724411,olmo1,False,60.826377482775236
+16641_human,dataset,creative,63.01098751064168,human,False,68.56750711482104
+16641_olmo1,dataset,creative,53.19985932849625,olmo1,False,60.20763109572637
+16704_human,dataset,creative,77.1834786522011,human,False,54.453252508449
+16704_olmo1,dataset,creative,51.048231578640454,olmo1,False,51.82473045058968
+16897_human,dataset,creative,54.45749137357811,human,False,67.45624596052136
+16897_olmo1,dataset,creative,51.042835846572295,olmo1,False,52.670056384463194
+17142_human,dataset,creative,63.07353043288254,human,False,58.96766767825873
+17142_olmo1,dataset,creative,57.88933955228449,olmo1,False,39.03400584520173
+17303_human,dataset,creative,94.25162244147157,human,False,83.75996890930253
+17303_olmo1,dataset,creative,56.917426893199,olmo1,False,46.94407735105699
+17338_human,dataset,creative,76.38165882270637,human,False,59.59480661121232
+17338_olmo1,dataset,creative,64.14299352048238,olmo1,False,56.50289463457467
+17745_human,dataset,creative,80.69432616886601,human,False,79.7709146830527
+17745_olmo1,dataset,creative,44.45951640463918,olmo1,False,36.055504378888614
+17757_human,dataset,creative,72.11001551738104,human,False,63.264651407329005
+17757_olmo1,dataset,creative,49.73134140746815,olmo1,False,17.003498314048684
+17809_human,dataset,creative,70.70176534265444,human,False,73.78902379420511
+17809_olmo1,dataset,creative,66.15960897762584,olmo1,False,34.8066371523178
+18037_human,dataset,creative,78.20595866199604,human,False,57.39779922224956
+18037_olmo1,dataset,creative,58.315769000857244,olmo1,False,39.234619031270284
+18090_human,dataset,creative,70.86174836729599,human,False,102.52687304755092
+18090_olmo1,dataset,creative,45.94572411467099,olmo1,False,64.9927722830357
+18137_human,dataset,creative,70.26758215540713,human,False,66.94265387160556
+18137_olmo1,dataset,creative,59.08121634197765,olmo1,False,36.9481106329365
+2421_human,dataset,creative,73.01216329054711,human,False,41.716431416930206
+2421_olmo2,dataset,creative,54.7247285241225,olmo2,False,35.566060826546476
+3388_human,dataset,creative,50.152457717246335,human,False,62.20178770918123
+3388_olmo2,dataset,creative,45.93379595633293,olmo2,False,39.15339048164576
+3507_human,dataset,creative,67.50367126037516,human,False,68.29702514825206
+3507_olmo2,dataset,creative,57.38488380664443,olmo2,False,53.73064218342861
+3619_human,dataset,creative,76.58043997439927,human,False,65.78147319488951
+3619_olmo2,dataset,creative,63.34207580723901,olmo2,False,67.99125047984117
+4440_human,dataset,creative,90.9090179423473,human,False,85.9034416549384
+4440_olmo2,dataset,creative,58.96399426243188,olmo2,False,43.35680395921193
+4796_human,dataset,creative,60.81088475576548,human,False,57.15470803418315
+4796_olmo1,dataset,creative,62.59920667413174,olmo1,False,40.38322633534746
+706_claude,dataset,creative,69.13674708975316,claude,False,42.03664128154291
+706_gpt5,dataset,creative,74.87314035584271,gpt5,False,89.31260061910743
+706_human,dataset,creative,57.10685875072293,human,False,74.39836999778329
+706_olmo2,dataset,creative,56.32909497301169,olmo2,False,45.78310235273842
+7644_human,dataset,creative,67.19988496942284,human,False,56.97119710819341
+7644_olmo2,dataset,creative,50.31028274484667,olmo2,False,39.974373744861694
+8444_human,dataset,creative,72.74823407390103,human,False,71.23694766592604
+8444_olmo2,dataset,creative,80.42110973630965,olmo2,False,42.217220360204806
