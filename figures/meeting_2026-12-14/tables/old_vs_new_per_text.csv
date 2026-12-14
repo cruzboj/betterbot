@@ -1,0 +1,112 @@
+text,group,kind,new,old top 1,old top 2,old top 3
+creative_gut_aesop,references,creative,76.4,52.4,48.9,68.6
+creative_gut_andersen,references,creative,72.8,53.1,59.2,62.3
+creative_gut_austen,references,creative,74.9,71.8,64.7,82.9
+creative_gut_chekhov,references,creative,91.0,58.9,59.7,74.3
+creative_gut_grimm,references,creative,86.0,56.8,55.0,74.0
+creative_gut_kipling,references,creative,73.6,60.1,65.2,63.3
+creative_gut_ohenry,references,creative,86.0,59.6,77.6,77.1
+creative_gut_oz,references,creative,70.9,73.4,37.4,63.6
+creative_gut_poe,references,creative,58.8,65.1,67.7,69.0
+creative_gut_sherlock,references,creative,49.8,53.5,73.3,53.7
+creative_gut_twain,references,creative,53.9,42.5,62.2,46.9
+creative_hp1,references,creative,92.0,52.9,74.7,48.6
+creative_hp2,references,creative,91.8,50.2,70.0,59.8
+creative_hp3,references,creative,82.7,67.4,57.8,72.8
+creative_hp4,references,creative,88.3,71.0,50.5,88.5
+creative_hp5,references,creative,90.9,91.8,35.7,88.5
+creative_hp6,references,creative,90.0,70.7,74.4,71.9
+creative_hp7,references,creative,100.0,79.6,63.8,82.5
+creative_jokes_for_all_occasions,references,creative,67.1,50.4,59.5,64.9
+creative_modern_doctorow_eastern_standard_tribe,references,creative,81.4,76.7,64.1,83.1
+creative_modern_doctorow_little_brother,references,creative,66.1,35.0,58.1,65.8
+creative_modern_doctorow_magic_kingdom,references,creative,90.1,68.6,73.4,70.8
+creative_modern_stross_accelerando,references,creative,63.8,60.1,61.2,72.8
+creative_play_earnest,references,creative,73.0,71.4,60.2,75.2
+creative_poem_dickinson,references,creative,69.5,66.7,77.9,73.0
+creative_poem_whitman,references,creative,70.5,56.9,52.1,75.3
+factual_brit1911_coal,references,factual,23.4,33.9,41.8,22.7
+factual_brit1911_glacier,references,factual,20.9,38.4,43.4,31.1
+factual_brit1911_telescope,references,factual,37.9,55.2,43.0,62.7
+factual_gov_nasa_sun,references,factual,17.8,45.9,28.0,31.5
+factual_gov_nws_lightning,references,factual,9.4,26.9,29.3,13.6
+factual_gut_beagle,references,factual,33.5,46.5,44.1,44.0
+factual_gut_candle,references,factual,45.8,36.3,51.0,61.8
+factual_gut_gibbon,references,factual,33.3,73.4,39.0,70.1
+factual_gut_origin_species,references,factual,33.8,39.0,30.6,34.3
+factual_gut_outline_science,references,factual,42.7,45.7,39.0,46.4
+factual_gut_relativity,references,factual,28.6,25.7,23.1,15.9
+factual_simplewiki_ancient_egypt,references,factual,24.7,40.8,43.3,44.6
+factual_simplewiki_earthquake,references,factual,11.6,33.3,57.0,17.4
+factual_simplewiki_roman_empire,references,factual,35.0,64.4,44.3,64.5
+factual_wiki_antibiotic,references,factual,9.8,34.3,42.8,14.6
+factual_wiki_black_hole,references,factual,28.0,49.7,24.0,0.0
+factual_wiki_copper,references,factual,8.6,28.3,18.3,4.3
+factual_wiki_coral_reef,references,factual,27.8,31.2,24.5,11.9
+factual_wiki_mitochondrion,references,factual,12.7,29.4,19.5,1.0
+factual_wiki_photosynthesis,references,factual,9.2,27.2,23.9,14.3
+factual_wiki_plate_tectonics,references,factual,14.4,24.2,3.2,0.4
+factual_wiki_vaccine,references,factual,17.2,27.4,40.6,16.5
+factual_wiki_volcano,references,factual,8.7,33.9,22.3,7.0
+factual_wiki_wordnet,references,factual,32.7,31.9,23.9,4.6
+factual_wikibooks_cardiovascular,references,factual,16.8,27.8,34.5,13.3
+factual_wikibooks_nervous_system,references,factual,25.4,32.5,0.0,3.8
+factual_wikinews_arecibo,references,factual,28.0,35.0,39.1,42.7
+factual_wikinews_prs,references,factual,42.8,36.4,44.8,23.3
+factual_wikinews_stardust,references,factual,44.3,42.4,49.7,35.5
+creative_comic_pepper_carrot_1,new texts,creative,76.9,63.4,48.3,62.9
+creative_comic_pepper_carrot_2,new texts,creative,89.4,66.3,71.5,66.2
+creative_comic_pepper_carrot_3,new texts,creative,63.7,58.3,58.6,60.2
+creative_comic_xkcd_1,new texts,creative,64.4,33.1,68.2,36.8
+creative_comic_xkcd_2,new texts,creative,54.0,35.5,59.2,27.2
+creative_fairy_beauty_beast,new texts,creative,78.6,61.0,65.3,68.2
+creative_fairy_deirdre,new texts,creative,69.7,92.0,56.2,91.6
+creative_fairy_jack_beanstalk,new texts,creative,89.7,54.5,53.5,50.1
+creative_fairy_vasilisa,new texts,creative,78.5,51.3,63.6,57.1
+creative_fairy_yamato_take,new texts,creative,73.1,57.8,46.6,75.8
+creative_modern_doctorow_for_the_win,new texts,creative,87.0,59.3,49.8,79.6
+creative_modern_doctorow_homeland,new texts,creative,62.1,44.7,62.5,54.2
+creative_modern_doctorow_makers,new texts,creative,91.4,51.5,56.6,65.3
+creative_modern_doctorow_pirate_cinema,new texts,creative,85.9,66.0,70.7,71.1
+creative_modern_doctorow_someone_comes_to_town,new texts,creative,66.0,44.0,57.5,56.4
+creative_modern_kessel_baum_plan,new texts,creative,69.4,45.5,48.5,73.6
+creative_modern_link_stranger_things,new texts,creative,74.6,34.8,59.2,60.7
+creative_modern_mchugh_mothers,new texts,creative,79.7,44.2,57.8,71.4
+creative_modern_rosenbaum_ant_king,new texts,creative,89.7,49.1,74.1,71.5
+creative_modern_rucker_postsingular,new texts,creative,78.6,73.6,80.7,87.2
+creative_poem_highwayman,new texts,creative,78.1,28.9,35.9,9.1
+creative_poem_hired_man,new texts,creative,114.8,77.9,74.5,86.6
+creative_poem_reading_gaol,new texts,creative,62.1,41.2,56.0,47.0
+creative_poem_renascence,new texts,creative,79.9,49.2,76.4,57.0
+creative_poem_sam_mcgee,new texts,creative,73.2,47.0,80.0,60.8
+creative_poem_st_agnes,new texts,creative,66.7,23.8,28.7,10.6
+factual_description_kyoto,new texts,factual,32.4,31.0,46.7,38.1
+factual_description_machu_picchu,new texts,factual,9.2,63.3,37.5,74.7
+factual_description_petra,new texts,factual,24.5,49.9,51.2,54.1
+factual_description_reykjavik,new texts,factual,31.8,43.8,48.7,28.4
+factual_description_serengeti_national_park,new texts,factual,23.4,42.8,42.4,52.5
+factual_nasa_kepler452b,new texts,factual,-1.0,62.6,53.5,42.6
+factual_nasa_mars_methane,new texts,factual,24.7,37.5,37.1,7.8
+factual_nasa_mars_water,new texts,factual,24.2,23.0,30.2,-5.2
+factual_nasa_moon_water,new texts,factual,22.6,50.6,34.3,27.1
+factual_nasa_trappist1,new texts,factual,5.5,103.5,27.8,66.6
+factual_report_alzheimers,new texts,factual,19.0,29.4,24.5,26.0
+factual_report_atlantic_salmon,new texts,factual,32.8,32.5,52.6,20.0
+factual_report_brain,new texts,factual,12.8,26.8,28.1,11.9
+factual_report_cancer,new texts,factual,11.0,28.1,33.5,9.9
+factual_report_flu,new texts,factual,8.4,31.7,42.2,32.3
+factual_report_green_turtle,new texts,factual,20.7,39.9,48.7,20.5
+factual_report_humpback_whale,new texts,factual,20.2,29.8,39.4,19.1
+factual_report_hydropower,new texts,factual,13.7,34.3,30.5,27.9
+factual_report_natural_gas,new texts,factual,17.8,27.9,24.9,11.6
+factual_report_sleep,new texts,factual,21.0,21.3,35.0,13.2
+factual_wiki_amazon_rainforest,new texts,factual,12.5,65.8,48.5,55.4
+factual_wiki_bridge,new texts,factual,14.5,36.7,37.8,22.3
+factual_wiki_diabetes,new texts,factual,13.5,33.4,32.9,17.5
+factual_wiki_dna,new texts,factual,-1.1,20.0,11.7,4.5
+factual_wiki_elephant,new texts,factual,18.9,23.0,19.1,5.6
+factual_wiki_french_revolution,new texts,factual,17.6,53.8,26.4,57.9
+factual_wiki_gravity,new texts,factual,14.3,36.6,29.0,4.4
+factual_wiki_penicillin,new texts,factual,13.4,31.8,33.9,23.8
+factual_wiki_printing_press,new texts,factual,25.4,38.9,38.0,23.7
+factual_wiki_tsunami,new texts,factual,4.2,36.9,33.5,-1.8

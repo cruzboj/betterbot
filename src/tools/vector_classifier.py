@@ -40,6 +40,13 @@ def label_of(probability):
     return "creative" if probability >= 0.5 else "factual"
 
 
+def log_odds(probabilities):
+    """log(P / (1 - P)): how far a text is from where the label flips (0 = the flip, above = creative). It is the
+    classifier's weighted sum itself; P squeezes it near 0 and 1, so equal steps in P are not equal distances."""
+    probabilities = np.asarray(probabilities, dtype=float)
+    return np.log(probabilities / (1 - probabilities))
+
+
 def _loo_probabilities(vectors, kinds, C, scaler):
     """P(creative) of each row from a model trained on the other rows."""
     probabilities = []
@@ -97,3 +104,27 @@ def weights(model, columns):
     toward factual; positive: toward creative."""
     coefficients = model.named_steps["logisticregression"].coef_[0]
     return pd.Series(coefficients, index=list(columns)).sort_values()
+
+
+def group_ratio(vectors, in_group, new_vectors):
+    """How close each new text is to one group of texts (e.g. the fairy tales) compared with the other texts.
+    Each column is scaled over `vectors`; a group's centre is the average of its texts. Returns, per new text,
+    distance to the others' centre / (distance to the group's centre + distance to the others' centre):
+    above 0.5 = nearer to the group. in_group: True/False per row of `vectors`."""
+    in_group = np.asarray(in_group, dtype=bool)
+    scaler = StandardScaler().fit(vectors.to_numpy(dtype=float))
+    known = scaler.transform(vectors.to_numpy(dtype=float))
+    new = scaler.transform(new_vectors.to_numpy(dtype=float))
+    to_group = np.linalg.norm(new - known[in_group].mean(axis=0), axis=1)
+    to_others = np.linalg.norm(new - known[~in_group].mean(axis=0), axis=1)
+    return to_others / (to_group + to_others)
+
+
+def group_ratio_leave_one_out(vectors, in_group):
+    """group_ratio of every text of `vectors`, each from centres and a scaling made without it."""
+    in_group = np.asarray(in_group, dtype=bool)
+    ratios = []
+    for left_out in range(len(vectors)):
+        others = [row for row in range(len(vectors)) if row != left_out]
+        ratios.append(group_ratio(vectors.iloc[others], in_group[others], vectors.iloc[[left_out]])[0])
+    return np.array(ratios)

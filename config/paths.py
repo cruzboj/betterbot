@@ -37,6 +37,7 @@ AUTOMATIC_TOKENS_DIR = PROB_RUN_AUTOMATIC_DIR / "tokens"
 PROB_RUN_NEW_DIR = PROB_RESULTS_DIR / "run_new"                             # the new texts (notebook 12)
 NEW_WORDS_DIR = PROB_RUN_NEW_DIR / "words"
 NEW_TOKENS_DIR = PROB_RUN_NEW_DIR / "tokens"
+PROB_RUN_DATASET_TOKENS_DIR = PROB_RESULTS_DIR / "run_dataset" / "tokens"    # the 110 passages of data_set (tokens only)
 
 # ---- tables made from those results: data/summary_results/<subject>/ ----
 SUMMARY_RESULTS_DIR = DATA_DIR / "summary_results"
@@ -61,7 +62,7 @@ SCORE_FIGURES_DIR = FIGURES_DIR / "score"                                   # no
 MEDOID_FIGURES_DIR = FIGURES_DIR / "medoid"                                 # notebook 07
 
 # ---- dataset --------
-DATASET_DIR = DATA_DIR / "dataset"                                          # the dataset of all texts, with metadata .csv
+DATASET_DIR = DATA_DIR / "data_set"                                         # the dataset of all texts, with metadata .csv
 FRONTIER_DATASET_DIR = DATASET_DIR / "frontier_study"                       # the frontier_study dataset
 MAIN_STUDY_DIR = DATASET_DIR / "main_study"                                 # the main_study dataset
-WITH_EXPRS_DIR = DATASET_DIR / "with_expressions"                                   # the with_expressions dataset
+WITH_EXPRS_DIR = DATASET_DIR / "with_exprs"                                   # the with_expressions dataset
