@@ -23,42 +23,17 @@ from collections import Counter
 import nltk
 import pandas as pd
 
-GENRE_CUES = ["quote_rate", "past_share", "present_share", "first_person", "third_person", "scholarly"]
-FIRST_PERSON = {"i", "me", "my", "mine", "we", "us", "our", "ours"}
-THIRD_PERSON = {"he", "she", "him", "her", "his", "hers"}
-QUOTES = ("\u201c", "\u201d", '"')
-PENN_TAGS = ["CC", "CD", "DT", "EX", "IN", "JJ", "JJR", "JJS", "MD", "NN", "NNS", "NNP", "NNPS", "PDT", "POS", "PRP",
-             "PRP$", "RB", "RBR", "RBS", "RP", "TO", "UH", "VB", "VBD", "VBG", "VBN", "VBP", "VBZ", "WDT", "WP", "WRB"]
+# GENRE_CUES = ["quote_rate", "past_share", "present_share", "first_person", "third_person", "scholarly"]
+# FIRST_PERSON = {"i", "me", "my", "mine", "we", "us", "our", "ours"}
+# THIRD_PERSON = {"he", "she", "him", "her", "his", "hers"}
+# QUOTES = ("\u201c", "\u201d", '"')
+# PENN_TAGS = ["CC", "CD", "DT", "EX", "IN", "JJ", "JJR", "JJS", "MD", "NN", "NNS", "NNP", "NNPS", "PDT", "POS", "PRP",
+#              "PRP$", "RB", "RBR", "RBS", "RP", "TO", "UH", "VB", "VBD", "VBG", "VBN", "VBP", "VBZ", "WDT", "WP", "WRB"]
 
 
 def text_of(token_table):
     """The text of a token table: its tokens joined in order."""
     return "".join(token_table["token"].fillna("").astype(str))
-
-
-def genre_cues(text):
-    """The genre cues of one text, as a dict (see GENRE_CUES)."""
-    words = nltk.word_tokenize(text)
-    tags = [tag for _, tag in nltk.pos_tag(words)]
-    letters_only = [word.lower() for word in words if word.isalpha()]
-    word_count = max(len(letters_only), 1)
-    verbs = [tag for tag in tags if tag.startswith("VB")]
-    verb_count = max(len(verbs), 1)
-    pieces = text.split()
-    return {
-        "quote_rate": sum(text.count(quote) for quote in QUOTES) / word_count,
-        "past_share": sum(tag == "VBD" for tag in verbs) / verb_count,
-        "present_share": sum(tag in ("VBZ", "VBP") for tag in verbs) / verb_count,
-        "first_person": sum(word in FIRST_PERSON for word in letters_only) / word_count,
-        "third_person": sum(word in THIRD_PERSON for word in letters_only) / word_count,
-        "scholarly": sum(bool(re.search(r"[\d\[\]()]", piece)) for piece in pieces) / max(len(pieces), 1),
-    }
-
-
-def genre_table(token_tables):
-    """The genre cues of every text: a DataFrame with one row per name and one column per cue."""
-    return pd.DataFrame({name: genre_cues(text_of(table)) for name, table in token_tables.items()}).T[GENRE_CUES]
-
 
 def _words(text):
     """The text's words: word_tokenize pieces made only of letters, lower case."""
@@ -79,16 +54,43 @@ def style_word_table(token_tables, words):
     return pd.DataFrame({name: style_word_shares(text_of(table), words)
                          for name, table in token_tables.items()}).T[words]
 
+#delete
 
-def pos_shares(text, tags=PENN_TAGS):
-    """{tag: its count among the text's tokens / the number of tokens} for each tag of `tags`."""
-    text_tags = [tag for _, tag in nltk.pos_tag(nltk.word_tokenize(text))]
-    counts = Counter(text_tags)
-    total = max(len(text_tags), 1)
-    return {tag: counts[tag] / total for tag in tags}
+# def genre_cues(text):
+#     """The genre cues of one text, as a dict (see GENRE_CUES)."""
+#     words = nltk.word_tokenize(text)
+#     tags = [tag for _, tag in nltk.pos_tag(words)]
+#     letters_only = [word.lower() for word in words if word.isalpha()]
+#     word_count = max(len(letters_only), 1)
+#     verbs = [tag for tag in tags if tag.startswith("VB")]
+#     verb_count = max(len(verbs), 1)
+#     pieces = text.split()
+#     return {
+#         "quote_rate": sum(text.count(quote) for quote in QUOTES) / word_count,
+#         "past_share": sum(tag == "VBD" for tag in verbs) / verb_count,
+#         "present_share": sum(tag in ("VBZ", "VBP") for tag in verbs) / verb_count,
+#         "first_person": sum(word in FIRST_PERSON for word in letters_only) / word_count,
+#         "third_person": sum(word in THIRD_PERSON for word in letters_only) / word_count,
+#         "scholarly": sum(bool(re.search(r"[\d\[\]()]", piece)) for piece in pieces) / max(len(pieces), 1),
+#     }
+
+# #delete
+# def genre_table(token_tables):
+#     """The genre cues of every text: a DataFrame with one row per name and one column per cue."""
+#     return pd.DataFrame({name: genre_cues(text_of(table)) for name, table in token_tables.items()}).T[GENRE_CUES]
 
 
-def pos_share_table(token_tables, tags=PENN_TAGS):
-    """pos_shares of every text: one row per name, one column per tag."""
-    tags = list(tags)
-    return pd.DataFrame({name: pos_shares(text_of(table), tags) for name, table in token_tables.items()}).T[tags]
+
+# #delete
+# def pos_shares(text, tags=PENN_TAGS):
+#     """{tag: its count among the text's tokens / the number of tokens} for each tag of `tags`."""
+#     text_tags = [tag for _, tag in nltk.pos_tag(nltk.word_tokenize(text))]
+#     counts = Counter(text_tags)
+#     total = max(len(text_tags), 1)
+#     return {tag: counts[tag] / total for tag in tags}
+
+# #delete
+# def pos_share_table(token_tables, tags=PENN_TAGS):
+#     """pos_shares of every text: one row per name, one column per tag."""
+#     tags = list(tags)
+#     return pd.DataFrame({name: pos_shares(text_of(table), tags) for name, table in token_tables.items()}).T[tags]

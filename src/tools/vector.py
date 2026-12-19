@@ -122,13 +122,17 @@ def summary_vectors(tables, metrics=TOKEN_METRICS, summaries=("mean", "lag1"), f
 
 
 def verb_share(word_table):
-    """The share of a text's measured words (the word table's rows) that are verbs: stories narrate actions, so
-    creative texts tend to have more verbs among their nouns and verbs."""
+    """
+    The share of a text's measured words (the word table's rows) that are verbs: stories narrate actions, so
+    creative texts tend to have more verbs among their nouns and verbs.
+    """
     return float((word_table["pos"] == "v").mean())
 
 
 def verb_shares(word_tables):
-    """verb_share of every text: a Series indexed by name."""
+    """
+    takes word tables, looks at the column "pos" , counts how many "V" there are and return new column with mean of "V" for each word table
+    """
     return pd.Series({name: verb_share(table) for name, table in word_tables.items()}, name="verb_share")
 
 

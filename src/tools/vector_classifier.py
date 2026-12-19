@@ -22,11 +22,15 @@ from sklearn.preprocessing import RobustScaler, StandardScaler
 
 SCALERS = {"standard": StandardScaler, "robust": RobustScaler}
 
+# data: 1, 2, 3, 4, 100
+# (StandardScaler): average = 22      ← pulled up by the 100
+# (RobustScaler): middle  = 3       ← the 100 makes no difference
+# StandardScaler()     # (value − average) ÷ spread
 
 def train(vectors, kinds, C=1.0, scaler="standard"):
     """Fit the scaling and the logistic regression on these vectors (a DataFrame) and their kinds."""
-    is_creative = (np.asarray(kinds) == "creative").astype(int)
-    model = make_pipeline(SCALERS[scaler](), LogisticRegression(C=C, max_iter=20_000))
+    is_creative = (np.asarray(kinds) == "creative").astype(int) # 1 or 0
+    model = make_pipeline(SCALERS[scaler](), LogisticRegression(C=C, max_iter=20_000)) #20,000 tries limit 
     model.fit(vectors.to_numpy(dtype=float), is_creative)
     return model
 
@@ -41,7 +45,10 @@ def label_of(probability):
 
 
 def _loo_probabilities(vectors, kinds, C, scaler):
-    """P(creative) of each row from a model trained on the other rows."""
+    """
+        L-O-O: leave-one-out
+        P(creative) of each row from a model trained on the other rows.
+    """
     probabilities = []
     for left_out in range(len(vectors)):
         others = [row for row in range(len(vectors)) if row != left_out]
