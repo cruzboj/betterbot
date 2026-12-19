@@ -27,6 +27,7 @@ Settings (model, guesses per word, DTW window 10%, the top 3 pairs `TOP_PAIRS`) 
 | `2_most_mislabelled_texts.png` | 2. Which texts the good pairs get wrong | `analysis/figures.py` `plot_mislabelled` |
 | `3_top1/2/3_classifier.png` | 3. The top 3 classifiers | `src/tools/classifier.py` `plot_medoid_distances` (per text: `text_result`) |
 | `4_score_human_texts_top1/2/3.png` | 4. The 0-100 score, first cell | `src/tools/creativity_figures.py` `plot_human_scores` |
+| `4_ratio_human_texts_not_stretched.png` | 4. The 0-100 score, first cell (end): the raw ratio before the stretch, the 3 classifiers on one scale | `src/tools/creativity_figures.py` `plot_human_ratios` |
 | `5_score_hallucinated_top1/2/3.png` | 4. The 0-100 score, second cell (dot = original, arrow = hallucinated version) | `src/tools/creativity_figures.py` `plot_hallucinated_scores` |
 | `6_score_hallucinated_texts_top1/2/3.png` | 4. The 0-100 score, third cell (originals on top, hallucinated versions below, each panel as in slide 4) | `src/tools/creativity_figures.py` `plot_human_scores` |
 
@@ -39,7 +40,7 @@ Settings (model, guesses per word, DTW window 10%, the top 3 pairs `TOP_PAIRS`) 
 | `mislabelled.csv` | each text: how many of the pairs with at least 50/60 got it wrong | 2 |
 | `top3_classifiers_per_text.csv` | each classifier × each text: distances to both medoids, label, right or not, which medoids were used | 3 |
 | `top3_medoids.csv` | each classifier: its signals, factual and creative medoid, typical distances, right / fresh right | 3 |
-| `scores.csv` | each classifier × each text (human, fresh originals, hallucinated versions): ratio and 0-100 score | 4 |
+| `scores.csv` | one row per text (human, fresh originals, hallucinated versions): the 0-100 score and the ratio of each of the top 3 classifiers, side by side (`score top1`..`top3`, `ratio top1`..`top3`) | 4 |
 
 The saved classifiers (`data/summary_results/classifier/top1-3.json`) are written in section 3; section 5 labels a
 new text with all three.

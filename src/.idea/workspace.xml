@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8cfd71dd-6d0f-4047-8134-9b5517d63c8e" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../archive/hallucination_planted_and_temperature/texts_hallucinated/planted/creative_hp3_planted.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../archive/hallucination_planted_and_temperature/texts_hallucinated/planted/creative_hp6_planted.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../config/paths.py" beforeDir="false" afterPath="$PROJECT_DIR$/../config/paths.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_harry_potter.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp1.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp2.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp3.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp4.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp5.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp6.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp7.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/week_2026-12-05/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/week_2026-12-05/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/week_2026-12-05/tables/scores.csv" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/week_2026-12-05/tables/scores.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/week_2026-12-05/tables/top3_medoids.csv" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/week_2026-12-05/tables/top3_medoids.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../note_books/LCA-Yoav/extract_hp.py" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/LCA-Yoav/extract_hp.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../note_books/LCA-Yoav/harrypotter.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../note_books/Qwen7B/07_factual_or_creative.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/Qwen7B/07_factual_or_creative.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_creativity.py" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_creativity.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_creativity_figures.py" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_creativity_figures.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_vector_classifier.py" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_vector_classifier.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/creativity.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/creativity.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/creativity_figures.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/creativity_figures.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/medoid.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/medoid.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/vector_classifier.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/vector_classifier.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3L2pDOUBUvb6nk2aWY1gxhdOzJr" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "vectors",
+    "last_opened_file_path": "C:/Users/yoav7/OneDrive/Documentos/GitHub/betterbot/src"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bc255dd729fb-64d779b69b7a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.29188.66" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8cfd71dd-6d0f-4047-8134-9b5517d63c8e" name="Changes" comment="" />
+      <created>1792661896273</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792661896273</updated>
+    </task>
+    <servers />
+  </component>
+</project>
