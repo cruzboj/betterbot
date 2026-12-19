@@ -8,6 +8,7 @@ DATA_DIR = REPO_ROOT / "data"
 # ---- input texts: data/text_inputs/ (one .txt per text; the name starts with its kind) ----
 TEXT_INPUTS_DIR = DATA_DIR / "text_inputs"
 REAL_TEXTS_DIR = TEXT_INPUTS_DIR / "real"                                   # the human-written texts
+REAL2_TEXTS_DIR = TEXT_INPUTS_DIR / "real2" 
 HALLUCINATED_DIR = TEXT_INPUTS_DIR / "hallucinated"
 BURST_TEXTS_DIR = HALLUCINATED_DIR / "burst"                                # clean + burst texts, bursts.csv
 MANUAL_TEXTS_DIR = HALLUCINATED_DIR / "manual_hallucinations"               # {name}_manual.txt + original/
@@ -19,6 +20,11 @@ PROB_RESULTS_DIR = DATA_DIR / "prob_results"
 PROB_RUN_DIR = PROB_RESULTS_DIR / "run"                                     # the real texts
 PROB_RUN_WORDS_DIR = PROB_RUN_DIR / "words"                                 # one row per measured noun/verb
 PROB_RUN_TOKENS_DIR = PROB_RUN_DIR / "tokens"                               # one row per token
+
+PROB_RUN2_DIR = PROB_RESULTS_DIR / "run2"                                   # the 60 new texts
+PROB_RUN2_WORDS_DIR = PROB_RUN2_DIR / "words"
+PROB_RUN2_TOKENS_DIR = PROB_RUN2_DIR / "tokens"
+
 PROB_RUN_BURST_DIR = PROB_RESULTS_DIR / "run_burst"                         # the burst texts
 BURST_WORDS_DIR = PROB_RUN_BURST_DIR / "words"
 BURST_TOKENS_DIR = PROB_RUN_BURST_DIR / "tokens"
@@ -31,6 +37,7 @@ AUTOMATIC_TOKENS_DIR = PROB_RUN_AUTOMATIC_DIR / "tokens"
 PROB_RUN_NEW_DIR = PROB_RESULTS_DIR / "run_new"                             # the new texts (notebook 12)
 NEW_WORDS_DIR = PROB_RUN_NEW_DIR / "words"
 NEW_TOKENS_DIR = PROB_RUN_NEW_DIR / "tokens"
+PROB_RUN_DATASET_TOKENS_DIR = PROB_RESULTS_DIR / "run_dataset" / "tokens"    # the 110 passages of data_set (tokens only)
 
 # ---- tables made from those results: data/summary_results/<subject>/ ----
 SUMMARY_RESULTS_DIR = DATA_DIR / "summary_results"
@@ -55,7 +62,7 @@ SCORE_FIGURES_DIR = FIGURES_DIR / "score"                                   # no
 MEDOID_FIGURES_DIR = FIGURES_DIR / "medoid"                                 # notebook 07
 
 # ---- dataset --------
-DATASET_DIR = DATA_DIR / "dataset"                                          # the dataset of all texts, with metadata .csv
+DATASET_DIR = DATA_DIR / "data_set"                                         # the dataset of all texts, with metadata .csv
 FRONTIER_DATASET_DIR = DATASET_DIR / "frontier_study"                       # the frontier_study dataset
 MAIN_STUDY_DIR = DATASET_DIR / "main_study"                                 # the main_study dataset
-WITH_EXPRS_DIR = DATASET_DIR / "with_expressions"                                   # the with_expressions dataset
+WITH_EXPRS_DIR = DATASET_DIR / "with_exprs"                                   # the with_expressions dataset

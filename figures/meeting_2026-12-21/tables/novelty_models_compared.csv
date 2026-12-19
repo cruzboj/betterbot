@@ -1,0 +1,9 @@
+model,evaluated on,expressions,Spearman,AUC any,AUC 2+,"AUC any, rated only",exact 0-3,kappa,always 0 exact
+words of the expression only,"70 training stories (5-fold CV, by pair)",3732,0.101,0.589,0.631,0.566,0.793,0.109,0.881
+words of the expression only,30 locked test stories,1617,0.094,0.584,0.624,0.549,0.795,0.104,0.887
+our signals only,"70 training stories (5-fold CV, by pair)",3732,0.187,0.665,0.734,0.613,0.807,0.112,0.881
+our signals only,30 locked test stories,1617,0.165,0.649,0.666,0.629,0.815,0.095,0.887
+"Qwen vector only (layer 14, mean)","70 training stories (5-fold CV, by pair)",3732,0.268,0.736,0.823,0.738,0.834,0.236,0.881
+"Qwen vector only (layer 14, mean)",30 locked test stories,1617,0.282,0.756,0.769,0.71,0.839,0.277,0.887
+Qwen vector + our signals (final),"70 training stories (5-fold CV, by pair)",3732,0.292,0.758,0.842,0.747,0.836,0.262,0.881
+Qwen vector + our signals (final),30 locked test stories,1617,0.294,0.767,0.783,0.735,0.844,0.263,0.887
