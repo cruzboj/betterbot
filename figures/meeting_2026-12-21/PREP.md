@@ -257,7 +257,7 @@ Per-story table: `tables/dataset_joint_spikes.csv`.
 - Each measured word gets its percentile inside its own story, per signal.
 - An expression's value for a signal is its highest word.
 - Novel means at least half the raters said novel: 102 of the 2,719 expressions that have a measured word (3.8%).
-- Scratch script: `find_novel.py`. Every expression and its values: `tables/novel_expressions_found.csv`.
+- Code: `src/note_books/Qwen7B/08_novelty_expressions.ipynb`, section 2. Every expression and its values: `tables/novel_expressions_found.csv`.
 
 **Results**
 
@@ -343,7 +343,12 @@ AUC 0.5 is chance. "Avg precision" is chance at 0.038. "Top-2" is the share of n
 - Split by story pair (a human story and its model continuation): 35 pairs to learn, 15 pairs locked away
   (`tables/test_pairs.csv`, 30 stories, 1,617 expressions).
 
-**Tools** (each with its own tests, 10 passing)
+**Code**: everything runs from `src/note_books/Qwen7B/08_novelty_expressions.ipynb` (LCA run, signal detectors, learner
+comparison, vectors, model, the two AUC graphs). The scripts that made the whole-story scores, joint spikes, raw
+curves, marked stories and expression medoids were dropped (not the current direction); their saved figures and
+tables stay here as results.
+
+**Tools** (each with its own tests, 17 passing; `novelty_data.py` and `novelty_figures.py` hold what the notebook reuses)
 - `src/tools/expressions.py`:
   - `split_expressions`: cuts at punctuation and gives 92% of the dataset's own pieces word for word.
   - `votes_of_pieces`
@@ -414,3 +419,15 @@ Confusion (rows = writers 0-3, columns = predicted 0-3):
 |---|---|
 | tasks 5-6 (dataset, novelty count, comparison) and the GPU word run | tasks 3-4 (single-signal scores, majority vote) on the 58 + 60 texts |
 | task 7 curves for the dataset texts | task 7 curves for one of our own texts |
+
+## Graphs for the meeting, and two checks (2026-12-20)
+
+Notebook `src/note_books/Qwen7B/08_novelty_expressions.ipynb`, section 6 (redraws from the saved CSVs only).
+- `auc_one_measure.png`, `auc_model_inputs.png`: both now use the same target, novel = at least one writer said novel.
+  On that target our GloVe signal and the paper's perplexity tie at 0.60 (n-gram rarity 0.57, creativity index 0.54).
+  Our lead (0.66 against 0.61) holds only for "half the writers or more". Both targets: `tables/auc_one_measure.csv`.
+- `auc_explained.png`: how the 0.77 is counted on the 30 locked stories: 183 novel x 1,434 ordinary = 262,422 pairs,
+  the novel one scored higher in 201,358 (76.7%); the same number as the area under the ROC curve.
+- `pca_size.png`: keeping more of Qwen's vector makes the model worse (CV on the training stories only): 32 directions
+  0.758-0.760, 128 0.752, 512 0.707, the whole vector 0.678-0.693. With 3,700 expressions the extra directions let the
+  model fit noise in the training stories. 32 stays. `tables/novelty_model_cv_pca.csv`.

@@ -1,0 +1,13 @@
+measure,target,AUC,novel,of
+Our best signal: GloVe distance of Qwen's top guess,half the writers or more said novel,0.657,102,2719
+Our best signal: GloVe distance of Qwen's top guess,at least one writer said novel,0.602,458,2719
+Paper: n-gram rarity (infini-gram),half the writers or more said novel,0.613,102,2719
+Paper: perplexity,half the writers or more said novel,0.586,102,2719
+Paper: DCLM counts,half the writers or more said novel,0.58,102,2719
+Paper: creativity index,half the writers or more said novel,0.511,102,2719
+Paper: n-gram rarity (infini-gram),at least one writer said novel,0.575,458,2719
+Paper: perplexity,at least one writer said novel,0.604,458,2719
+Paper: DCLM counts,at least one writer said novel,0.569,458,2719
+Paper: creativity index,at least one writer said novel,0.535,458,2719
+The other writers (how well the writers agree),one writer's yes/no,0.642,577,8422
+Our best signal: GloVe distance of Qwen's top guess,one writer's yes/no,0.607,577,8422

@@ -32,3 +32,24 @@ def test_signals_only_and_vector_only_both_work():
     X, votes = made_up_expressions()
     assert NoveltyScorer(n_vector=0).fit(X[:, 20:], votes).predict(X[:, 20:]).shape == (600,)
     assert NoveltyScorer(n_vector=None, n_components=5).fit(X[:, :20], votes).predict(X[:, :20]).shape == (600,)
+
+
+def test_binomial_rows_and_cut_points():
+    from src.tools.novelty_scorer import binomial_rows, cut_points
+    rows, said, weight = binomial_rows(np.zeros((2, 3)), [1, 3])
+    assert rows.shape == (4, 3) and list(said) == [1, 1, 0, 0] and list(weight) == [1, 3, 2, 0]
+    cuts = cut_points(np.arange(10.0), [0] * 7 + [1, 2, 3])
+    assert np.searchsorted(cuts, np.arange(10.0), side="right").tolist() == [0] * 7 + [1, 2, 3]
+
+
+def test_words_only_learns_a_novel_word():
+    from src.tools.novelty_scorer import words_only_scores
+    train = ["burning ice"] * 20 + ["the day"] * 20
+    score, label = words_only_scores(train, [3] * 20 + [0] * 20, ["burning ice", "the day"])
+    assert score[0] > score[1] and set(label) <= {0, 1, 2, 3}
+
+
+def test_no_pca_keeps_the_whole_vector():
+    X, votes = made_up_expressions()
+    m = NoveltyScorer(n_vector=20, n_components=None).fit(X, votes)
+    assert m.model_[0].transform(X).shape[1] == 22

@@ -1,7 +1,11 @@
 # Working rules for agents in this repo
 
 ## Tools are modular
-- Code lives in `src/tools/`; notebooks only run tools and show results.
+- All code lives in `src/`: reusable functions in `src/tools/`, anything that runs an experiment in a notebook under
+  `src/note_books/` (e.g. `src/note_books/Qwen7B/08_novelty_expressions.ipynb`). No loose scripts elsewhere
+  (`figures/` holds outputs only). Code that is no longer part of the current direction of work is deleted; its saved
+  figures and tables may stay as results. (The older `note_books/` and `archive/` folders predate this rule.)
+- Notebooks only run tools and show results.
 - Every tool stands on its own: it does not import another tool, the notebooks' `analysis/` code or `config/`.
   It takes everything it needs as arguments (tables, arrays, paths, settings) and returns plain results.
 - Tools are not built on top of each other. A notebook combines them: it reads the settings from `config/`,

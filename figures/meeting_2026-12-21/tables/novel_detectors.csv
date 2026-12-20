@@ -1,0 +1,21 @@
+detector,AUC,avg precision,top-2 per story novel
+number of measured words (length only),0.596,0.057,0.082
+surprisal_per_word,0.611,0.058,0.068
+max_prob_per_word,0.546,0.049,0.073
+entropy_per_word,0.569,0.053,0.086
+renyi_per_word,0.463,0.034,0.023
+fisher_rao_per_word,0.463,0.034,0.023
+glove_top1,0.657,0.063,0.077
+emb_top1,0.618,0.05,0.032
+glove_likely_top3_10pct,0.62,0.058,0.073
+lca_likely_top3_5pct,0.539,0.041,0.032
+excess_surprise,0.587,0.055,0.077
+surprisal_per_word & entropy_per_word,0.427,0.034,0.05
+surprisal_per_word & glove_top1,0.652,0.069,0.055
+surprisal_per_word & emb_top1,0.63,0.058,0.073
+surprisal_per_word & glove_likely_top3_10pct,0.636,0.069,0.068
+excess_surprise & entropy_per_word,0.435,0.034,0.032
+excess_surprise & glove_top1,0.641,0.07,0.05
+excess_surprise & emb_top1,0.616,0.052,0.068
+excess_surprise & glove_likely_top3_10pct,0.621,0.061,0.073
+"logistic regression, all signals + length (unseen stories)",0.662,0.06,0.077
