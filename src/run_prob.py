@@ -19,7 +19,7 @@ import torch
 from config.paths import PROB_RUN2_DIR, PROB_RUN_DIR, REAL_TEXTS_DIR ,REAL2_TEXTS_DIR
 from src.tools.wordnet import STOP, candidate_lemma, content_words, lca, name_of
 from src.load_model import load_model #for main , run as a script
-
+from src.tools.split_sentence import _check_special_symbols
 #test1
 # TEXTS_DIR = REAL_TEXTS_DIR      # which texts to run (folders: config/paths.py)
 # OUT_DIR = PROB_RUN_DIR          # where their tokens/ and words/ CSVs go
@@ -306,28 +306,7 @@ ABBREVIATIONS = {"mr", "mrs", "ms", "dr", "prof", "rev", "st", "jr", "sr", "mt",
                  "vs", "fig", "no", "c", "ca", "approx"}
 
 
-def _check_special_symbols(target_symbols: str, next_word: str = "") -> bool:
-    """Does the word `target_symbols` end a sentence? (`next_word` is the word after it.)"""
-    cleaned_word = target_symbols.rstrip('"\')]}')
-    if not cleaned_word:
-        return False
 
-    last_symbol = cleaned_word[-1]
-    if last_symbol in ("!", "?"):
-        return True
-
-    if last_symbol == ".":
-        stem = cleaned_word[:-1]
-        if stem.lower() in ABBREVIATIONS:                       # "Mr." / "Dr." / "c." never end a sentence
-            return False
-        if re.fullmatch(r"(?:[A-Za-z]\.){2,}", cleaned_word):   # "U.S." / "e.g."
-            return False
-        if len(stem) <= 2 and stem.isalpha() and stem[0].isupper():
-            if next_word and next_word[0].isupper():            # an initial: "J. Smith"
-                return False
-        return True
-
-    return False
 
 # for running this file directly (all texts in TEXTS_DIR -> one CSV each in OUT_DIR):
 if __name__ == "__main__":          # only when run with: python -m src.run_prob

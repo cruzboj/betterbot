@@ -4,22 +4,6 @@ keep pieces of at least `min_words` words (2 gives 92% of the dataset's own piec
 """
 import re
 
-CUT = r"[.,;:!?\u2014\u2013\"\u201c\u201d()\[\]\u2026\n]+"
-
-
-def split_expressions(text, min_words=2):
-    """[(start, end, expression)] in reading order; the expression is text[start:end] without outer spaces."""
-    pieces = []
-    for m in re.finditer(rf"[^{CUT[1:-2]}]+", text):
-        s, e = m.start(), m.end()
-        while s < e and text[s].isspace():
-            s += 1
-        while e > s and text[e - 1].isspace():
-            e -= 1
-        if len(text[s:e].split()) >= min_words:
-            pieces.append((s, e, text[s:e]))
-    return pieces
-
 
 def votes_of_pieces(text, pieces, rated_votes, highlights, most=3):
     """Novel votes of each piece. A rated piece keeps its rating's votes ({expression: votes}). Any other piece gets one
