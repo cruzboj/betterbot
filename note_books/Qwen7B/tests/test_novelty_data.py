@@ -40,3 +40,12 @@ def test_one_writer_vs_others_pairs_each_judgment_with_the_rest():
     r = pd.DataFrame({"gen_passage_id": ["a"] * 3, "expression": ["x y"] * 3, "annotator_id": [1, 2, 3], "novel": [1, 0, 1]})
     t = nd.one_writer_vs_others(r)
     assert list(t.label) == [1, 0, 1] and list(t.others) == [0.5, 1.0, 0.5]
+
+
+def test_story_bootstrap_auc_brackets_the_auc():
+    rng = np.random.default_rng(1)
+    passage = np.repeat([f"s{i}" for i in range(20)], 10)
+    novel = rng.random(200) < 0.3
+    score = novel + rng.normal(0, 1, 200)
+    r = nd.story_bootstrap_auc(novel, score, passage, resamples=200)
+    assert r["low"] <= r["AUC"] <= r["high"] and 0.5 < r["AUC"] < 1 and r["resamples"] == 200

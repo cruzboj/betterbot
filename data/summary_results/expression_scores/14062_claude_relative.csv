@@ -1,0 +1,65 @@
+﻿expression,annotators votes,lca_top1,lca_top3,lca_top5,lca_likely,glove_top1,glove_top3,glove_top5,glove_likely,emb_top1,emb_top3,emb_top5,emb_likely,lca_likely_5pct,lca_likely_20pct,lca_likely_top3_5pct,lca_likely_top3_10pct,lca_likely_top3_20pct,lca_top1_if_likely_5pct,lca_top1_if_likely_10pct,lca_top1_if_likely_20pct,glove_likely_5pct,glove_likely_20pct,glove_likely_top3_5pct,glove_likely_top3_10pct,glove_likely_top3_20pct,glove_top1_if_likely_5pct,glove_top1_if_likely_10pct,glove_top1_if_likely_20pct,emb_likely_5pct,emb_likely_20pct,emb_likely_top3_5pct,emb_likely_top3_10pct,emb_likely_top3_20pct,emb_top1_if_likely_5pct,emb_top1_if_likely_10pct,emb_top1_if_likely_20pct,surprisal_per_word,max_prob_per_word,entropy_per_word,self_certainty_per_word,renyi_per_word,fisher_rao_per_word,surprisal_per_token,max_prob_per_token,entropy_per_token,self_certainty_per_token,renyi_per_token,fisher_rao_per_token
+Edgar sat in the anteroom,0,2,1,1,4,4,0,2,4,4,3,0,4,0,2,2,3,2,,,,0,4,0,3,4,,,,4,2,3,4,2,,,,4,1,3,4,4,4,2,1,1,4,4,3
+which was not quite a room but a space that existed between intentions,,1,1,1,4,4,1,2,3,4,2,0,3,1,2,3,3,3,,,,1,2,0,3,3,,,,3,4,3,3,3,,,,3,4,2,4,1,0,3,3,3,3,2,1
+The walls were the color of expired milk,1,0,2,2,3,1,1,1,2,3,2,2,3,3,0,2,2,0,2,0,4,0,1,0,2,2,0,0,0,3,3,3,3,3,0,0,2,3,2,4,4,4,4,0,1,3,3,4,3
+He thought about soap,0,3,4,1,4,4,2,0,4,4,3,2,4,2,3,3,3,4,3,3,1,1,1,3,3,3,4,4,4,4,2,3,4,2,4,4,4,4,3,4,4,4,4,4,4,4,4,4,4
+the molecular structure of soap,0,2,1,1,0,4,1,0,2,4,1,0,4,3,4,0,0,4,2,2,,0,4,0,1,4,4,4,,4,2,3,4,2,4,4,,2,4,4,4,4,4,3,2,0,3,4,3
+how it attached to both water and oil,0,2,0,1,4,3,0,0,3,4,4,1,0,1,2,1,2,2,2,0,4,2,2,1,2,3,0,0,0,3,0,2,0,0,0,0,2,0,4,4,4,4,4,1,2,0,4,4,3
+belonging to neither,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,1,4,3,2,3
+a diplomatic compound,,4,1,1,1,4,0,0,2,4,0,4,4,3,4,0,0,3,,,,0,4,0,2,4,,,,3,2,2,4,1,,,,4,3,4,4,4,4,3,4,4,3,4,4
+This seemed important somehow,0,2,1,1,2,3,2,3,3,4,3,3,3,4,4,1,1,4,,,,0,4,0,3,4,,,,3,1,2,3,1,,,,3,3,3,3,3,3,4,4,2,4,4,2
+The invitation had come through Wasserman,0,0,3,3,4,1,0,1,3,0,4,0,4,3,2,2,2,1,2,0,4,0,4,1,4,4,0,0,0,3,2,2,4,1,0,0,2,3,1,4,4,4,4,1,0,0,4,4,3
+who knew someone who owed someone else a significant favor involving municipal bonds and a situation in Cleveland that no one discussed anymore,0,2,3,2,3,4,0,2,3,3,3,1,1,3,2,4,3,2,0,0,4,2,2,2,3,3,1,1,2,3,0,3,1,0,1,2,3,1,3,2,2,1,1,2,2,1,3,0,0
+These chains of obligation formed the actual architecture of the city,2,2,2,1,3,4,0,1,3,4,3,1,4,1,2,3,3,3,,,,0,4,0,2,4,,,,4,2,2,4,1,,,,3,3,4,4,3,3,2,3,3,0,4,2
+more real than the buildings themselves,0,4,1,0,1,4,2,1,3,4,0,3,4,4,4,1,1,4,,,,0,4,0,1,4,,,,3,2,3,4,2,,,,4,4,4,3,3,4,3,4,4,4,3,4
+Tanya Berenger stood in the doorway,0,2,0,2,3,4,0,3,3,4,4,2,4,3,4,2,3,2,3,4,2,0,4,0,2,4,4,4,4,4,2,3,4,2,4,4,4,1,3,4,4,4,4,1,3,1,4,4,3
+She had been famous once for dressing actresses in films about doomed European aristocrats,1,2,0,1,4,3,0,1,2,4,3,1,3,2,3,2,3,2,,,,0,2,0,2,2,,,,4,4,3,3,3,,,,1,2,1,2,4,4,1,2,1,3,2,3
+Now she operated from this fourth-floor space above a store that sold prosthetic limbs,1,1,2,1,4,3,1,3,0,4,3,0,4,2,3,3,3,0,4,0,2,1,1,1,0,2,1,0,0,4,3,2,4,2,0,0,0,2,2,0,1,0,0,2,2,1,2,2,0
+The proximity seemed correct somehow,0,3,1,3,3,4,1,1,3,4,3,3,4,3,4,2,2,4,,,,0,4,0,2,4,,,,3,2,3,4,2,,,,3,1,4,4,4,4,3,2,1,4,4,3
+The mask,,4,2,3,3,4,0,1,3,4,4,2,4,4,4,2,2,4,,,,0,4,0,2,4,,,,3,2,3,4,2,,,,3,1,4,4,4,4,3,0,4,4,4,4
+she said,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,4,3,3,2,3
+not asking,,4,4,1,2,4,2,1,1,4,0,4,4,4,4,3,3,4,,,,1,4,0,0,4,,,,3,2,2,4,1,,,,3,3,3,3,2,3,3,3,3,3,2,3
+He nodded,,4,4,4,4,4,2,0,3,4,0,3,4,2,4,3,3,4,,,,0,4,0,0,4,,,,4,2,3,4,2,,,,4,3,3,3,3,3,3,3,3,3,2,3
+Through the window,,4,0,0,1,4,0,1,3,4,4,1,4,4,4,0,0,4,,,,0,4,0,1,4,,,,4,2,3,4,2,,,,4,3,3,4,4,4,4,4,4,3,4,4
+he could see a water tower on the opposite building,0,1,4,2,4,3,1,1,4,2,2,1,4,2,2,3,4,2,2,0,4,0,3,2,3,3,0,0,0,3,3,1,3,2,0,0,2,2,1,0,3,4,4,2,2,1,4,4,3
+its surface tagged with graffiti that looked like mathematical equations,0,2,2,2,2,3,1,2,3,4,2,1,3,3,2,3,4,2,3,2,0,0,2,0,3,3,4,4,4,3,0,2,4,1,4,4,4,0,4,1,3,4,4,1,0,2,4,4,3
+Everything was mathematics if you looked long enough,0,1,3,0,3,0,0,3,1,0,3,0,4,0,0,2,2,0,2,0,4,4,1,3,1,1,0,0,0,3,4,2,4,3,0,0,2,0,0,0,2,4,4,0,2,0,3,0,1
+Even parties,,4,4,3,3,4,0,2,3,4,2,0,4,4,4,3,3,4,,,,0,4,0,2,4,,,,4,2,3,4,2,,,,3,3,3,3,2,3,3,3,3,3,2,3
+Especially parties,,4,2,1,2,4,3,3,3,4,3,3,4,4,4,2,2,4,,,,0,4,1,4,4,,,,3,2,3,4,2,,,,3,3,4,4,3,3,3,4,4,3,3,4
+You understand the parameters,,0,0,1,1,4,1,4,4,4,4,0,4,4,4,1,1,4,,,,1,3,0,3,4,,,,4,2,3,4,2,,,,4,3,4,4,4,4,1,4,4,4,4,4
+Tanya said,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,4,4,4,4,4
+moving toward him with measuring tape,0,3,3,1,3,4,0,1,3,4,2,0,4,2,3,4,4,4,3,3,1,0,4,0,2,4,4,4,4,4,2,3,4,2,4,4,4,1,4,4,4,4,4,3,4,4,4,4,4
+Black or white,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,4,4,3,3,4
+Those are the only choices,,4,0,0,1,3,3,4,4,4,4,0,4,4,4,0,0,4,,,,1,4,1,4,4,,,,4,2,3,4,2,,,,4,4,4,4,4,4,2,4,4,4,4,4
+Capote insists on binaries,0,3,2,1,4,4,1,1,4,4,2,0,4,2,3,3,3,4,,,,0,4,0,3,4,,,,4,2,3,4,2,,,,3,4,4,4,4,4,1,1,1,4,4,4
+Edgar considered mentioning that nothing was truly binary,,2,3,3,3,3,0,2,4,4,0,1,3,0,2,2,3,3,,,,1,2,0,2,2,,,,4,0,4,2,0,,,,3,1,2,1,4,4,3,1,2,3,0,1
+that even the concept of zero contained multiplicities,,2,3,1,4,3,0,1,3,4,2,0,4,2,3,3,3,3,3,4,3,0,4,1,4,4,4,4,4,4,2,3,4,2,4,4,4,4,4,4,4,4,4,3,3,1,4,4,4
+but he remained silent,,0,4,4,4,3,4,4,0,4,4,3,3,0,2,3,3,3,,,,4,0,4,0,2,,,,3,1,2,4,2,,,,4,3,4,4,4,4,4,4,4,4,4,4
+She smelled of cigarettes and something else,0,2,3,1,4,4,2,3,3,4,0,0,4,2,3,2,3,4,,,,0,4,0,0,4,,,,4,2,3,4,2,,,,4,3,4,4,4,4,2,2,1,3,4,4
+perhaps disappointment metabolized into perfume,1,2,4,3,4,4,1,1,4,4,1,2,4,3,2,3,4,3,,,,0,2,2,3,3,,,,4,2,3,4,2,,,,3,3,4,4,4,4,1,2,1,4,4,4
+I wash my hands seventeen times a day,,0,3,2,4,3,1,3,1,1,4,1,3,2,2,3,3,2,2,0,4,3,1,2,1,1,0,0,0,0,3,0,2,2,0,0,2,0,2,1,0,1,1,0,2,2,1,2,0
+he said suddenly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,4,4,3,3,4
+She paused,,4,4,4,4,4,2,4,3,4,0,0,4,2,4,3,3,4,,,,0,4,0,0,4,,,,4,2,3,4,2,,,,4,3,3,3,3,3,3,3,3,3,2,3
+tape suspended between her fingers like a frozen gesture,0,2,3,4,3,3,2,3,3,0,1,2,4,2,3,3,3,2,2,0,4,0,3,1,3,4,0,0,0,4,2,3,4,2,0,0,2,0,3,4,4,3,3,2,2,0,4,4,2
+Seventeen is prime,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,2,2,3,4,2
+It resists division,0,3,0,0,1,4,0,2,4,4,1,0,4,4,4,1,1,4,,,,0,4,0,2,4,,,,4,2,3,4,2,,,,3,3,4,4,4,4,0,4,4,4,4,4
+She resumed measuring,0,2,4,3,4,3,1,4,4,4,1,0,3,3,3,3,3,3,,,,0,1,1,3,0,,,,3,4,2,3,4,,,,3,3,3,4,4,4,3,3,4,4,4,4
+her movements suggesting she had heard stranger confessions,,1,3,1,4,1,3,1,3,1,3,0,3,3,0,3,3,0,3,4,2,2,3,2,3,3,3,3,3,3,4,4,3,4,4,4,4,4,2,2,4,4,4,3,1,2,4,4,4
+In her business,,4,0,1,1,4,2,0,2,4,0,4,4,3,4,0,0,4,,,,0,4,0,0,4,,,,3,2,3,4,2,,,,4,4,4,4,4,4,3,4,4,4,4,3
+in her reduced circumstances,0,4,1,0,2,4,1,0,3,3,4,2,4,4,4,1,1,4,,,,0,4,0,2,4,,,,4,2,3,4,2,,,,4,1,1,4,4,4,3,1,2,4,4,4
+working for men who hadn't been invited to parties but had acquired invitations through the elaborate bureaucracy of favor and counter-favor,,2,2,1,3,3,1,2,4,4,3,1,4,2,2,4,4,3,4,4,3,0,4,1,4,3,4,4,4,4,2,2,3,2,4,4,4,4,3,4,4,4,3,2,3,1,4,3,2
+she had probably heard everything,0,0,4,4,4,2,2,4,4,1,3,3,3,0,2,2,3,1,2,0,1,1,4,0,3,4,4,4,4,3,1,2,4,1,4,4,4,2,3,4,4,3,2,4,4,4,4,3,2
+The mask will be ready Thursday,0,4,2,3,3,4,0,1,3,4,4,2,4,4,4,2,2,4,,,,0,4,0,2,4,,,,3,2,3,4,2,,,,3,1,4,4,4,4,1,1,2,4,2,1
+she said,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,4,3,3,2,3
+He thought about Capote's ball,0,3,3,1,4,4,2,1,4,4,1,4,4,2,3,2,3,4,3,3,1,0,4,1,3,4,4,4,4,4,2,2,3,1,4,4,4,4,3,3,4,4,4,0,4,3,4,4,4
+all those people pretending to be anonymous while desperately wanting to be recognized,,1,3,1,4,2,2,1,4,3,3,1,3,2,2,3,3,1,1,0,0,1,3,1,4,3,4,4,4,3,0,2,3,0,4,4,4,2,3,3,4,4,4,4,2,1,4,4,4
+The paradox pleased him,0,2,1,3,3,4,1,1,3,4,1,1,4,3,4,2,2,4,,,,0,4,0,2,4,,,,3,2,3,4,2,,,,3,1,3,4,4,4,3,0,4,4,4,4
+It was like soap again,0,4,0,0,1,4,1,3,3,4,0,3,4,4,4,0,0,4,,,,0,4,0,3,4,,,,3,2,3,4,2,,,,3,4,4,4,4,4,4,4,4,4,4,4
+neither one thing nor another,,4,1,1,0,4,3,4,4,4,4,0,4,3,3,1,1,4,3,4,3,1,4,2,4,4,4,4,4,4,2,3,4,2,4,4,4,4,4,3,4,3,4,1,0,1,2,4,4
+suspended between states,,4,0,0,1,4,0,0,2,4,1,2,4,4,4,0,0,4,,,,0,4,0,2,4,,,,4,2,3,4,2,,,,4,4,4,4,4,4,4,0,4,3,3,4
+he repeated,,3,4,2,0,4,2,0,2,4,0,2,4,3,3,3,3,4,,,,0,4,0,0,4,,,,4,2,3,4,2,,,,4,3,3,3,2,3,3,3,3,3,2,3
+already counting the hours,,2,1,1,4,4,0,0,4,4,4,4,4,2,2,2,3,3,2,2,,1,4,0,3,4,4,4,,3,2,3,4,2,4,4,,3,3,3,3,4,4,2,4,4,3,4,4
+which was divisible by twenty-four,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,0,0,3,4,4
+which was not prime,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,4,4,4,4,4
+which disturbed him in ways he would think about later,0,3,1,0,3,2,3,3,3,4,2,2,4,0,2,2,2,1,3,4,3,2,2,2,4,3,4,4,4,4,2,3,4,2,4,4,4,4,4,2,3,4,4,1,1,1,3,4,3
+while washing his hands,,4,1,1,4,3,1,1,3,4,3,0,4,2,3,2,3,4,4,4,3,0,4,0,2,4,4,4,4,4,2,3,4,2,4,4,4,1,4,2,4,4,4,2,4,3,4,4,4

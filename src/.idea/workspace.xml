@@ -5,36 +5,39 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8cfd71dd-6d0f-4047-8134-9b5517d63c8e" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../archive/hallucination_planted_and_temperature/texts_hallucinated/planted/creative_hp3_planted.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../archive/hallucination_planted_and_temperature/texts_hallucinated/planted/creative_hp6_planted.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../config/paths.py" beforeDir="false" afterPath="$PROJECT_DIR$/../config/paths.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_harry_potter.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp1.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp2.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp3.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp4.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp5.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp6.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/creative_hp7.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../figures/week_2026-12-05/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/week_2026-12-05/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../figures/week_2026-12-05/tables/scores.csv" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/week_2026-12-05/tables/scores.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../figures/week_2026-12-05/tables/top3_medoids.csv" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/week_2026-12-05/tables/top3_medoids.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../note_books/LCA-Yoav/extract_hp.py" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/LCA-Yoav/extract_hp.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../note_books/LCA-Yoav/harrypotter.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../note_books/Qwen7B/07_factual_or_creative.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/Qwen7B/07_factual_or_creative.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_creativity.py" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_creativity.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_creativity_figures.py" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_creativity_figures.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_vector_classifier.py" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_vector_classifier.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tools/creativity.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/creativity.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tools/creativity_figures.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/creativity_figures.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tools/medoid.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/medoid.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tools/vector_classifier.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/vector_classifier.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/note_books/Qwen7B/test.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../data/text_inputs/real/factual_gut_gibbon.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../data/text_inputs/real/factual_gut_gibbon.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/PREP.md" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/PREP.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/auc_explained.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/auc_model_inputs.png" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/08_auc_model_inputs.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/auc_one_measure.png" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/07_auc_one_measure.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/curves_entropy.png" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/02_curves_entropy.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/curves_max_prob.png" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/03_curves_max_prob.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/curves_surprisal.png" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/01_curves_surprisal.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/pca_size.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/tables/novel_detectors.csv" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/tables/novel_detectors.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/tables/novel_expressions_found.csv" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/tables/novel_expressions_found.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/word_curves_emb_top1.png" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/05_word_curves_emb_top1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/word_curves_glove_top1.png" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/06_word_curves_glove_top1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../figures/meeting_2026-12-21/word_curves_surprisal_per_word.png" beforeDir="false" afterPath="$PROJECT_DIR$/../figures/meeting_2026-12-21/04_word_curves_surprisal_per_word.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_novelty_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/../note_books/Qwen7B/tests/test_novelty_data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.name" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/note_books/Qwen7B/08_novelty_expressions.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/note_books/Qwen7B/08_novelty_expressions.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/novelty_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/novelty_data.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
@@ -47,15 +50,15 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "vectors",
-    "last_opened_file_path": "C:/Users/yoav7/OneDrive/Documentos/GitHub/betterbot/src"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;learning&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/yoav7/OneDrive/Documentos/GitHub/betterbot/src&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

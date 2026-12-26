@@ -1,21 +1,21 @@
 detector,AUC,avg precision,top-2 per story novel
-number of measured words (length only),0.596,0.057,0.082
-surprisal_per_word,0.611,0.058,0.068
-max_prob_per_word,0.546,0.049,0.073
-entropy_per_word,0.569,0.053,0.086
-renyi_per_word,0.463,0.034,0.023
-fisher_rao_per_word,0.463,0.034,0.023
-glove_top1,0.657,0.063,0.077
-emb_top1,0.618,0.05,0.032
-glove_likely_top3_10pct,0.62,0.058,0.073
-lca_likely_top3_5pct,0.539,0.041,0.032
-excess_surprise,0.587,0.055,0.077
-surprisal_per_word & entropy_per_word,0.427,0.034,0.05
-surprisal_per_word & glove_top1,0.652,0.069,0.055
-surprisal_per_word & emb_top1,0.63,0.058,0.073
-surprisal_per_word & glove_likely_top3_10pct,0.636,0.069,0.068
-excess_surprise & entropy_per_word,0.435,0.034,0.032
-excess_surprise & glove_top1,0.641,0.07,0.05
-excess_surprise & emb_top1,0.616,0.052,0.068
-excess_surprise & glove_likely_top3_10pct,0.621,0.061,0.073
-"logistic regression, all signals + length (unseen stories)",0.662,0.06,0.077
+number of measured words (length only),0.591,0.211,0.309
+surprisal_per_word,0.594,0.228,0.268
+max_prob_per_word,0.56,0.2,0.236
+entropy_per_word,0.566,0.202,0.264
+renyi_per_word,0.472,0.157,0.168
+fisher_rao_per_word,0.472,0.157,0.168
+glove_top1,0.602,0.224,0.295
+emb_top1,0.587,0.205,0.205
+glove_likely_top3_10pct,0.586,0.205,0.214
+lca_likely_top3_5pct,0.558,0.184,0.182
+excess_surprise,0.579,0.216,0.255
+surprisal_per_word & entropy_per_word,0.444,0.155,0.155
+surprisal_per_word & glove_top1,0.615,0.247,0.25
+surprisal_per_word & emb_top1,0.601,0.23,0.282
+surprisal_per_word & glove_likely_top3_10pct,0.604,0.24,0.314
+excess_surprise & entropy_per_word,0.443,0.153,0.132
+excess_surprise & glove_top1,0.608,0.239,0.268
+excess_surprise & emb_top1,0.595,0.223,0.273
+excess_surprise & glove_likely_top3_10pct,0.597,0.229,0.286
+"logistic regression, all signals + length (unseen stories)",0.619,0.231,0.295

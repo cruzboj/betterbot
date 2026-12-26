@@ -137,7 +137,7 @@ Writers = each passage's mean share of novel votes over its expressions.
 
 ## The curves themselves (2026-12-18, token signals, scratch scripts)
 
-`curves_surprisal.png`, `curves_entropy.png`, `curves_max_prob.png`: the raw curve of 2 stories the writers found most
+`01_curves_surprisal.png`, `02_curves_entropy.png`, `03_curves_max_prob.png`: the raw curve of 2 stories the writers found most
 novel (13191_human 36%, 11549_human 32%) and 2 they found least (15031_human and its OLMo twin, 0%); orange = the
 expressions marked novel, darker = more raters.
 
@@ -155,8 +155,8 @@ expressions marked novel, darker = more raters.
 ## Word signals (2026-12-18, after the LCA meter read the 110 stories)
 
 The LCA meter read all 110 stories with the references' settings (Qwen 7B 4-bit, 5 guesses, whole words), about 2 min
-a story: `data/prob_results/run_dataset_lca/words` and `tokens`. Figures `word_curves_surprisal_per_word.png`,
-`word_curves_emb_top1.png`, `word_curves_glove_top1.png` (same 4 stories, one point per measured noun/verb).
+a story: `data/prob_results/run_dataset_lca/words` and `tokens`. Figures `04_word_curves_surprisal_per_word.png`,
+`05_word_curves_emb_top1.png`, `06_word_curves_glove_top1.png` (same 4 stories, one point per measured noun/verb).
 
 **Spikes at novel expressions (within each story, expressions with the same number of measured words):**
 
@@ -423,11 +423,11 @@ Confusion (rows = writers 0-3, columns = predicted 0-3):
 ## Graphs for the meeting, and two checks (2026-12-20)
 
 Notebook `src/note_books/Qwen7B/08_novelty_expressions.ipynb`, section 6 (redraws from the saved CSVs only).
-- `auc_one_measure.png`, `auc_model_inputs.png`: both now use the same target, novel = at least one writer said novel.
+- `07_auc_one_measure.png`, `08_auc_model_inputs.png`: both now use the same target, novel = at least one writer said novel.
   On that target our GloVe signal and the paper's perplexity tie at 0.60 (n-gram rarity 0.57, creativity index 0.54).
   Our lead (0.66 against 0.61) holds only for "half the writers or more". Both targets: `tables/auc_one_measure.csv`.
-- `auc_explained.png`: how the 0.77 is counted on the 30 locked stories: 183 novel x 1,434 ordinary = 262,422 pairs,
+- `09_auc_explained.png`: how the 0.77 is counted on the 30 locked stories: 183 novel x 1,434 ordinary = 262,422 pairs,
   the novel one scored higher in 201,358 (76.7%); the same number as the area under the ROC curve.
-- `pca_size.png`: keeping more of Qwen's vector makes the model worse (CV on the training stories only): 32 directions
+- `10_pca_size.png`: keeping more of Qwen's vector makes the model worse (CV on the training stories only): 32 directions
   0.758-0.760, 128 0.752, 512 0.707, the whole vector 0.678-0.693. With 3,700 expressions the extra directions let the
   model fit noise in the training stories. 32 stays. `tables/novelty_model_cv_pca.csv`.

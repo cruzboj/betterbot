@@ -1,0 +1,65 @@
+﻿expression,annotators votes,lca_top1,lca_top3,lca_top5,lca_likely,glove_top1,glove_top3,glove_top5,glove_likely,emb_top1,emb_top3,emb_top5,emb_likely,lca_likely_5pct,lca_likely_20pct,lca_likely_top3_5pct,lca_likely_top3_10pct,lca_likely_top3_20pct,lca_top1_if_likely_5pct,lca_top1_if_likely_10pct,lca_top1_if_likely_20pct,glove_likely_5pct,glove_likely_20pct,glove_likely_top3_5pct,glove_likely_top3_10pct,glove_likely_top3_20pct,glove_top1_if_likely_5pct,glove_top1_if_likely_10pct,glove_top1_if_likely_20pct,emb_likely_5pct,emb_likely_20pct,emb_likely_top3_5pct,emb_likely_top3_10pct,emb_likely_top3_20pct,emb_top1_if_likely_5pct,emb_top1_if_likely_10pct,emb_top1_if_likely_20pct,surprisal_per_word,max_prob_per_word,entropy_per_word,self_certainty_per_word,renyi_per_word,fisher_rao_per_word,surprisal_per_token,max_prob_per_token,entropy_per_token,self_certainty_per_token,renyi_per_token,fisher_rao_per_token
+Edgar sat in the anteroom,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+which was not quite a room but a space that existed between intentions,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+The walls were the color of expired milk,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+He thought about soap,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+the molecular structure of soap,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,2,2,2,2,2,2,2,,3,2,3,2,2,2,2,,2,2,2,2,2,2,2,2,2,2,2,2
+how it attached to both water and oil,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+belonging to neither,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,2,2,2
+a diplomatic compound,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+This seemed important somehow,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+The invitation had come through Wasserman,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+who knew someone who owed someone else a significant favor involving municipal bonds and a situation in Cleveland that no one discussed anymore,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+These chains of obligation formed the actual architecture of the city,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+more real than the buildings themselves,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+Tanya Berenger stood in the doorway,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+She had been famous once for dressing actresses in films about doomed European aristocrats,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+Now she operated from this fourth-floor space above a store that sold prosthetic limbs,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+The proximity seemed correct somehow,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+The mask,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+she said,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,2,2,2
+not asking,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+He nodded,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+Through the window,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+he could see a water tower on the opposite building,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+its surface tagged with graffiti that looked like mathematical equations,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Everything was mathematics if you looked long enough,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Even parties,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+Especially parties,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+You understand the parameters,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+Tanya said,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,2,2,2
+moving toward him with measuring tape,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Black or white,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,2,2,2
+Those are the only choices,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+Capote insists on binaries,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+Edgar considered mentioning that nothing was truly binary,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+that even the concept of zero contained multiplicities,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+but he remained silent,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+She smelled of cigarettes and something else,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+perhaps disappointment metabolized into perfume,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+I wash my hands seventeen times a day,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+he said suddenly,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,2,2,2
+She paused,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+tape suspended between her fingers like a frozen gesture,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+Seventeen is prime,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,2,2,2
+It resists division,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+She resumed measuring,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+her movements suggesting she had heard stranger confessions,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+In her business,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+in her reduced circumstances,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+working for men who hadn't been invited to parties but had acquired invitations through the elaborate bureaucracy of favor and counter-favor,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+she had probably heard everything,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+The mask will be ready Thursday,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+she said,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,2,2,2
+He thought about Capote's ball,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+all those people pretending to be anonymous while desperately wanting to be recognized,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+The paradox pleased him,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+It was like soap again,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+neither one thing nor another,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+suspended between states,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+he repeated,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,,,2,2,2,2,2,,,,3,2,3,2,2,,,,2,2,2,2,2,2,2,2,2,2,2,2
+already counting the hours,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,,2,2,2,2,2,2,2,,3,2,3,2,2,2,2,,2,2,2,2,2,2,2,2,2,2,2,2
+which was divisible by twenty-four,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,2,2,2
+which was not prime,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,2,2,2
+which disturbed him in ways he would think about later,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+while washing his hands,,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2

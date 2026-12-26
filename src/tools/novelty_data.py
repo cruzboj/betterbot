@@ -89,6 +89,20 @@ def novelty_measures(votes, score, label, rated):
 
 
 
+def story_bootstrap_auc(novel, score, passage, resamples=2000, seed=0):
+    """How sure an AUC is: draw the stories again with replacement (a story's expressions stay together), recompute.
+    -> {"AUC", "low", "high"} with the 95% range, "resamples"."""
+    t = pd.DataFrame({"novel": np.asarray(novel, bool), "score": np.asarray(score, float), "passage": np.asarray(passage)})
+    stories = {p: g for p, g in t.groupby("passage")}
+    names, rng, aucs = list(stories), np.random.default_rng(seed), []
+    for _ in range(resamples):
+        drawn = pd.concat([stories[p] for p in rng.choice(names, len(names))])
+        if 0 < drawn.novel.mean() < 1:
+            aucs.append(roc_auc_score(drawn.novel, drawn.score))
+    low, high = np.percentile(aucs, [2.5, 97.5])
+    return {"AUC": roc_auc_score(t.novel, t.score), "low": low, "high": high, "resamples": len(aucs)}
+
+
 def expression_features(vectors, signals, layers, reading, layer, use_signals):
     """Model input: Qwen's vector at `layer` (reading 0 = mean of the expression's tokens, 1 = last token, None = no
     vector) followed by the signal columns when use_signals. vectors: (expressions, 2, layers, hidden)."""
