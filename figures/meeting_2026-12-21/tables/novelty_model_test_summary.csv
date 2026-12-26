@@ -1,0 +1,11 @@
+measure,30 locked test stories
+Spearman,0.294
+AUC any,0.767
+AUC 2+,0.783
+"AUC any, rated only",0.735
+exact 0-3,0.844
+kappa,0.263
+always 0 exact,0.887
+per story Spearman (mean votes vs mean score),0.216
+one writer's yes/no: other two writers AUC,0.673
+one writer's yes/no: model AUC,0.72

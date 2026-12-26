@@ -1,0 +1,31 @@
+passage,source,writers,ours
+12011_human,human,0.143,0.229
+12011_olmo2,language model,0.094,0.194
+12042_human,human,0.085,0.175
+12042_olmo2,language model,0.049,0.082
+1305_human,human,0.054,0.165
+1305_olmo2,language model,0.086,0.082
+13191_human,human,0.558,0.146
+13191_olmo1,language model,0.113,0.087
+14248_human,human,0.159,0.144
+14248_olmo1,language model,0.115,0.083
+14691_human,human,0.327,0.118
+14691_olmo2,language model,0.0,0.121
+15096_human,human,0.143,0.123
+15096_olmo1,language model,0.051,0.056
+15377_human,human,0.0,0.096
+15377_olmo2,language model,0.073,0.208
+16316_human,human,0.289,0.149
+16316_olmo1,language model,0.019,0.083
+16425_human,human,0.044,0.157
+16425_olmo1,language model,0.236,0.081
+16641_human,human,0.347,0.199
+16641_olmo1,language model,0.048,0.176
+17745_human,human,0.163,0.134
+17745_olmo1,language model,0.194,0.112
+18090_human,human,0.296,0.236
+18090_olmo1,language model,0.2,0.152
+3388_human,human,0.224,0.159
+3388_olmo2,language model,0.0,0.116
+4440_human,human,0.208,0.133
+4440_olmo2,language model,0.07,0.197

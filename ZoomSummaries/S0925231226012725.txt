@@ -1,0 +1,11 @@
+Eran Kaufman, Avivit Levy, Yasmin Adler, Adi Levi, Moran Sinai,
+Near misses analysis (NMA): A new explainable AI approach for model understanding, comparison, debugging and adversarial attack detection,
+Neurocomputing,
+Volume 694,
+2026,
+133875,
+ISSN 0925-2312,
+https://doi.org/10.1016/j.neucom.2026.133875.
+(https://www.sciencedirect.com/science/article/pii/S0925231226012725)
+Abstract: This paper introduces a novel explainable artificial intelligence (XAI) approach based on near-misses analysis (NMA). This approach uses the network’s closely related predictions to reveal a hierarchy of logical concepts inferred from the latent decision-making process of a neural network (NN) without delving into its explicit structure. Several NMA usage possibilities are reported in this paper. First, it serves to create an explanation in the form of a gradually expanding explicitly linked concepts which coupled with a proper dictionary can provide a scoring method to differentiate which of any given models is better at providing human-like conceptual explanations. In addition, NMA can be used to pinpoint how to improve models according to their explanatory outcomes. Finally, it enables to detect adversarial attacks. The proposed XAI approach is examined on different network architectures that vary in size and shape (ResNet, VGG, EfficientNet, MobileNet) and on several datasets that were already organized in a hierarchical concept structure (ImageNet, CIFAR100). Results demonstrate that NMA can reflect NNs’ latent concepts generation process. Moreover, using the devised scoring method, it is reported that efficient architectures, which achieve a similar accuracy level with less neurons, may still pay the price of explainability and robustness.
+Keywords: Explainability; XAI; Adversarial attacks; Deep learning; Model debugging

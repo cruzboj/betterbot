@@ -12,3 +12,10 @@ wheels/
 # weights and checkpoints
 *.ckpt
 hf_cache/
+
+# Harry Potter: copyrighted, kept local only
+harrypotter.pdf
+**/creative_hp*.txt
+**/creative_harry_potter*.txt
+data/prob_results/run_hp_parts/
+data/prob_results/run_dataset_vectors/

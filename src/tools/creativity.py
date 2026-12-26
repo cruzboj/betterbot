@@ -5,6 +5,7 @@ Works on any distance table to the human reference texts, e.g. the classifier's 
                     from both; a text far from both medoids also lands near 0.5
     separation      the distance between the two medoids divided by how far a human text usually is from its own
                     kind's medoid (median): how far apart the kinds are, in a unit every signal shares
+    surprisal score how unexpected the words are to the model, on the same 0-100 scale; needs no distance table
 """
 import numpy as np
 
@@ -51,10 +52,21 @@ def write_blind_ranking(texts, folder, key_path, seed=7):
                       "your rank (1 = most factual)": ""}).to_csv(ranking, index=False)
 
 
-def score_100(values, human_values):
+def score_100(values, human_values, flip=0.5):
     """The creativity score on 0-100: 50 = as close to both medoids (where the classifier's label flips), and the
     human text farthest from 50 lands on 0 (if factual-side) or 100 (if creative-side). One straight scale, the same
     on both sides, so a change of 5 points means the same anywhere. New texts beyond the human ones go below 0 or
-    above 100 (not clipped)."""
-    reach = max(abs(h - 0.5) for h in human_values)
-    return [float(50 + 50 * (v - 0.5) / reach) for v in values]
+    above 100 (not clipped).
+    flip: the value where the label flips: 0.5 for the ratio, 0 for vector_classifier.log_odds."""
+    reach = max(abs(h - flip) for h in human_values)
+    return [float(50 + 50 * (v - flip) / reach) for v in values]
+
+
+def surprisal_score(surprisal, creative_surprisal, known_by_heart):
+    """How unexpected each text's words are to the model, on 0-100: 50 = the middle creative text, and the creative
+    text farthest from it lands on 0 or 100 (score_100).
+    surprisal: each text's average surprisal. creative_surprisal: the same for the creative texts that set the scale.
+    known_by_heart: creative texts below this average are left out of the scale, because the model seems to recite
+    them; they still get a score when they are in `surprisal`, but it should not be used."""
+    scale = [value for value in creative_surprisal if value >= known_by_heart]
+    return score_100(surprisal, scale, flip=float(np.median(scale)))

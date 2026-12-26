@@ -1,0 +1,7 @@
+signal,old: right of 10,old: kinds apart,old: wrong,cleaned: right of 10,cleaned: kinds apart,cleaned: wrong
+max_prob_per_word,2,1.04,"gut_fabre_spider, brit1911_coal, wiki_antibiotic, wiki_volcano, poem_raven, poem_whitman, jokes_2, gut_sherlock",3,1.03,"gut_fabre_spider, brit1911_coal, wiki_antibiotic, wiki_volcano, poem_whitman, jokes_2, gut_sherlock"
+glove_top1,7,1.05,"poem_raven, poem_whitman, gut_sherlock",7,1.06,"brit1911_coal, poem_raven, gut_sherlock"
+glove_top5,6,1.05,"wiki_antibiotic, poem_raven, poem_whitman, gut_sherlock",6,1.04,"wiki_antibiotic, poem_raven, poem_whitman, gut_sherlock"
+glove_top3,5,1.04,"gut_fabre_spider, brit1911_coal, poem_raven, poem_whitman, gut_sherlock",5,1.01,"gut_fabre_spider, wiki_antibiotic, poem_raven, poem_whitman, gut_sherlock"
+vector 1: 5 probabilities,4,0.99,"gut_fabre_spider, brit1911_coal, wiki_antibiotic, gov_nasa_sun, poem_raven, poem_whitman",6,1.0,"gut_fabre_spider, brit1911_coal, poem_raven, poem_whitman"
+vector 2: 5 GloVe distances,4,0.99,"gut_fabre_spider, brit1911_coal, wiki_antibiotic, poem_raven, poem_whitman, gut_alice",6,0.99,"gut_fabre_spider, gov_nasa_sun, poem_raven, gut_alice"

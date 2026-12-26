@@ -52,3 +52,10 @@ def test_score_100_puts_the_flip_at_50_and_the_farthest_human_text_at_0_or_100_o
     # linear: the same change in ratio is the same number of points on both sides of 50
     assert score_100([0.48, 0.49, 0.51, 0.52], human) == pytest.approx([25., 37.5, 62.5, 75.])
     assert score_100([0.40], human) == pytest.approx([-75.])  # beyond the human texts: not clipped
+
+
+def test_surprisal_score_puts_the_middle_creative_text_at_50_and_ignores_texts_known_by_heart():
+    from src.tools.creativity import surprisal_score
+    creative = [0.1, 0.9, 1.0, 1.4]                        # 0.1 is known by heart: middle 1.0, farthest 1.4
+    assert surprisal_score(creative, creative, known_by_heart=0.6) == pytest.approx([-62.5, 37.5, 50., 100.])
+    assert surprisal_score([0.6], creative, known_by_heart=0.6) == pytest.approx([0.])     # a text outside the scale
