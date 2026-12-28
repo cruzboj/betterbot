@@ -112,3 +112,39 @@ def plot_setting_sweep(labels, cv_auc, title, xlabel, series=None):
     fig.tight_layout()
     return fig
 
+
+
+SERIES = ("#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647")
+
+
+def plot_scores_through_story(panels, votes, expressions, title, top=4, numbers=None, spread=0):
+    """The expressions' scores in story order, one coloured line per signal, the annotators' votes in black.
+    panels: {panel title: table, one row per expression and one column per signal (at most 8), same columns in each}.
+    A line runs straight over an expression with no score. votes: one per expression, NaN = never rated (no black mark);
+    expressions with a vote get a grey band. top: the highest possible score.
+    numbers: each expression's number in the story, when only some of them are drawn (default 1, 2, 3...).
+    spread: for whole-number scores, the height over which the signals are shifted apart so equal ones don't hide each other."""
+    columns = list(next(iter(panels.values())).columns)
+    assert len(columns) <= len(SERIES), "too many signals for one figure"
+    x, votes = np.arange(1, len(expressions) + 1), np.asarray(votes, dtype=float)
+    fig, axes = plt.subplots(len(panels), 1, figsize=(17, 3.9 * len(panels) + 2.4), sharex=True, squeeze=False, layout="constrained")
+    for ax, (name, table) in zip(axes[:, 0], panels.items()):
+        for spot in x[votes > 0]:
+            ax.axvspan(spot - 0.5, spot + 0.5, color="#e7e7e7", lw=0)
+        for color, column, shift in zip(SERIES, columns, np.linspace(spread / 2, -spread / 2, len(columns))):
+            scored = table[column].notna().to_numpy()
+            ax.plot(x[scored], table[column].to_numpy(dtype=float)[scored] + shift, color=color, lw=1.8, label=column)
+        ax.vlines(x, 0, votes, color=INK, lw=2.5, zorder=4)
+        ax.plot(x, votes, ls="none", marker="D", ms=6, color=INK, mec="white", mew=0.8, zorder=5, clip_on=False,
+                label="annotators' votes")
+        ax.set_ylim(-0.1 - spread / 2, top + 0.1 + spread / 2); ax.set_yticks(range(top + 1)); ax.set_xlim(0.3, len(x) + 0.7)
+        ax.grid(axis="y", color="#e7e7e7", lw=0.7); ax.set_axisbelow(True)
+        ax.set_title(name, loc="left", fontsize=10, color=INK_2)
+        ax.set_ylabel(f"score (0-{top})", fontsize=9, color=INK_2)
+        for side in ("top", "right"):
+            ax.spines[side].set_visible(False)
+    axes[-1, 0].set_xticks(x, [f"{textwrap.shorten(e, 32, placeholder='...')}  {i}" for i, e in zip(x if numbers is None else numbers, expressions)], rotation=90, fontsize=7.5)
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="outside upper left", ncols=len(labels), fontsize=9, frameon=False,
+               title=title, title_fontsize=13, alignment="left")
+    return fig

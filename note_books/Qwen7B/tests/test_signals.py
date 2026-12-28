@@ -49,3 +49,8 @@ def test_load_tables_measures_again_when_the_text_was_read_again(tmp_path, monke
     signals.load_tables(["factual_a"], "model", tmp_path / "words", tmp_path / "tokens")
 
     assert runs == [2, 2]
+
+
+def test_signal_groups_hold_every_signal_once():
+    from src.tools.signals import SIGNALS, signal_groups
+    assert sorted(sum(signal_groups().values(), [])) == sorted(signal.key for signal in SIGNALS)
