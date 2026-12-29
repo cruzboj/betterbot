@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal explorer</title>
+<meta name="claude:search" content="Interactive line chart of novelty scores through one short story. Turn any of 48 language-model signals on or off, up to 8 at a time, see their average, and compare them with the annotators' votes for each expression. White page with coloured lines and black diamonds; a chart explorer or signal comparison tool.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#f0f0f4);--soft:light-dark(#5c5f68,#a5a8b5);--line:light-dark(#dfe1e6,#2c2f40);--band:light-dark(#eceef2,#1f2233);--accent:light-dark(#1d2bd8,#8f9aff);--on:light-dark(#fff,#0d0e18);
+--s0:light-dark(#257de0,#338ced);--s1:light-dark(#f47230,#e76624);--s2:light-dark(#00b894,#00a888);--s3:light-dark(#f2a600,#d28e05);--s4:light-dark(#ee7fac,#e24d8b);--s5:light-dark(#008a17,#0aac23);--s6:light-dark(#6a4ce2,#9887ef);--s7:light-dark(#ec4647,#eb6263)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1400px;margin:auto;padding:24px max(16px,3vw) 48px}
+h1{font:500 clamp(30px,4vw,42px)/1.05 Spectral,Georgia,serif;margin:0 0 6px}
+h2{font-size:16px;margin:0}
+p{margin:0;max-width:75ch;color:var(--soft)}
+button,label.opt{font:500 15px Inter,system-ui,sans-serif;color:var(--ink);min-height:44px;cursor:pointer}
+button{background:none;border:1px solid var(--line);border-radius:6px;padding:0 14px}
+button:hover{border-color:var(--ink)}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--accent);flex:none}
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0 10px;align-items:center}
+.seg{display:flex}.seg button{border-radius:0}.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0;margin-left:-1px}
+label.opt{display:flex;align-items:center;gap:8px}
+.cols{display:grid;grid-template-columns:300px minmax(0,1fr);gap:32px;align-items:start}
+.pick{border-top:1px solid var(--line);padding-top:12px}
+.pick>.bar{margin:0 0 8px;gap:8px}
+#groups{max-height:680px;overflow-y:auto}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:6px 4px 10px 0}
+fieldset>div{display:flex;justify-content:space-between;align-items:center;gap:8px}
+fieldset>div button{border:0;color:var(--accent);padding:0 4px;font-size:14px;flex:none}
+.sig{display:flex;align-items:center;gap:8px;min-height:32px;font-size:14px;cursor:pointer}
+.sig span{flex:1;overflow-wrap:anywhere}.sig b,td b{font-weight:500;font-variant-numeric:tabular-nums;color:var(--soft)}
+.sig:has(:disabled){opacity:.45;cursor:default}
+#plot{position:relative}
+svg{display:block;width:100%;height:440px;touch-action:pan-y}
+svg text{fill:var(--soft);font:13px Inter,system-ui,sans-serif}
+svg path{fill:none;stroke-width:2;stroke-linejoin:round}
+.dim path:not(.hot){opacity:.15}.dim path.hot{stroke-width:3}
+#tip{position:absolute;top:8px;width:236px;max-width:80%;background:var(--bg);border:1px solid var(--ink);border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.4;pointer-events:none}
+#tip strong{display:block;font:500 16px/1.25 Spectral,Georgia,serif;margin-bottom:6px}
+#tip div{display:flex;gap:8px;align-items:center}#tip div span{flex:1;overflow-wrap:anywhere}
+i{display:inline-block;width:16px;height:3px;border-radius:2px;flex:none;vertical-align:middle}
+i.avg{height:0;background:none;border-top:3px dashed var(--ink)}
+i.vote{width:10px;height:10px;margin:0 3px;border-radius:0;background:var(--ink);transform:rotate(45deg)}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;color:var(--soft);margin:4px 0 18px}
+.key span{display:flex;gap:8px;align-items:center}.key i.voted{width:16px;height:14px;background:var(--band);border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 12px 8px 0;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--soft)}td small{display:block;font-size:13px;color:var(--soft)}
+td button{min-height:32px;padding:0 10px;font-size:14px}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+details{margin-top:24px;border-top:1px solid var(--line)}summary{min-height:44px;padding-top:10px;cursor:pointer;font-weight:500}
+#values td:nth-child(2){min-width:220px}#values th{overflow-wrap:anywhere;min-width:70px;vertical-align:bottom}
+#note{font-size:14px;margin-top:12px}
+@media(max-width:899px){.cols{grid-template-columns:minmax(0,1fr)}.pick{order:2}#groups{max-height:none}svg{height:360px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Signal explorer</h1>
+<p>Each line is one signal's score for every expression of <span id="story"></span>, in reading order. 0 leans to the factual medoid, 4 to the creative one.</p>
+<div class="bar">
+  <div class="seg" id="run" role="group" aria-label="Run"></div>
+  <div class="seg" id="scale" role="group" aria-label="Score"><button data-v="relative">Relative score</button><button data-v="plain">Plain score</button></div>
+  <label class="opt"><input type="checkbox" id="rounded">Round scores</label>
+  <label class="opt"><input type="checkbox" id="rated">Rated expressions only</label>
+  <label class="opt"><input type="checkbox" id="average">Average of the selected</label>
+</div>
+<div class="cols">
+  <section class="pick" aria-label="Choose signals">
+    <div class="bar"><button id="top5">Top 5</button><button id="clear">Clear</button><span id="count" role="status"></span></div>
+    <div id="groups"></div>
+  </section>
+  <section>
+    <div id="plot"><svg id="chart" tabindex="0" role="img" aria-label="Scores through the story. Use the left and right arrow keys to read each expression."></svg><div id="tip" hidden></div></div>
+    <div class="key"><span><i class="vote"></i>annotators' votes (none = never rated)</span><span><i class="voted"></i>at least one novel vote</span></div>
+    <div class="scroll"><table id="legend"><thead><tr><th>Selected signal</th><th class="num">Correlation<br>with votes</th><th></th></tr></thead><tbody></tbody></table></div>
+    <p id="note"></p>
+    <details><summary>Show the scores as a table</summary><div class="scroll"><table id="values"></table></div></details>
+  </section>
+</div>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent), $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const MAX = 8, TOP = D.top, KEYS = Object.keys(D.signals), RUNS = Object.keys(D.runs), KEEP = 'signal-explorer';
+const isNum = v => v !== null && v !== undefined;
+
+// Spearman: Pearson on ranks, ties share their mean rank
+function ranks(a) {
+  return a.map(v => { let below = 0, same = 0; for (const w of a) { if (w < v) below++; else if (w === v) same++; } return below + (same + 1) / 2; });
+}
+function spearman(scores) {
+  const rows = D.votes.map((v, i) => [scores[i], v]).filter(p => isNum(p[0]) && isNum(p[1]));
+  const a = ranks(rows.map(p => p[0])), b = ranks(rows.map(p => p[1])), mean = (rows.length + 1) / 2;
+  let ab = 0, aa = 0, bb = 0;
+  a.forEach((x, i) => { ab += (x - mean) * (b[i] - mean); aa += (x - mean) ** 2; bb += (b[i] - mean) ** 2; });
+  return aa && bb ? ab / Math.sqrt(aa * bb) : null;
+}
+const table = {}, corr = {};
+for (const run of RUNS) {
+  table[run] = {plain: D.runs[run], relative: {}}; corr[run] = {};
+  for (const k of KEYS) {
+    const v = D.runs[run][k], real = v.filter(isNum), lo = Math.min(...real), hi = Math.max(...real);
+    table[run].relative[k] = v.map(x => isNum(x) ? TOP * (x - lo) / (hi - lo) : null);
+    corr[run][k] = spearman(v);
+  }
+}
+const best = run => [...KEYS].sort((a, b) => corr[run][b] - corr[run][a]).slice(0, 5);
+const fmt = c => isNum(c) ? (c < 0 ? '−' : '+') + Math.abs(c).toFixed(2) : 'none';
+
+// slots: 8 fixed colours; a signal keeps its colour while it is on
+let S = {run: RUNS[0], scale: 'relative', rounded: false, rated: false, average: false, slots: null};
+try {
+  const old = JSON.parse(localStorage.getItem(KEEP));
+  if (old && RUNS.includes(old.run) && Array.isArray(old.slots)) S = {...S, ...old, slots: old.slots.slice(0, MAX).map(k => KEYS.includes(k) ? k : null)};
+} catch {}
+const choose = keys => { S.slots = Array.from({length: MAX}, (_, i) => keys[i] ?? null); };
+if (!S.slots) choose(best(S.run));
+const on = () => S.slots.map((key, slot) => ({key, slot})).filter(s => s.key);
+function toggle(key) {
+  const at = S.slots.indexOf(key), free = S.slots.findIndex(k => !k);
+  if (at >= 0) S.slots[at] = null; else { while (S.slots.length < MAX) S.slots.push(null); const f = free >= 0 ? free : S.slots.indexOf(null); if (f >= 0) S.slots[f] = key; }
+}
+function lines() {
+  const T = table[S.run][S.scale], list = on().map(s => ({name: s.key, key: s.key, color: `var(--s${s.slot})`, values: T[s.key], corr: corr[S.run][s.key]}));
+  if (S.average && list.length > 1) {
+    const mean = D.expressions.map((_, i) => { const v = list.map(l => l.values[i]).filter(isNum); return v.length ? v.reduce((a, b) => a + b) / v.length : null; });
+    list.push({name: 'average', key: '', color: 'var(--ink)', values: mean, corr: spearman(mean)});
+  }
+  return S.rounded ? list.map(l => ({...l, values: l.values.map(v => isNum(v) ? Math.round(v) : null)})) : list;
+}
+const show = v => isNum(v) ? (S.rounded ? v : v.toFixed(2)) : 'no score';
+const swatch = l => l.key ? `<i style="background:${l.color}"></i>` : '<i class="avg"></i>';
+
+$('story').textContent = D.story;
+$('run').innerHTML = RUNS.map(r => `<button data-v="${esc(r)}">${esc(r)}</button>`).join('');
+$('groups').innerHTML = Object.entries(D.groups).map(([g, keys]) => `<fieldset aria-label="${esc(g)}"><div><h2>${esc(g)}</h2><button data-group="${esc(g)}" aria-label="Show only ${esc(g)}">Only these</button></div>` +
+  keys.map(k => `<label class="sig" title="${esc(D.signals[k].how)}"><input type="checkbox" id="c-${k}" value="${k}"><i></i><span>${esc(k)}</span><b></b></label>`).join('') + '</fieldset>').join('');
+
+let geo = null, cursor = null;
+function draw() {
+  const svg = $('chart'), W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+  const rows = D.expressions.map((_, i) => i).filter(i => !S.rated || isNum(D.votes[i])), L = 26, R = 10, T = 14, B = 44;
+  const step = (W - L - R) / rows.length, x = p => L + step * (p + .5), y = v => T + (H - T - B) * (1 - (v + .15) / (TOP + .3));
+  const list = lines(), every = Math.ceil(26 / step);
+  let out = rows.map((i, p) => D.votes[i] > 0 ? `<rect x="${x(p) - step / 2}" y="${T}" width="${step}" height="${H - T - B}" fill="var(--band)"/>` : '').join('');
+  for (let v = 0; v <= TOP; v++) out += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L - 10}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+  rows.forEach((i, p) => { if (p % every === 0) out += `<text x="${x(p)}" y="${H - B + 20}" text-anchor="middle">${i + 1}</text>`; });
+  out += `<text x="${L + (W - L - R) / 2}" y="${H - 5}" text-anchor="middle">Expression number in the story</text>`;
+  list.forEach((l, n) => {
+    const shift = S.rounded && list.length > 1 ? .13 - .26 * n / (list.length - 1) : 0;   // equal whole numbers would hide each other
+    const pts = rows.map((i, p) => isNum(l.values[i]) ? `${x(p).toFixed(1)},${y(l.values[i] + shift).toFixed(1)}` : 0).filter(Boolean);
+    if (pts.length) out += `<path data-k="${l.key}" d="M${pts.join('L')}" stroke="${l.color}"${l.key ? '' : ' stroke-dasharray="7 4" style="stroke-width:3"'}/>`;
+  });
+  const d = Math.max(3, Math.min(6, step * .45));
+  rows.forEach((i, p) => { const v = D.votes[i]; if (isNum(v)) out += `<line x1="${x(p)}" x2="${x(p)}" y1="${y(0)}" y2="${y(v)}" stroke="var(--ink)" stroke-width="2.5"/><path d="M${x(p)},${y(v) - d}l${d},${d}l${-d},${d}l${-d},${-d}z" style="fill:var(--ink);stroke:var(--bg);stroke-width:1;opacity:1"/>`; });
+  svg.innerHTML = out + `<line id="cross" y1="${T}" y2="${H - B}" stroke="var(--ink)" stroke-dasharray="2 3" visibility="hidden"/>`;
+  geo = {rows, x, L, step, W, list};
+  point(cursor);
+}
+function point(p) {
+  const ok = p !== null && geo && p >= 0 && p < geo.rows.length; cursor = ok ? p : null; $('tip').hidden = !ok;
+  const cross = $('cross'); if (!cross) return; cross.setAttribute('visibility', ok ? 'visible' : 'hidden'); if (!ok) return;
+  const i = geo.rows[p], at = geo.x(p), v = D.votes[i], tip = $('tip'); cross.setAttribute('x1', at); cross.setAttribute('x2', at);
+  tip.innerHTML = `<strong>${i + 1}. ${esc(D.expressions[i])}</strong><div><i class="vote"></i><span>votes</span><b>${isNum(v) ? v + ' of ' + TOP : 'not rated'}</b></div>` +
+    geo.list.map(l => `<div>${swatch(l)}<span>${l.name}</span><b>${show(l.values[i])}</b></div>`).join('');
+  tip.style.left = Math.max(0, at < geo.W / 2 ? Math.min(at + 12, geo.W - tip.offsetWidth) : at - 12 - tip.offsetWidth) + 'px';
+}
+function render() {
+  const list = lines(), n = on().length;
+  for (const id of ['run', 'scale']) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === S[id]);
+  for (const id of ['rounded', 'rated', 'average']) $(id).checked = S[id];
+  $('count').textContent = `${n} of ${MAX} on`;
+  for (const k of KEYS) {
+    const box = $('c-' + k), slot = S.slots.indexOf(k); box.checked = slot >= 0; box.disabled = slot < 0 && n >= MAX;
+    box.nextElementSibling.style.background = slot >= 0 ? `var(--s${slot})` : 'none'; box.parentElement.lastElementChild.textContent = fmt(corr[S.run][k]);
+  }
+  $('legend').tBodies[0].innerHTML = list.map(l => `<tr data-k="${l.key}"><td>${swatch(l)} ${l.name}<small>${l.key ? esc(D.signals[l.key].name) : 'mean of the selected signals that have a score'}</small></td><td class="num"><b>${fmt(l.corr)}</b></td><td class="num">${l.key ? `<button data-off="${l.key}" aria-label="Remove ${l.key}">Remove</button>` : ''}</td></tr>`).join('') || '<tr><td colspan="3">No signal selected. Tick some in the list, or press Top 5.</td></tr>';
+  const rated = D.votes.filter(isNum).length, voted = D.votes.filter(v => v > 0).length;
+  $('note').textContent = `Correlation is Spearman, on scores before rounding. Only ${rated} expressions were rated and ${voted} got a novel vote, so a combination that looks good here may be chance.`;
+  $('values').innerHTML = `<thead><tr><th>No.</th><th>Expression</th><th class="num">Votes</th>${list.map(l => `<th class="num">${l.name}</th>`).join('')}</tr></thead><tbody>` +
+    D.expressions.map((e, i) => S.rated && !isNum(D.votes[i]) ? '' : `<tr><td>${i + 1}</td><td>${esc(e)}</td><td class="num">${D.votes[i] ?? ''}</td>${list.map(l => `<td class="num">${isNum(l.values[i]) ? show(l.values[i]) : ''}</td>`).join('')}</tr>`).join('') + '</tbody>';
+  draw();
+  try { localStorage.setItem(KEEP, JSON.stringify(S)); } catch {}
+}
+for (const id of ['run', 'scale']) $(id).onclick = e => { const v = e.target.dataset.v; if (v) { S[id] = v; render(); } };
+for (const id of ['rounded', 'rated', 'average']) $(id).onchange = e => { S[id] = e.target.checked; cursor = null; render(); };
+$('top5').onclick = () => { choose(best(S.run)); render(); };
+$('clear').onclick = () => { choose([]); render(); };
+$('groups').onchange = e => { toggle(e.target.value); render(); };
+$('groups').onclick = e => { const g = e.target.dataset.group; if (g) { choose(D.groups[g]); render(); } };
+$('legend').onclick = e => { const k = e.target.dataset.off; if (k) { toggle(k); $('chart').classList.remove('dim'); render(); } };
+$('legend').onpointerover = e => { const k = e.target.closest('tbody tr')?.dataset.k; if (k === undefined) return; $('chart').classList.add('dim'); for (const p of $('chart').querySelectorAll('path[data-k]')) p.classList.toggle('hot', p.dataset.k === k); };
+$('legend').onpointerleave = () => $('chart').classList.remove('dim');
+const chart = $('chart');
+chart.onpointermove = chart.onpointerdown = e => geo && point(Math.max(0, Math.min(geo.rows.length - 1, Math.floor((e.clientX - chart.getBoundingClientRect().left - geo.L) / geo.step))));
+chart.onpointerleave = chart.onblur = () => point(null);
+chart.onkeydown = e => { const d = {ArrowLeft: -1, ArrowRight: 1}[e.key]; if (d && geo) { e.preventDefault(); point(Math.max(0, Math.min(geo.rows.length - 1, cursor === null ? 0 : cursor + d))); } };
+render();
+const ro = new ResizeObserver(draw); ro.observe(chart);
+}
+</script>
+</body>
+</html>
