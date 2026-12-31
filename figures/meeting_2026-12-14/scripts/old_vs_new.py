@@ -1,5 +1,5 @@
 """How many labels are right, the new score against the three old ones -> tables/old_vs_new_summary.csv
-Run from the repo root, after note_books/07_creativity_score.ipynb: python figures/meeting_2026-12-14/scripts/old_vs_new.py"""
+Run from the repo root, after notebooks/exploration/07_creativity_score.ipynb: python figures/meeting_2026-12-14/scripts/old_vs_new.py"""
 from pathlib import Path
 
 import pandas as pd

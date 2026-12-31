@@ -111,7 +111,7 @@ def _float32_log_probs(model, hidden):
     return torch.log_softmax(torch.cat(slices, dim=-1), dim=-1)
 
 
-def text_probs(model, tokenizer, text, use_adj=False):
+def text_probs(model, tokenizer, text, use_adj=False, guesses_per_word=K, whole_words=True):
     """Two DataFrames, (tokens, words), like lca_core's meter.last_tokens and meter.run():
 
     tokens: one row per token of `text`: token_idx, sentence, token, char_start, char_end, the uncertainty
@@ -121,6 +121,9 @@ def text_probs(model, tokenizer, text, use_adj=False):
             pos, lca_height, lca, candidates, cand_mass, candidate_probs, actual_word_prob and the
             TOKEN_STAT_COLUMNS. All of these are taken at the word's FIRST token, the moment the model guesses
             which word comes next (as in lca_core): actual_word_prob is P(first token), not of the whole word.
+
+    guesses_per_word: how many of the model's guesses are kept at each content word.
+    whole_words: keep only guesses that are complete words (one small extra model run per word).
 
     The text goes through the model one piece at a time (split_expressions; the `sentence` column is the piece's number). The model keeps what it read so
     far (its key/value cache), so every token still sees the whole text before it, as in one pass over the
@@ -203,7 +206,8 @@ def text_probs(model, tokenizer, text, use_adj=False):
         for t in range(scored_first, end):
             for word_idx, char_start, word, pos in words_at_token.get(t, []):
                 k = t - scored_first
-                lca_columns = _word_stats(model, ids, t, log_probs[k], pos, vocab_word, boundary)
+                lca_columns = _word_stats(model, ids, t, log_probs[k], pos, vocab_word, boundary,
+                                          k=guesses_per_word, whole_words=whole_words)
                 if lca_columns is None:
                     continue                                                 # fewer than 2 candidates
                 row = {"word_idx": word_idx, "sentence": s, "char": char_start, "word": word, "pos": pos}
@@ -247,7 +251,8 @@ def _token_stats(log_probs, true_ids):
     
     return stats
 
-def _word_stats(model, ids, t, log_probs_row, pos, vocab_word, boundary, k=K, top_n=TOP_N, max_senses=MAX_SENSES):
+def _word_stats(model, ids, t, log_probs_row, pos, vocab_word, boundary, k=K, top_n=TOP_N, max_senses=MAX_SENSES,
+                whole_words=True):
     """The LCA columns of the words table for the content word that starts at token t (same as
     LCAMeter._candidates + the LCA part of LCAMeter.run), or None if fewer than 2 candidates are left.
 
@@ -272,7 +277,7 @@ def _word_stats(model, ids, t, log_probs_row, pos, vocab_word, boundary, k=K, to
             break
 
     # 2. keep only guesses that are whole words (not the first piece of a longer word)
-    if pool:
+    if whole_words and pool:
         is_whole_word = _completes_word(model, boundary, ids, t, [token_id for token_id, _lemma, _prob in pool])
         pool = [candidate for candidate, keep in zip(pool, is_whole_word) if keep]
 

@@ -31,7 +31,7 @@ for name in names:
 table = pd.DataFrame(rows)
 
 # the current reference excerpts (uncleaned middle of each book) as scored last week
-old = pd.read_csv(REPO / "figures/week_2026-12-05/tables/scores.csv").set_index("text")
+old = pd.read_csv(REPO / "data/summary_results/week_2026-12-05/scores.csv").set_index("text")
 out = Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 table.to_csv(out / "hp_parts_scores.csv", index=False)
 

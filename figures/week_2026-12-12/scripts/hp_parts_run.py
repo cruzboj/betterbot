@@ -15,14 +15,14 @@ for name in names:
     (CLEAN_DIR / f"{name}.txt").write_text(clean_text((RAW_DIR / f"{name}.txt").read_text(encoding="utf-8")), encoding="utf-8")
 print(len(names), "excerpts cleaned", flush=True)
 
-from lca_core import LCAMeter
 from src.load_model import load_model
+from src.run_prob import text_probs
 tokenizer, model = load_model(MODEL_NAME, load_in_4bit=LOAD_IN_4BIT)
-meter = LCAMeter(model=model, tokenizer=tokenizer)
 for name in names:
     if (WORDS_DIR / f"{name}.csv").exists() and (TOKENS_DIR / f"{name}.csv").exists(): continue
     started = time.time()
-    words = meter.run((CLEAN_DIR / f"{name}.txt").read_text(encoding="utf-8"), k=GUESSES_PER_WORD, complete_words=WHOLE_WORD_GUESSES)
-    words.to_csv(WORDS_DIR / f"{name}.csv", index=False); meter.last_tokens.to_csv(TOKENS_DIR / f"{name}.csv", index=False)
+    tokens, words = text_probs(model, tokenizer, (CLEAN_DIR / f"{name}.txt").read_text(encoding="utf-8"),
+                               guesses_per_word=GUESSES_PER_WORD, whole_words=WHOLE_WORD_GUESSES)
+    words.to_csv(WORDS_DIR / f"{name}.csv", index=False); tokens.to_csv(TOKENS_DIR / f"{name}.csv", index=False)
     print(f"{name:24s} {len(words):4d} words {time.time() - started:5.0f} s", flush=True)
 print("done", flush=True)
