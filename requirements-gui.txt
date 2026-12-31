@@ -1,0 +1,7 @@
+# the desktop app (runs without torch): pip install -r requirements-gui.txt, then python -m frontend.app
+# to build dist/BetterBot.exe (from the repo root, in PowerShell: Git Bash puts its own OpenSSL into the exe, which breaks the search):
+#   pip install pyinstaller
+#   python -m PyInstaller --noconfirm --onefile --windowed --name BetterBot --paths . --specpath build frontend/app.py
+PySide6-Essentials~=6.8
+huggingface_hub
+psutil
