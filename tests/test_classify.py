@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from analysis.classify import (cluster_kinds, dtw_to_references, leave_one_out, nearer_centre, nearer_cluster_per_word,
+from src.tools.classify import (cluster_kinds, dtw_to_references, leave_one_out, nearer_centre, nearer_cluster_per_word,
                                nearest_neighbour, share_creative)
 
 FLAT = np.zeros(12)

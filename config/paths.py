@@ -45,6 +45,11 @@ DTW_TABLES_DIR = SUMMARY_RESULTS_DIR / "dtw"                                # DT
 CLASSIFIERS_DIR = SUMMARY_RESULTS_DIR / "classifier"                       # the saved classifiers (notebook 11)
 CLASSIFIER_PATHS = [CLASSIFIERS_DIR / f"top{rank}.json" for rank in (1, 2, 3)]   # one per pair of TOP_PAIRS, in order
 
+# ---- curves and spectra per text: data/csv_results/<method>/ ----
+CSV_RESULTS_DIR = DATA_DIR / "csv_results"
+COSINE_RESULTS_DIR = CSV_RESULTS_DIR / "cosine"                             # BERT cosine similarity per text
+FOURIER_RESULTS_DIR = CSV_RESULTS_DIR / "fourier"                           # waves of every measurement
+
 # ---- figures: figures/<subject>/ ----
 SIGNALS_FIGURES_DIR = FIGURES_DIR / "signals"                               # notebook 02
 BURST_FIGURES_DIR = FIGURES_DIR / "burst"                                   # notebook 03
@@ -55,7 +60,7 @@ SCORE_FIGURES_DIR = FIGURES_DIR / "score"                                   # no
 MEDOID_FIGURES_DIR = FIGURES_DIR / "medoid"                                 # notebook 07
 
 # ---- dataset --------
-DATASET_DIR = DATA_DIR / "dataset"                                          # the dataset of all texts, with metadata .csv
+DATASET_DIR = DATA_DIR / "data_set"                                         # the dataset of all texts, with metadata .csv
 FRONTIER_DATASET_DIR = DATASET_DIR / "frontier_study"                       # the frontier_study dataset
 MAIN_STUDY_DIR = DATASET_DIR / "main_study"                                 # the main_study dataset
-WITH_EXPRS_DIR = DATASET_DIR / "with_expressions"                                   # the with_expressions dataset
+WITH_EXPRS_DIR = DATASET_DIR / "with_exprs"                                         # the with_expressions dataset

@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from analysis.evolving import distance_to_writing, evolving_profile, first_row_from_char, normal_ceiling
+from src.tools.evolving import distance_to_writing, evolving_profile, first_row_from_char, normal_ceiling
 
 BASE = np.array([1., 3., 2., 5., 4., 1., 2., 6., 3., 2.])
 

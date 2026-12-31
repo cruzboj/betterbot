@@ -1,4 +1,4 @@
-from analysis.edits import word_edits
+from src.tools.edits import word_edits
 
 ORIGINAL = "Saturn is the sixth planet from the Sun, and is the second largest planet."
 

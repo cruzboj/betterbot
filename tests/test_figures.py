@@ -3,7 +3,7 @@ import matplotlib
 matplotlib.use("Agg")
 
 import numpy as np
-from analysis.figures import plot_bursts_stacked
+from src.tools.figures import plot_bursts_stacked
 
 
 
@@ -20,7 +20,7 @@ def test_stacked_bursts_has_one_row_per_text_with_burst_and_marks():
 
 
 def test_distance_stacked_has_one_row_per_text_with_zone_and_ceiling():
-    from analysis.figures import plot_distance_stacked
+    from src.tools.figures import plot_distance_stacked
     distance = np.r_[np.full(14, np.nan), np.linspace(1, 5, 26)]
     texts = [{"name": "factual_burst_apollo", "distance": distance, "burst": (10, 14)},
              {"name": "creative_burst_magic", "distance": distance, "burst": None}]
@@ -33,7 +33,7 @@ def test_distance_stacked_has_one_row_per_text_with_zone_and_ceiling():
 
 def test_piece_shares_has_one_panel_per_signal_with_hot_and_clean_dots():
     import pandas as pd
-    from analysis.figures import plot_piece_shares
+    from src.tools.figures import plot_piece_shares
     rows = []
     for signal in ["GloVe", "surprisal"]:
         for window in [5, 10]:
@@ -47,7 +47,7 @@ def test_piece_shares_has_one_panel_per_signal_with_hot_and_clean_dots():
 
 def test_summary_takes_its_own_title_and_axis_label():
     import pandas as pd
-    from analysis.figures import plot_summary
+    from src.tools.figures import plot_summary
     results = pd.DataFrame({"name": ["a", "b"], "correct": [20, 22], "texts": [25, 25],
                             "family": ["guess meaning", "model confidence"]})
     fig = plot_summary(results, title="1-NN", xlabel="texts labelled right")
@@ -56,7 +56,7 @@ def test_summary_takes_its_own_title_and_axis_label():
 
 
 def test_curve_and_spectrum_has_a_curve_panel_and_a_spectrum_panel_per_example():
-    from analysis.figures import plot_curve_and_spectrum
+    from src.tools.figures import plot_curve_and_spectrum
     examples = [("clean", np.arange(50.), np.arange(1., 26.), "#a8a6a0"),
                 ("burst", np.arange(50.), np.arange(1., 26.), "#c0392b")]
     fig = plot_curve_and_spectrum("surprisal", examples)
@@ -65,7 +65,7 @@ def test_curve_and_spectrum_has_a_curve_panel_and_a_spectrum_panel_per_example()
 
 def test_fast_share_has_one_panel_per_signal_and_one_pair_per_text():
     import pandas as pd
-    from analysis.figures import plot_fast_share
+    from src.tools.figures import plot_fast_share
     rows = []
     for signal in ["GloVe", "surprisal"]:
         for text in ["paris", "magic", "fairy"]:
@@ -78,7 +78,7 @@ def test_fast_share_has_one_panel_per_signal_and_one_pair_per_text():
 
 
 def test_lca_curve_draws_the_heights_as_given_with_a_gap_for_missing_words():
-    from analysis.figures import plot_lca_curve
+    from src.tools.figures import plot_lca_curve
     fig = plot_lca_curve([2, 5, None, 3, 8])
     line = fig.axes[0].lines[0]
     assert list(line.get_xdata()) == [1, 2, 3, 4, 5]                      # measured word number, from 1
@@ -88,13 +88,13 @@ def test_lca_curve_draws_the_heights_as_given_with_a_gap_for_missing_words():
 
 
 def test_lca_curve_takes_its_title():
-    from analysis.figures import plot_lca_curve
+    from src.tools.figures import plot_lca_curve
     fig = plot_lca_curve(np.array([1., 2.]), title="wiki moon")
     assert fig.axes[0].get_title(loc="left") == "wiki moon"
 
 
 def test_mislabelled_has_one_bar_per_text_coloured_by_kind_most_missed_on_top():
-    from analysis.figures import KIND_COLORS, plot_mislabelled
+    from src.tools.figures import KIND_COLORS, plot_mislabelled
     counts = {"factual_gut_gibbon": 60, "creative_play_hamlet": 42, "factual_wiki_moon": 3}
     fig = plot_mislabelled(counts, out_of=68)
     bars = fig.axes[0].patches
@@ -106,7 +106,7 @@ def test_mislabelled_has_one_bar_per_text_coloured_by_kind_most_missed_on_top():
 
 def test_summary_can_drop_the_family_colours_and_the_half_line():
     import pandas as pd
-    from analysis.figures import plot_summary
+    from src.tools.figures import plot_summary
     results = pd.DataFrame({"name": ["a", "b"], "correct": [50, 53], "texts": [60, 60],
                             "family": ["guess meaning", "mixed"]})
     ax = plot_summary(results, by_family=False, half_line=False).axes[0]

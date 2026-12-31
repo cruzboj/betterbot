@@ -68,7 +68,7 @@ EVOLVING_WINDOW = 15                    # the last 15 measured words are compare
 WINDOWS_TO_TRY = [5, 10, 15, 20]        # window sizes (words) for labelling the pieces of a burst text
 
 # ------------------------------------------------------------------------------------------
-# notebook 05: curves as waves (Fourier); the stretch length is analysis.fourier.STRETCH_LENGTH (256)
+# notebook 05: curves as waves (Fourier); the stretch length is src.tools.fourier.STRETCH_LENGTH (256)
 # ------------------------------------------------------------------------------------------
 FOURIER_WINDOWS = [16, 32]              # window sizes (words) for finding where a flagged text changes rhythm
 

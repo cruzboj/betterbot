@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from analysis.curveball import after_effect, mirror_effect, surprisal_matches, tokens_within
+from src.tools.curveball import after_effect, mirror_effect, surprisal_matches, tokens_within
 
 
 def _tokens(pieces, surprisals):
@@ -52,7 +52,7 @@ def test_mirror_effect_of_a_several_token_word_counts_after_its_last_token_and_b
 
 
 def test_window_gives_both_texts_around_the_edit_with_the_wrong_word_at_0():
-    from analysis.curveball import window
+    from src.tools.curveball import window
     edit = {"char edited": len("The capital is "), "end edited": END_EDITED,
             "char original": len("The capital is "), "end original": END_ORIGINAL}
     edited, original = window(EDITED, ORIGINAL, edit, "surprisal", before=2, after=3)
@@ -61,7 +61,7 @@ def test_window_gives_both_texts_around_the_edit_with_the_wrong_word_at_0():
 
 
 def test_window_stops_where_the_texts_differ_on_either_side():
-    from analysis.curveball import window
+    from src.tools.curveball import window
     edited = _tokens(["The", " city", " is", " London", ".", " It", " was", " big"], [np.nan, 5, 1, 9, 4, 5, 7, 2])
     edit = {"char edited": len("The city is "), "end edited": len("The city is London"),
             "char original": len("The capital is "), "end original": END_ORIGINAL}

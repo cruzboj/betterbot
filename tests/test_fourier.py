@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from analysis.fourier import fast_share, spectrum, stretch, window_energy
+from src.tools.fourier import fast_share, spectrum, stretch, window_energy
 
 
 def test_stretch_keeps_both_ends_and_gives_the_asked_length():
@@ -45,13 +45,13 @@ def _two_kinds():
 
 
 def test_bossvs_labels_each_curve_from_the_others():
-    from analysis.fourier import bossvs_leave_one_out
+    from src.tools.fourier import bossvs_leave_one_out
     curves, kinds = _two_kinds()
     assert bossvs_leave_one_out(curves, kinds, length=128) == kinds
 
 
 def test_weasel_gives_one_known_label_per_curve():
-    from analysis.fourier import weasel_leave_one_out
+    from src.tools.fourier import weasel_leave_one_out
     curves, kinds = _two_kinds()
     given = weasel_leave_one_out(curves, kinds, length=128)
     assert len(given) == len(curves) and set(given) <= {"factual", "creative"}
