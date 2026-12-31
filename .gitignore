@@ -12,3 +12,7 @@ wheels/
 # weights and checkpoints
 *.ckpt
 hf_cache/
+
+# editor settings and notebook checkpoints
+.idea/
+.ipynb_checkpoints/
