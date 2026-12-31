@@ -4,7 +4,11 @@
 Follow `.claude/skills/betterbot-project-structure/SKILL.md` when creating, moving or renaming files.
 
 ## Tools are modular
-- Code lives in `src/tools/`; notebooks only run tools and show results.
+- All code lives in `src/`: reusable functions in `src/tools/`. Anything that runs an experiment is a notebook under
+  `notebooks/` (e.g. `notebooks/qwen7b/08_novelty_expressions.ipynb`). No loose scripts elsewhere
+  (`figures/` holds outputs only). Code that is no longer part of the current direction of work is deleted; its saved
+  figures and tables may stay as results. (The older `note_books/` and `archive/` folders predate this rule.)
+- Notebooks only run tools and show results.
 - Every tool stands on its own: it does not import another tool or `config/`.
   It takes everything it needs as arguments (tables, arrays, paths, settings) and returns plain results.
 - Tools are not built on top of each other. A notebook combines them: it reads the settings from `config/`,

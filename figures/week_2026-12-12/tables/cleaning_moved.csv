@@ -1,0 +1,11 @@
+text,words before,words after,tokens before,tokens after,moved: max_prob_per_word,moved: glove_top1,moved: glove_top5,moved: glove_top3
+factual_gut_fabre_spider,221,221,878,878,0.03,0.04,0.15,0.18
+factual_brit1911_coal,185,187,888,880,0.22,0.1,0.3,0.28
+factual_wiki_antibiotic,228,226,1033,1002,0.25,0.42,0.43,0.49
+factual_wiki_volcano,223,221,945,938,0.24,0.43,0.29,0.34
+factual_gov_nasa_sun,199,199,904,898,0.11,0.19,0.26,0.19
+creative_poem_raven,203,203,901,896,0.25,0.26,0.37,0.49
+creative_poem_whitman,223,225,888,888,0.08,0.27,0.31,0.35
+creative_jokes_2,128,132,849,789,0.42,0.46,0.57,0.6
+creative_gut_alice,156,155,896,898,0.23,0.41,0.41,0.38
+creative_gut_sherlock,172,173,813,813,0.22,0.4,0.26,0.37

@@ -16,6 +16,8 @@ EXCLUDED_TEXTS = {
     "lorem": "placeholder text for testing src/run_prob.py, not writing",
     "creative_harry_potter": "test text for src/run_prob.py (261 words), not one of the 60 references",
     "factual_wiki_computer_science": "test text for src/run_prob.py (51 words), not one of the 60 references",
+    "factual_gut_fabre_spider": "a first-person narrative, not expository writing (meeting 2026-12-07, task 5); it was also the most mislabelled text",
+    "creative_jokes_2": "second excerpt of the same book as creative_jokes_for_all_occasions, and the shortest text (523 words)",
 }
 
 # ------------------------------------------------------------------------------------------

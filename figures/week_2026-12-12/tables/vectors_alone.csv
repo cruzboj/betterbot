@@ -1,0 +1,7 @@
+signal,right of 60,fresh right of 16
+max_prob_per_word,39,11
+glove_top1,48,10
+glove_top3,46,12
+glove_top5,33,12
+vector 1: 5 probabilities,42,9
+vector 2: 5 GloVe distances,50,11

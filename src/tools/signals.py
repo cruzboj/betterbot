@@ -334,6 +334,20 @@ def signal_by_key(key):
     raise KeyError(key)
 
 
+def signal_groups():
+    """{group name: 6 signal keys}: every signal once, related ones together, few enough for one figure."""
+    sets = {"guess sets": ["top1", "top3", "top5", "likely_5pct", "likely", "likely_20pct"],
+            "likely guesses only": ["likely_top3_5pct", "likely_top3_10pct", "likely_top3_20pct",
+                                    "top1_if_likely_5pct", "top1_if_likely_10pct", "top1_if_likely_20pct"]}
+    groups = {}
+    for measure, (measure_name, _how) in MEANING_MEASURES.items():
+        for set_name, set_keys in sets.items():
+            groups[f"{measure_name}, {set_name}"] = [f"{measure}_{key}" for key in set_keys]
+    for time_axis in ["word", "token"]:
+        groups[f"Model confidence per {time_axis}"] = [f"{column}_per_{time_axis}" for column in CONFIDENCE_VALUES]
+    return groups
+
+
 def curves_of(signal, names, word_tables, token_tables):
     """The curve of `signal` for each text in `names` (same order)."""
     if signal.time_axis == "word":

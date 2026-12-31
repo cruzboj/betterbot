@@ -1,0 +1,97 @@
+vector,partner,right of 60,fresh right of 16
+vector 1: 5 probabilities,lca_top1,45,10
+vector 1: 5 probabilities,lca_top3,43,8
+vector 1: 5 probabilities,lca_top5,36,10
+vector 1: 5 probabilities,lca_likely,38,9
+vector 1: 5 probabilities,glove_top1,47,11
+vector 1: 5 probabilities,glove_top3,43,13
+vector 1: 5 probabilities,glove_top5,46,16
+vector 1: 5 probabilities,glove_likely,43,13
+vector 1: 5 probabilities,emb_top1,49,11
+vector 1: 5 probabilities,emb_top3,41,11
+vector 1: 5 probabilities,emb_top5,44,13
+vector 1: 5 probabilities,emb_likely,45,11
+vector 1: 5 probabilities,lca_likely_5pct,43,10
+vector 1: 5 probabilities,lca_likely_20pct,39,11
+vector 1: 5 probabilities,lca_likely_top3_5pct,43,12
+vector 1: 5 probabilities,lca_likely_top3_10pct,43,11
+vector 1: 5 probabilities,lca_likely_top3_20pct,39,10
+vector 1: 5 probabilities,lca_top1_if_likely_5pct,40,12
+vector 1: 5 probabilities,lca_top1_if_likely_10pct,40,11
+vector 1: 5 probabilities,lca_top1_if_likely_20pct,43,10
+vector 1: 5 probabilities,glove_likely_5pct,43,12
+vector 1: 5 probabilities,glove_likely_20pct,44,11
+vector 1: 5 probabilities,glove_likely_top3_5pct,43,13
+vector 1: 5 probabilities,glove_likely_top3_10pct,46,11
+vector 1: 5 probabilities,glove_likely_top3_20pct,49,12
+vector 1: 5 probabilities,glove_top1_if_likely_5pct,48,10
+vector 1: 5 probabilities,glove_top1_if_likely_10pct,42,10
+vector 1: 5 probabilities,glove_top1_if_likely_20pct,45,11
+vector 1: 5 probabilities,emb_likely_5pct,43,14
+vector 1: 5 probabilities,emb_likely_20pct,47,10
+vector 1: 5 probabilities,emb_likely_top3_5pct,43,14
+vector 1: 5 probabilities,emb_likely_top3_10pct,46,12
+vector 1: 5 probabilities,emb_likely_top3_20pct,47,10
+vector 1: 5 probabilities,emb_top1_if_likely_5pct,42,7
+vector 1: 5 probabilities,emb_top1_if_likely_10pct,42,6
+vector 1: 5 probabilities,emb_top1_if_likely_20pct,43,7
+vector 1: 5 probabilities,surprisal_per_word,44,13
+vector 1: 5 probabilities,max_prob_per_word,42,13
+vector 1: 5 probabilities,entropy_per_word,39,14
+vector 1: 5 probabilities,self_certainty_per_word,47,14
+vector 1: 5 probabilities,renyi_per_word,43,12
+vector 1: 5 probabilities,fisher_rao_per_word,47,12
+vector 1: 5 probabilities,surprisal_per_token,42,14
+vector 1: 5 probabilities,max_prob_per_token,45,12
+vector 1: 5 probabilities,entropy_per_token,46,13
+vector 1: 5 probabilities,self_certainty_per_token,42,14
+vector 1: 5 probabilities,renyi_per_token,45,8
+vector 1: 5 probabilities,fisher_rao_per_token,47,12
+vector 2: 5 GloVe distances,lca_top1,47,10
+vector 2: 5 GloVe distances,lca_top3,39,8
+vector 2: 5 GloVe distances,lca_top5,44,10
+vector 2: 5 GloVe distances,lca_likely,44,10
+vector 2: 5 GloVe distances,glove_top1,48,13
+vector 2: 5 GloVe distances,glove_top3,47,11
+vector 2: 5 GloVe distances,glove_top5,47,14
+vector 2: 5 GloVe distances,glove_likely,48,12
+vector 2: 5 GloVe distances,emb_top1,50,10
+vector 2: 5 GloVe distances,emb_top3,47,9
+vector 2: 5 GloVe distances,emb_top5,47,13
+vector 2: 5 GloVe distances,emb_likely,46,12
+vector 2: 5 GloVe distances,lca_likely_5pct,46,9
+vector 2: 5 GloVe distances,lca_likely_20pct,50,8
+vector 2: 5 GloVe distances,lca_likely_top3_5pct,45,8
+vector 2: 5 GloVe distances,lca_likely_top3_10pct,42,7
+vector 2: 5 GloVe distances,lca_likely_top3_20pct,48,11
+vector 2: 5 GloVe distances,lca_top1_if_likely_5pct,31,9
+vector 2: 5 GloVe distances,lca_top1_if_likely_10pct,44,12
+vector 2: 5 GloVe distances,lca_top1_if_likely_20pct,39,9
+vector 2: 5 GloVe distances,glove_likely_5pct,43,13
+vector 2: 5 GloVe distances,glove_likely_20pct,48,11
+vector 2: 5 GloVe distances,glove_likely_top3_5pct,44,14
+vector 2: 5 GloVe distances,glove_likely_top3_10pct,47,12
+vector 2: 5 GloVe distances,glove_likely_top3_20pct,46,13
+vector 2: 5 GloVe distances,glove_top1_if_likely_5pct,45,9
+vector 2: 5 GloVe distances,glove_top1_if_likely_10pct,43,8
+vector 2: 5 GloVe distances,glove_top1_if_likely_20pct,39,8
+vector 2: 5 GloVe distances,emb_likely_5pct,45,12
+vector 2: 5 GloVe distances,emb_likely_20pct,48,10
+vector 2: 5 GloVe distances,emb_likely_top3_5pct,45,12
+vector 2: 5 GloVe distances,emb_likely_top3_10pct,46,12
+vector 2: 5 GloVe distances,emb_likely_top3_20pct,48,10
+vector 2: 5 GloVe distances,emb_top1_if_likely_5pct,44,6
+vector 2: 5 GloVe distances,emb_top1_if_likely_10pct,41,5
+vector 2: 5 GloVe distances,emb_top1_if_likely_20pct,41,5
+vector 2: 5 GloVe distances,surprisal_per_word,51,16
+vector 2: 5 GloVe distances,max_prob_per_word,39,11
+vector 2: 5 GloVe distances,entropy_per_word,48,14
+vector 2: 5 GloVe distances,self_certainty_per_word,46,13
+vector 2: 5 GloVe distances,renyi_per_word,47,11
+vector 2: 5 GloVe distances,fisher_rao_per_word,47,11
+vector 2: 5 GloVe distances,surprisal_per_token,42,14
+vector 2: 5 GloVe distances,max_prob_per_token,36,10
+vector 2: 5 GloVe distances,entropy_per_token,40,12
+vector 2: 5 GloVe distances,self_certainty_per_token,44,10
+vector 2: 5 GloVe distances,renyi_per_token,44,10
+vector 2: 5 GloVe distances,fisher_rao_per_token,45,7

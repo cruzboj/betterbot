@@ -30,6 +30,26 @@ def plot_human_scores(scores, xlabel="creativity score   (50 = where the classif
     return fig
 
 
+def plot_human_ratios(ratios_by_classifier):
+    """The raw ratio d_factual / (d_factual + d_creative), not stretched to 0-100: one panel per classifier
+    ({title: table with columns kind, ratio}), one dot per text, a row per kind, all panels on the same x scale so
+    their spreads can be compared. The dashed line at 0.5 is where the label flips."""
+    fig, axes = plt.subplots(len(ratios_by_classifier), 1, figsize=(8, 2.2 * len(ratios_by_classifier) + 0.6),
+                             sharex=True, squeeze=False)
+    for ax, (title, table) in zip(axes[:, 0], ratios_by_classifier.items()):
+        for row_number, kind_name in enumerate(["factual", "creative"]):
+            values = table[table["kind"] == kind_name]["ratio"]
+            jitter = np.random.default_rng(row_number).uniform(-0.15, 0.15, len(values))   # only to keep dots apart
+            ax.scatter(values, row_number + jitter, color=KIND_COLORS[kind_name], s=28, alpha=0.8)
+        ax.axvline(0.5, color="grey", linewidth=0.8, linestyle="--")
+        ax.set_yticks([0, 1], ["factual texts", "creative texts"])
+        ax.set_title(title, fontsize=10)
+    axes[-1, 0].set_xlabel("ratio = d_factual / (d_factual + d_creative)   (0.5 = where the label flips)")
+    fig.suptitle("Creativity ratio of the human texts, not stretched (one dot per text)", fontsize=11)
+    fig.tight_layout()
+    return fig
+
+
 SET_TITLES = {"burst": "temperature bursts", "automatic": "automatic edits", "manual": "manual edits"}
 
 

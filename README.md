@@ -41,3 +41,18 @@ kill process (PID) commend
 ```
 docker exec betterbot_container sh -c "kill <PID>"
 ```
+
+
+
+
+
+
+
+
+token.csv
+surprisal: how wrong the guess was. 
+max_prob: top choice in that iteration token
+entropy: the spread out of iteration tokens
+self_certainty: the unlikely tokens, how firmly junk is ruled out
+renyi: distance from a completely even spread
+fisher_rao: 

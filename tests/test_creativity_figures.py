@@ -93,3 +93,20 @@ def test_human_scores_can_draw_on_a_given_panel():
     assert returned is fig
     assert sum(len(c.get_offsets()) for c in bottom.collections) == 2
     assert len(top.collections) == 0
+
+
+RATIOS = {"classifier 1": pd.DataFrame({"kind": ["factual", "creative"], "ratio": [0.46, 0.57]}),
+          "classifier 2": pd.DataFrame({"kind": ["factual", "creative"], "ratio": [0.49, 0.51]})}
+
+
+def test_human_ratios_draws_one_panel_per_classifier_at_the_raw_ratio_on_one_shared_axis():
+    from src.tools.creativity_figures import plot_human_ratios
+    fig = plot_human_ratios(RATIOS)
+    assert len(fig.axes) == 2
+    for ax, table in zip(fig.axes, RATIOS.values()):
+        dots = sorted(round(float(x), 6) for c in ax.collections for x, _y in c.get_offsets())
+        assert dots == sorted(table["ratio"])                   # no stretching: the dot is the ratio itself
+        assert [line.get_xdata()[0] for line in ax.lines] == [0.5]
+    assert fig.axes[0].get_xlim() == fig.axes[1].get_xlim()     # same scale, so the spreads can be compared
+    low, high = fig.axes[0].get_xlim()
+    assert low < 0.46 and high > 0.57
