@@ -1,17 +1,24 @@
 # Working rules for agents in this repo
 
+## Where files go
+Follow `.claude/skills/betterbot-project-structure/SKILL.md` when creating, moving or renaming files.
+
 ## Tools are modular
-- Code lives in `src/tools/`; notebooks only run tools and show results.
-- Every tool stands on its own: it does not import another tool, the notebooks' `analysis/` code or `config/`.
+- All code lives in `src/`: reusable functions in `src/tools/`. Anything that runs an experiment is a notebook under
+  `notebooks/` (e.g. `notebooks/qwen7b/08_novelty_expressions.ipynb`). No loose scripts elsewhere
+  (`figures/` holds outputs only). Code that is no longer part of the current direction of work is deleted; its saved
+  figures and tables may stay as results. (`archive/` predates this rule.)
+- Notebooks only run tools and show results.
+- Every tool stands on its own: it does not import another tool or `config/`.
   It takes everything it needs as arguments (tables, arrays, paths, settings) and returns plain results.
 - Tools are not built on top of each other. A notebook combines them: it reads the settings from `config/`,
   calls one tool, passes the result to the next.
-- Every tool has its own tests in `note_books/Qwen7B/tests/`.
+- Every tool has its own tests in `tests/`.
 
 ## How to use the tools (recipes)
 Each step below is one tool call; the notebook passes the result on. Settings come from `config/qwen_config.py`
 (`MODEL_NAME`, `LOAD_IN_4BIT`, `GUESSES_PER_WORD`, `WHOLE_WORD_GUESSES`, `DTW_WINDOW_SHARE`, `TOP_PAIRS`) and paths from
-`config/paths.py`. Working example: `note_books/Qwen7B/07_factual_or_creative.ipynb` (section 3 builds and saves the top 3 classifiers, section 5 classifies one new text).
+`config/paths.py`. Working example: `notebooks/qwen7b/07_factual_or_creative.ipynb` (section 3 builds and saves the top 3 classifiers, section 5 classifies one new text).
 
 Words: a **word table** has one row per measured noun/verb of a text, a **token table** one row per token.
 A **signal** is one column of those tables (`src.tools.signals.SIGNALS`, looked up with `signal_by_key(key)`).
@@ -21,9 +28,9 @@ between curves (rows = texts, columns = reference texts).
 ### 1. Read a new text (GPU): its word and token tables
 1. Put the text in `NEW_TEXTS_DIR / "<name>.txt"`.
 2. `tokenizer, model = src.load_model.load_model(MODEL_NAME, load_in_4bit=LOAD_IN_4BIT)`
-3. `meter = lca_core.LCAMeter(model=model, tokenizer=tokenizer)`
-4. `words = meter.run(text, k=GUESSES_PER_WORD, complete_words=WHOLE_WORD_GUESSES)` → the word table;
-   `meter.last_tokens` → the token table. Save them as `NEW_WORDS_DIR / "<name>.csv"` and `NEW_TOKENS_DIR / "<name>.csv"`.
+3. `tokens, words = src.run_prob.text_probs(model, tokenizer, text, guesses_per_word=GUESSES_PER_WORD, whole_words=WHOLE_WORD_GUESSES)`
+   → the token table and the word table (in that order).
+4. Save `words` as `NEW_WORDS_DIR / "<name>.csv"` and `tokens` as `NEW_TOKENS_DIR / "<name>.csv"`.
    Read every text with these same settings, or its curves can't be compared with the references.
 
 ### 2. Measurements: the curves of a text
@@ -77,5 +84,5 @@ Pair tables (step 5) → `kind_medoids` → a dict `{"signals", "typical", "radi
 - Unsupervised grouping (no labels): `labels, centres, table = cluster.cluster(curves)` (k-medoids, k = 2), then `cluster.score(names, kinds, labels)`.
 
 ### Not modular yet
-`signals.py` (imports `embeddings`, `wordnet` and `config`), `cluster.py` and `generate.py` (import `config`) still
-break the rule above. Don't copy that pattern into new tools.
+`signals.py`, `cluster.py`, `generate.py`, `dataframe_format.py`, `classify.py`, `evolving.py` and `figures.py` import
+`config` or other tools, so they still break the rule above. Don't copy that pattern into new tools.

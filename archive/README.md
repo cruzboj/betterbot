@@ -4,6 +4,9 @@ These notebooks and figures came before the current pipeline. They are kept for 
 outputs, and they no longer run: their paths and the `timeseries_tools.py` module were replaced by `config.py` and
 `analysis/`.
 
+`lca_core.py` is the first toolkit (`LCAMeter` and helpers): replaced by `src/run_prob.py`, `src/tools/wordnet.py` and
+`src/tools/embeddings.py`. `LCA-Yoav/` is the first LCA and SVM experiment, which still imports it from here.
+
 | file | what it explored | where it went |
 |---|---|---|
 | `02_timeseries_clustering.ipynb` | first clustering of the curves with 5 signals | `02_results.ipynb` |
@@ -38,4 +41,4 @@ They were replaced by `03_hallucination_burst.ipynb`: a normal text with one sho
 Notebooks 07-13 and the week notebook as they were before the meeting of 2026-12-07, with everything that was not
 presented: per-signal leave-one-out, two-signal DTW, the curveball, the fresh-text and blind-ranking sections, the
 honest checks (nested leave-one-out, several medoids per kind, source style, embedding + surprisal as one 2D curve),
-the text maps. What was presented now lives in `note_books/Qwen7B/07_factual_or_creative.ipynb`.
+the text maps. What was presented now lives in `notebooks/qwen7b/07_factual_or_creative.ipynb`.

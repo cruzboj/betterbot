@@ -1,0 +1,11 @@
+pair,sum,sqrt(a2+b2),"max(a,b)",shared path,line on 4 distances
+lca_likely_top3_5pct + glove_likely_top3_20pct,53 | 12,53 | 12,41 | 8,42 | 10,50 | 8
+glove_top3 + max_prob_per_token,52 | 16,50 | 16,41 | 14,49 | 12,47 | 12
+glove_top5 + glove_likely_top3_10pct,51 | 14,51 | 14,47 | 11,47 | 11,51 | 15
+glove_top5 + glove_likely,51 | 13,51 | 13,45 | 12,46 | 11,51 | 15
+emb_top5 + glove_likely_top3_10pct,51 | 13,51 | 13,40 | 11,47 | 11,47 | 13
+glove_likely_20pct + glove_likely_top3_10pct,51 | 13,51 | 13,47 | 11,43 | 10,48 | 12
+glove_top5 + glove_top1_if_likely_20pct,51 | 12,52 | 12,48 | 12,42 | 13,51 | 13
+lca_likely_20pct + renyi_per_word,51 | 12,50 | 13,45 | 7,50 | 10,42 | 10
+glove_top1_if_likely_5pct + max_prob_per_word,51 | 12,51 | 12,53 | 13,40 | 12,45 | 11
+glove_top1 + lca_likely_top3_10pct,51 | 11,51 | 11,46 | 11,48 | 8,49 | 10

@@ -1,4 +1,4 @@
-"""Per-token and per-word values of a text under Qwen (the two tables lca_core makes): the tokens table has the
+"""Per-token and per-word values of a text under Qwen (the two tables that archive/lca_core.py used to make): the tokens table has the
 model's uncertainty at every token, the words table the LCA of the model's guesses at every content word.
 
 Run it (all texts in data/text_inputs/real/ -> data/prob_results/run_prob/tokens/ and .../words/):
@@ -11,17 +11,23 @@ Or call it (e.g. in a notebook, with a model you already loaded):
 import config.const  # noqa: F401  (puts the repo root on sys.path)
 import bisect
 import math
-import re
 import time
 import pandas as pd
 import torch
 
-from config.paths import PROB_RUN_DIR, REAL_TEXTS_DIR
+from config.paths import PROB_RUN2_DIR, PROB_RUN_DIR, REAL_TEXTS_DIR ,REAL2_TEXTS_DIR
 from src.tools.wordnet import STOP, candidate_lemma, content_words, lca, name_of
 from src.load_model import load_model #for main , run as a script
+from src.tools.split_sentence import split_expressions
+#test1
+# TEXTS_DIR = REAL_TEXTS_DIR      # which texts to run (folders: config/paths.py)
+# OUT_DIR = PROB_RUN_DIR          # where their tokens/ and words/ CSVs go
 
-TEXTS_DIR = REAL_TEXTS_DIR      # which texts to run (folders: config/paths.py)
-OUT_DIR = PROB_RUN_DIR          # where their tokens/ and words/ CSVs go
+#test2
+TEXTS_DIR = REAL2_TEXTS_DIR     # which texts to run (folders: config/paths.py)
+OUT_DIR = PROB_RUN2_DIR         # where their tokens/ and words/ CSVs go
+
+
 VOCAB_SLICE = 16384   # vocabulary rows turned into float32 at once (the whole output layer in float32 is ~2 GB)
 TOKEN_STAT_COLUMNS = ["surprisal", "max_prob", "entropy", "self_certainty", "renyi", "fisher_rao"]  # = lca_core
 WORD_START_MARKERS = ("Ġ", "▁")   # how tokens mark a leading space: Ġ (GPT-2 / Qwen), ▁ (SentencePiece)
@@ -80,16 +86,8 @@ def _completes_word(model, boundary, ids, t, candidate_ids, ctx=128):
 
 
 def _split_sentences(text):
-    """
-    The char position where each sentence of `text` starts (sentence ends found by check_special_symbols).
-    
-    """
-    words = list(re.finditer(r"\S+", text))           # every word with its position in the text
-    starts = [0]
-    for i in range(len(words) - 1):
-        if _check_special_symbols(words[i].group(), words[i + 1].group()):
-            starts.append(words[i + 1].start())        # the next sentence starts at the next word
-    return starts
+    """The char position where each piece of `text` starts: the expressions of split_expressions (0 is always a start)."""
+    return [0] + [start for start, _end, _expression in split_expressions(text)]
 
 
 def _float32_log_probs(model, hidden):
@@ -113,7 +111,7 @@ def _float32_log_probs(model, hidden):
     return torch.log_softmax(torch.cat(slices, dim=-1), dim=-1)
 
 
-def text_probs(model, tokenizer, text, use_adj=False):
+def text_probs(model, tokenizer, text, use_adj=False, guesses_per_word=K, whole_words=True):
     """Two DataFrames, (tokens, words), like lca_core's meter.last_tokens and meter.run():
 
     tokens: one row per token of `text`: token_idx, sentence, token, char_start, char_end, the uncertainty
@@ -124,7 +122,10 @@ def text_probs(model, tokenizer, text, use_adj=False):
             TOKEN_STAT_COLUMNS. All of these are taken at the word's FIRST token, the moment the model guesses
             which word comes next (as in lca_core): actual_word_prob is P(first token), not of the whole word.
 
-    The text goes through the model one sentence at a time (split_sentences). The model keeps what it read so
+    guesses_per_word: how many of the model's guesses are kept at each content word.
+    whole_words: keep only guesses that are complete words (one small extra model run per word).
+
+    The text goes through the model one piece at a time (split_expressions; the `sentence` column is the piece's number). The model keeps what it read so
     far (its key/value cache), so every token still sees the whole text before it, as in one pass over the
     text; only the probability tables, the big part, are made one sentence at a time."""
     # 1. text -> token ids (+ where each token sits in the text), for the whole text at once
@@ -205,7 +206,8 @@ def text_probs(model, tokenizer, text, use_adj=False):
         for t in range(scored_first, end):
             for word_idx, char_start, word, pos in words_at_token.get(t, []):
                 k = t - scored_first
-                lca_columns = _word_stats(model, ids, t, log_probs[k], pos, vocab_word, boundary)
+                lca_columns = _word_stats(model, ids, t, log_probs[k], pos, vocab_word, boundary,
+                                          k=guesses_per_word, whole_words=whole_words)
                 if lca_columns is None:
                     continue                                                 # fewer than 2 candidates
                 row = {"word_idx": word_idx, "sentence": s, "char": char_start, "word": word, "pos": pos}
@@ -249,7 +251,8 @@ def _token_stats(log_probs, true_ids):
     
     return stats
 
-def _word_stats(model, ids, t, log_probs_row, pos, vocab_word, boundary, k=K, top_n=TOP_N, max_senses=MAX_SENSES):
+def _word_stats(model, ids, t, log_probs_row, pos, vocab_word, boundary, k=K, top_n=TOP_N, max_senses=MAX_SENSES,
+                whole_words=True):
     """The LCA columns of the words table for the content word that starts at token t (same as
     LCAMeter._candidates + the LCA part of LCAMeter.run), or None if fewer than 2 candidates are left.
 
@@ -274,7 +277,7 @@ def _word_stats(model, ids, t, log_probs_row, pos, vocab_word, boundary, k=K, to
             break
 
     # 2. keep only guesses that are whole words (not the first piece of a longer word)
-    if pool:
+    if whole_words and pool:
         is_whole_word = _completes_word(model, boundary, ids, t, [token_id for token_id, _lemma, _prob in pool])
         pool = [candidate for candidate, keep in zip(pool, is_whole_word) if keep]
 
@@ -299,28 +302,7 @@ ABBREVIATIONS = {"mr", "mrs", "ms", "dr", "prof", "rev", "st", "jr", "sr", "mt",
                  "vs", "fig", "no", "c", "ca", "approx"}
 
 
-def _check_special_symbols(target_symbols: str, next_word: str = "") -> bool:
-    """Does the word `target_symbols` end a sentence? (`next_word` is the word after it.)"""
-    cleaned_word = target_symbols.rstrip('"\')]}')
-    if not cleaned_word:
-        return False
 
-    last_symbol = cleaned_word[-1]
-    if last_symbol in ("!", "?"):
-        return True
-
-    if last_symbol == ".":
-        stem = cleaned_word[:-1]
-        if stem.lower() in ABBREVIATIONS:                       # "Mr." / "Dr." / "c." never end a sentence
-            return False
-        if re.fullmatch(r"(?:[A-Za-z]\.){2,}", cleaned_word):   # "U.S." / "e.g."
-            return False
-        if len(stem) <= 2 and stem.isalpha() and stem[0].isupper():
-            if next_word and next_word[0].isupper():            # an initial: "J. Smith"
-                return False
-        return True
-
-    return False
 
 # for running this file directly (all texts in TEXTS_DIR -> one CSV each in OUT_DIR):
 if __name__ == "__main__":          # only when run with: python -m src.run_prob
@@ -329,7 +311,7 @@ if __name__ == "__main__":          # only when run with: python -m src.run_prob
     PROGRESS_PATH = OUT_DIR / "progress_texts_done.csv"  # one row per finished text: size + seconds
     TOKENS_OUT.mkdir(parents=True, exist_ok=True)
     WORDS_OUT.mkdir(parents=True, exist_ok=True)
-
+    
     if PROGRESS_PATH.exists():
         progress_rows = pd.read_csv(PROGRESS_PATH).to_dict("records")
     else:

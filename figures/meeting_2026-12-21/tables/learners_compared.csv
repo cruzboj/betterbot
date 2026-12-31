@@ -1,0 +1,7 @@
+learner,Spearman,AUC any,AUC 2+,exact 0-3,kappa
+Ridge regression,0.13,0.595,0.683,0.723,0.098
+boosting regression (Poisson),0.109,0.58,0.637,0.719,0.061
+logistic 4 classes,0.095,0.569,0.638,0.704,0.041
+binomial logistic,0.133,0.597,0.692,0.724,0.099
+binomial boosting,0.101,0.574,0.637,0.72,0.055
+always 0,,,,0.826,0.0
