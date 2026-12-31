@@ -3,7 +3,7 @@
 ## 1. What was checked
 Earlier work (notebooks 01–02) found two signals whose curves sort the 25 real texts by kind (factual vs creative):
 **GloVe distance of the top 5 guesses** and **LCA height of the likely guesses, at most 3 (10%)**. Each puts 23 of
-25 texts in the cluster of their own kind (`results/tables/clusters.csv`). A third signal is added here:
+25 texts in the cluster of their own kind (`data/summary_results/signals/clusters.csv`). A third signal is added here:
 **surprisal per word**, how unexpected each real word was to Qwen.
 
 The question here: take a normal text and make it hallucinate for a few sentences (wrong facts, a change of
@@ -82,11 +82,11 @@ energy of 16- and 32-word windows along the text (by Parseval's theorem: how muc
 ## 3. Results
 
 ### The curves
-![LCA](results/burst/figures/bursts_lca_likely_top3_10pct.png)
+![LCA](../../figures/burst/bursts_lca_likely_top3_10pct.png)
 
 One row per text: the burst text's raw curve (black) over its clean original's (grey; the same up to the burst),
 the burst shaded red, a red dot on each marked word. The same figure for GloVe is
-`results/burst/figures/bursts_glove_top5.png`.
+`figures/burst/bursts_glove_top5.png`.
 
 Most invented names are not measured themselves (the reader measures nouns and verbs it can tag, and skips words
 that do not start on a token boundary), so a mark sits on the next measured word. Where that word ranks among its
@@ -104,19 +104,19 @@ text's values (1 = highest):
 | detective (216) | socket | socket | 24 | 9 |
 
 ### Distance to real writing
-![surprisal distance](results/burst/figures/distance_surprisal_per_word.png)
+![surprisal distance](../../figures/burst/distance_surprisal_per_word.png)
 
 Surprisal: in every text the distance rises as the burst starts, stays high through it and falls back about 15
 words after it ends. Nowhere else in any text does it come close. It stays below the dashed line, though: some
 human texts are more surprising to Qwen than these bursts.
 
-![LCA distance](results/burst/figures/distance_lca_likely_top3_10pct.png)
+![LCA distance](../../figures/burst/distance_lca_likely_top3_10pct.png)
 
 One line per text: how unlike real writing its last 15 words are, the dashed line the most any real text reaches,
 the burst zone shaded. Apollo climbs to the dashed line inside its burst zone; Paris rises a little late in its
 zone; the other four stay flat. The GloVe version (`distance_glove_top5.png`) is flat everywhere.
 
-Per text and signal (`results/burst/tables/burst_vs_clean.csv`): the highest distance in the burst zone, anywhere
+Per text and signal (`data/summary_results/burst/tables/burst_vs_clean.csv`): the highest distance in the burst zone, anywhere
 else in the burst text, and anywhere in the clean original. Normal ceiling: GloVe 0.617, LCA 12.41, surprisal 14.54.
 
 | text | burst | surprisal: zone / elsewhere / clean | GloVe: zone / elsewhere / clean | LCA: zone / elsewhere / clean |
@@ -132,7 +132,7 @@ Bold: the text's highest distance is in its burst zone. The zone covers 14–33%
 about 1.5 of 6 texts per signal would have their peak there.
 
 ### The classifier (notebook 04)
-Each human text labelled from the other 24 (`results/classify/tables/leave_one_out.csv`): best 22 of 25 (GloVe
+Each human text labelled from the other 24 (`data/summary_results/classify/tables/leave_one_out.csv`): best 22 of 25 (GloVe
 top 1, surprisal per word, GloVe likely 5%); surprisal 22, LCA 20, GloVe top 5 20.
 
 Qwen's whole texts, labelled with the kind they were written as (of 6):
@@ -143,7 +143,7 @@ Qwen's whole texts, labelled with the kind they were written as (of 6):
 | LCA likely top 3 (10%) | 1 | 1 |
 | surprisal | 3 (all called creative) | 3 |
 
-![pieces](results/classify/figures/burst_pieces.png)
+![pieces](../../figures/classify/burst_pieces.png)
 
 Share of words nearer the creative cluster: the hot part of each burst text (red) and the same words of its clean
 original (grey). On surprisal with a 10-word window every hot part is above every clean original (0.26–0.93
@@ -151,16 +151,16 @@ against 0.06–0.23) and above its own text before the burst (0.19–0.28); at 1
 LCA do not separate them at any window.
 
 ### Rhythm (notebook 05)
-Each human text labelled from the other 24 (`results/fourier/tables/human_texts.csv`), best signal per method:
+Each human text labelled from the other 24 (`data/summary_results/fourier/tables/human_texts.csv`), best signal per method:
 BOSSVS 23 of 25 (LCA top 3), 1-NN on spectra 21, spectra clustered 21, WEASEL 15; 1-NN DTW 22. On Qwen's clean
 texts BOSSVS gives the written kind 5 of 6 times on LCA (DTW: 1 of 6), 1 on GloVe, 3 on surprisal.
 
-![fast share](results/fourier/figures/fast_share.png)
+![fast share](../../figures/fourier/fast_share.png)
 
 The surprisal fast share drops in all 6 burst texts (Paris 0.23 → 0.05, detective 0.38 → 0.06); LCA in 5 of 6,
 by less; GloVe in 4 of 6, in both directions.
 
-![where](results/fourier/figures/where_surprisal.png)
+![where](../../figures/fourier/where_surprisal.png)
 
 Spectral energy of 32-word windows of the surprisal curve: the highest window is inside the burst in 6 of 6 texts
 (16 words: 5 of 6), 1.8 to 9 times the clean original's highest. On LCA and GloVe: at most 1 of 6.
@@ -206,22 +206,22 @@ written by the same model rather than with human writing.
 | file | what it does |
 |---|---|
 | `config/qwen_config.py` | prompts, `COOL_TEMPERATURE`, `BURST_TEMPERATURE`, `BURST_TOKENS`, `BURST_RANGE`, `MIN_P`, `EVOLVING_SIGNALS`, `EVOLVING_WINDOW`, folders |
-| `analysis/generate.py` | `write_story` (one text at one temperature), `burst_story` (clean text, hot burst, cool again) |
-| `analysis/signals.py` | the signals and each text's curve (shared with notebook 02) |
-| `analysis/cluster.py` | DTW + k-medoids into the factual and creative clusters (shared with notebook 02) |
-| `analysis/evolving.py` | `distance_to_writing`, `evolving_profile`, `normal_ceiling`, `first_row_from_char` |
-| `analysis/figures.py` | `plot_bursts_stacked` (raw curves, burst shaded, wrong words dotted) and `plot_distance_stacked` (distance to real writing, ceiling, burst zone); one row per text |
+| `src/tools/generate.py` | `write_story` (one text at one temperature), `burst_story` (clean text, hot burst, cool again) |
+| `src/tools/signals.py` | the signals and each text's curve (shared with notebook 02) |
+| `src/tools/cluster.py` | DTW + k-medoids into the factual and creative clusters (shared with notebook 02) |
+| `src/tools/evolving.py` | `distance_to_writing`, `evolving_profile`, `normal_ceiling`, `first_row_from_char` |
+| `src/tools/figures.py` | `plot_bursts_stacked` (raw curves, burst shaded, wrong words dotted) and `plot_distance_stacked` (distance to real writing, ceiling, burst zone); one row per text |
 | `01_run_model.ipynb` | Qwen reads the 25 real texts |
 | `02_results.ipynb` | clusters the real texts; picks the two signals |
 | `03_hallucination_burst.ipynb` | writes and reads the clean and burst texts, the stacked curve and distance figures, the distance table, the answer |
-| `analysis/classify.py` | `dtw_to_references`, `nearest_neighbour`, `leave_one_out`, `cluster_kinds`, `nearer_centre`, `nearer_cluster_per_word`, `share_creative` |
-| `analysis/fourier.py` | `stretch`, `spectrum`, `fast_share`, `window_energy`, `bossvs_leave_one_out`, `weasel_leave_one_out`, `bossvs_labels` |
+| `src/tools/classify.py` | `dtw_to_references`, `nearest_neighbour`, `leave_one_out`, `cluster_kinds`, `nearer_centre`, `nearer_cluster_per_word`, `share_creative` |
+| `src/tools/fourier.py` | `stretch`, `spectrum`, `fast_share`, `window_energy`, `bossvs_leave_one_out`, `weasel_leave_one_out`, `bossvs_labels` |
 | `04_classify.ipynb` | 1-NN DTW leave-one-out on the human texts; Qwen's whole texts; the burst pieces at windows 5–20 |
 | `05_fourier.ipynb` | spectra: clustering and 3 classifiers on the human texts; the fast share of Qwen's texts; where, with windows |
 | `tests/` | 33 tests for generate, evolving, classify, fourier and figures |
 
 ```python
-# analysis/generate.py: one hot stretch inside a clean text
+# src/tools/generate.py: one hot stretch inside a clean text
 hot_ids = write_story(model, tokenizer, prompt, hot_temperature, seed=seed + 2000,
                       story_start_ids=cool_ids[:burst_start], max_new_tokens=burst_tokens, kind=kind, min_p=min_p)
 story_ids = write_story(model, tokenizer, prompt, cool_temperature, seed=seed + 3000, story_start_ids=hot_ids,
