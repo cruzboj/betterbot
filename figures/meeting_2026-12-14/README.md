@@ -98,7 +98,7 @@ Right labels:
 - `tables/what_the_score_leans_on.csv` (graph 3), `writers_by_score_group.csv` (graph 6), `writers_by_author.csv` (graph 7).
 - `extra/`: two harder graphs on the writers, for questions: which of two stories (`tables/agreement_with_writers.csv`) and how each
   story's place changes (`tables/our_scores_vs_writers.csv`).
-- Graphs 1-4: `note_books/07_creativity_score.ipynb` (sections 4, 5 and 6). It reads the old scores of the new texts, made by
+- Graphs 1-4: `notebooks/exploration/07_creativity_score.ipynb` (sections 4, 5 and 6). It reads the old scores of the new texts, made by
   `scripts/old_scores_new_texts.py`. `scripts/old_vs_new.py` counts the right labels.
 - Graphs 5-7: `scripts/writers.py`. Excel file: `scripts/dataset_with_our_scores.py`.
 - The notebook was trimmed on 2026-12-14. The side checks (hallucinations, fairy tales, story by story, the `extra/` graphs) are in its

@@ -14,7 +14,7 @@ description: Use when creating, moving, renaming or reviewing files or folders i
 | `notebooks/` | `.ipynb` only: `qwen7b/`, `lca/`, `exploration/` | `.py`, CSVs, images |
 | `tests/` | `test_<tool>.py`, `conftest.py` | Source code |
 | `config/` | Paths, settings, shared constants | Logic |
-| `data/` | Input `.txt`, `.csv`, saved classifier `.json` | Code, images, model weights |
+| `data/` | Input `.txt`, `.csv`, human ratings `.xlsx`, saved classifier `.json` | Code, images, model weights |
 | `figures/<subject>/` | `.png`, `.html`, a `README.md` explaining them | CSVs |
 | `docs/` | `adr/`, `research/`, `meetings/`, `srs/`, `sdd/` | Code, data |
 | `archive/` | Finished experiments; any file type | Anything active code imports |
@@ -24,8 +24,11 @@ text), `csv_results/` (curves and spectra per text), `summary_results/<subject>/
 
 Root: project files only (README, CLAUDE.md, GLOSSARY, pyproject, lock, requirements, Docker, dotfiles).
 
-Temporary exceptions, until the team decides on them: `note_books/LCA-Yoav/` and the root `lca_core.py` that
-forwards to `src/lca_core.py` for it. Add nothing to either.
+Existing exception: the meeting folders already in `figures/` (`meeting_*`, `week_2026-12-12`, `expression_scores`) keep
+their own tables and scripts. New tables go to `data/summary_results/<subject>/`.
+
+Copyrighted Harry Potter texts stay local only: `.gitignore` lists them. Never commit them, and check they are still on
+disk after a merge or branch switch.
 
 ## Rules
 1. Define every shared path in `config/paths.py` and every setting in `config/qwen_config.py`. Notebooks pass them

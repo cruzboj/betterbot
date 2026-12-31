@@ -6,7 +6,7 @@ the first argument and an output folder as the second).
 ## Harry Potter: 5 excerpts per book (kept for later)
 
 - **What:** 5 excerpts of about 700 words from each book, starting 10%, 30%, 50%, 70% and 90% of the way through
-  (`note_books/LCA-Yoav/extract_hp.py --parts`). Each was cleaned (`src/tools/text_cleaning.py`), read by the model,
+  (`archive/LCA-Yoav/extract_hp.py --parts`). Each was cleaned (`src/tools/text_cleaning.py`), read by the model,
   and scored by the 3 saved classifiers.
 - **Where:** texts in `data/text_inputs/hp_parts/` (raw) and `hp_parts/clean/`; model results in
   `data/prob_results/run_hp_parts/`. All of these are git-ignored: the text is copyrighted, and the token tables

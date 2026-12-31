@@ -7,7 +7,7 @@ Follow `.claude/skills/betterbot-project-structure/SKILL.md` when creating, movi
 - All code lives in `src/`: reusable functions in `src/tools/`. Anything that runs an experiment is a notebook under
   `notebooks/` (e.g. `notebooks/qwen7b/08_novelty_expressions.ipynb`). No loose scripts elsewhere
   (`figures/` holds outputs only). Code that is no longer part of the current direction of work is deleted; its saved
-  figures and tables may stay as results. (The older `note_books/` and `archive/` folders predate this rule.)
+  figures and tables may stay as results. (`archive/` predates this rule.)
 - Notebooks only run tools and show results.
 - Every tool stands on its own: it does not import another tool or `config/`.
   It takes everything it needs as arguments (tables, arrays, paths, settings) and returns plain results.
@@ -28,9 +28,9 @@ between curves (rows = texts, columns = reference texts).
 ### 1. Read a new text (GPU): its word and token tables
 1. Put the text in `NEW_TEXTS_DIR / "<name>.txt"`.
 2. `tokenizer, model = src.load_model.load_model(MODEL_NAME, load_in_4bit=LOAD_IN_4BIT)`
-3. `meter = src.lca_core.LCAMeter(model=model, tokenizer=tokenizer)`
-4. `words = meter.run(text, k=GUESSES_PER_WORD, complete_words=WHOLE_WORD_GUESSES)` → the word table;
-   `meter.last_tokens` → the token table. Save them as `NEW_WORDS_DIR / "<name>.csv"` and `NEW_TOKENS_DIR / "<name>.csv"`.
+3. `tokens, words = src.run_prob.text_probs(model, tokenizer, text, guesses_per_word=GUESSES_PER_WORD, whole_words=WHOLE_WORD_GUESSES)`
+   → the token table and the word table (in that order).
+4. Save `words` as `NEW_WORDS_DIR / "<name>.csv"` and `tokens` as `NEW_TOKENS_DIR / "<name>.csv"`.
    Read every text with these same settings, or its curves can't be compared with the references.
 
 ### 2. Measurements: the curves of a text

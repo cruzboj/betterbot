@@ -257,7 +257,7 @@ Per-story table: `tables/dataset_joint_spikes.csv`.
 - Each measured word gets its percentile inside its own story, per signal.
 - An expression's value for a signal is its highest word.
 - Novel means at least half the raters said novel: 102 of the 2,719 expressions that have a measured word (3.8%).
-- Code: `src/note_books/Qwen7B/08_novelty_expressions.ipynb`, section 2. Every expression and its values: `tables/novel_expressions_found.csv`.
+- Code: `notebooks/qwen7b/08_novelty_expressions.ipynb`, section 2. Every expression and its values: `tables/novel_expressions_found.csv`.
 
 **Results**
 
@@ -343,7 +343,7 @@ AUC 0.5 is chance. "Avg precision" is chance at 0.038. "Top-2" is the share of n
 - Split by story pair (a human story and its model continuation): 35 pairs to learn, 15 pairs locked away
   (`tables/test_pairs.csv`, 30 stories, 1,617 expressions).
 
-**Code**: everything runs from `src/note_books/Qwen7B/08_novelty_expressions.ipynb` (LCA run, signal detectors, learner
+**Code**: everything runs from `notebooks/qwen7b/08_novelty_expressions.ipynb` (LCA run, signal detectors, learner
 comparison, vectors, model, the two AUC graphs). The scripts that made the whole-story scores, joint spikes, raw
 curves, marked stories and expression medoids were dropped (not the current direction); their saved figures and
 tables stay here as results.
@@ -422,7 +422,7 @@ Confusion (rows = writers 0-3, columns = predicted 0-3):
 
 ## Graphs for the meeting, and two checks (2026-12-20)
 
-Notebook `src/note_books/Qwen7B/08_novelty_expressions.ipynb`, section 6 (redraws from the saved CSVs only).
+Notebook `notebooks/qwen7b/08_novelty_expressions.ipynb`, section 6 (redraws from the saved CSVs only).
 - `07_auc_one_measure.png`, `08_auc_model_inputs.png`: both now use the same target, novel = at least one writer said novel.
   On that target our GloVe signal and the paper's perplexity tie at 0.60 (n-gram rarity 0.57, creativity index 0.54).
   Our lead (0.66 against 0.61) holds only for "half the writers or more". Both targets: `tables/auc_one_measure.csv`.

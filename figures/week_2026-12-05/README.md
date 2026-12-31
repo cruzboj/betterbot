@@ -8,7 +8,7 @@ The earlier notebooks 07-13 and the week notebook (with the checks not presented
 
 | step | what happens | code |
 |---|---|---|
-| 1. Qwen reads a text | one row per measured noun/verb (its top guesses and their probabilities) and one per token | `src/lca_core.py` `LCAMeter.run` |
+| 1. Qwen reads a text | one row per measured noun/verb (its top guesses and their probabilities) and one per token | `src/run_prob.py` `text_probs` (saved tables: `LCAMeter.run`, now `archive/lca_core.py`) |
 | 2. Signals | guess-meaning columns (GloVe, LCA, embeddings) added to each word table | `src/tools/signals.py` `load_tables` |
 | 3. Curves | one signal's values over a text, in reading order | `src/tools/signals.py` `curves_of` |
 | 4. DTW distances | each text's curve against each human text's curve, saved once | `src/tools/dtw.py` `saved_dtw_table` (notebook: setup cell) |

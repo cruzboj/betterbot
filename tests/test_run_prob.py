@@ -19,7 +19,8 @@ def tiny():
     raw.pre_tokenizer = pre_tokenizers.ByteLevel(add_prefix_space=False)
     raw.decoder = decoders.ByteLevel()
     raw.train_from_iterator([TEXT, " " + nouns] * 20,
-                            trainers.BpeTrainer(vocab_size=600, special_tokens=["<end>"], show_progress=False))
+                            trainers.BpeTrainer(vocab_size=600, special_tokens=["<end>"], show_progress=False,
+                                                initial_alphabet=pre_tokenizers.ByteLevel.alphabet()))
     tokenizer = PreTrainedTokenizerFast(tokenizer_object=raw, eos_token="<end>")
     torch.manual_seed(0)
     config = Qwen2Config(vocab_size=len(tokenizer), hidden_size=32, intermediate_size=64, num_hidden_layers=1,
@@ -27,29 +28,22 @@ def tiny():
     return Qwen2ForCausalLM(config).eval(), tokenizer
 
 
-def measure(tiny, monkeypatch, **settings):
-    monkeypatch.setattr(run_prob, "TOP_N", 100)
-    monkeypatch.setattr(run_prob._word_stats, "__defaults__",
-                        tuple(100 if value == 300 else value for value in run_prob._word_stats.__defaults__))
-    return run_prob.text_probs(*tiny, TEXT, **settings)
-
-
-def test_one_row_per_token_and_only_the_first_has_no_values(tiny, monkeypatch):
-    tokens, _words = measure(tiny, monkeypatch, whole_words=False)
+def test_one_row_per_token_and_only_the_first_has_no_values(tiny):
+    tokens, _words = run_prob.text_probs(*tiny, TEXT, whole_words=False)
     assert "".join(tokens["token"]) == TEXT
     assert tokens["surprisal"].isna().tolist() == [True] + [False] * (len(tokens) - 1)
 
 
-def test_guesses_per_word_limits_the_candidates(tiny, monkeypatch):
+def test_guesses_per_word_limits_the_candidates(tiny):
     for guesses in (3, 5):
-        _tokens, words = measure(tiny, monkeypatch, guesses_per_word=guesses, whole_words=False)
+        _tokens, words = run_prob.text_probs(*tiny, TEXT, guesses_per_word=guesses, whole_words=False)
         assert words["candidates"].str.split().str.len().max() == guesses
 
 
 def test_whole_words_drops_guesses_that_are_not_complete_words(tiny, monkeypatch):
     monkeypatch.setattr(run_prob, "_completes_word", lambda model, boundary, ids, t, candidates: [False] * len(candidates))
-    assert len(measure(tiny, monkeypatch, whole_words=True)[1]) == 0
-    assert len(measure(tiny, monkeypatch, whole_words=False)[1]) > 0
+    assert len(run_prob.text_probs(*tiny, TEXT, whole_words=True)[1]) == 0
+    assert len(run_prob.text_probs(*tiny, TEXT, whole_words=False)[1]) > 0
 
 
 @pytest.mark.skipif(not torch.cuda.is_available() or torch.cuda.get_device_properties(0).total_memory < 7.5 * 2**30,

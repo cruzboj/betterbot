@@ -1,18 +1,18 @@
-"""Shared LCA toolkit for the betterbot notebooks (src/lca_core.py).
+"""Shared LCA toolkit for the betterbot notebooks (lives at the repo root).
 
 # ---- copy this into the first cell of any notebook / script in the repo -------------
 # import sys
 # from pathlib import Path
 #
-# # walk up from the current folder until we find the repo root (the folder holding config/qwen_config.py)
+# # walk up from the current folder until we find the repo root (the folder holding lca_core.py)
 # ROOT = Path.cwd()
-# while not (ROOT / "config/qwen_config.py").exists():
+# while not (ROOT / "lca_core.py").exists():
 #     if ROOT == ROOT.parent:
-#         raise FileNotFoundError("repo root not found in this folder or any parent folder")
+#         raise FileNotFoundError("lca_core.py not found in this folder or any parent folder")
 #     ROOT = ROOT.parent
-# sys.path.insert(0, str(ROOT))          # makes src importable from any sub-folder
+# sys.path.insert(0, str(ROOT))          # makes lca_core importable from any sub-folder
 #
-# from src.lca_core import (
+# from lca_core import (
 #     # WordNet LCA
 #     lca, lca_height, name_of, weighted_pair_height, sanity_check,
 #     # pairwise helpers + tree drawing
@@ -31,7 +31,7 @@
 #     load_glove, glove_distance, glove_spread, glove_log_rank, add_glove_spread,
 # )
 # -------------------------------------------------------------------------------------
-# (From the repo root itself, plain `from src.lca_core import ...` is enough.)
+# (From the repo root itself, plain `from lca_core import ...` is enough.)
 
 Sections
     1. WordNet LCA          lca, lca_height, weighted_pair_height, sanity_check
@@ -47,7 +47,7 @@ Sections
                             add_glove_spread
 
 Heavy libraries (torch, transformers, safetensors, networkx, pypdf) are imported only inside the
-functions that need them, so `import src.lca_core` is fast and works without a GPU.
+functions that need them, so `import lca_core` is fast and works without a GPU.
 """
 from __future__ import annotations
 

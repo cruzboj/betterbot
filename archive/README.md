@@ -4,6 +4,9 @@ These notebooks and figures came before the current pipeline. They are kept for 
 outputs, and they no longer run: their paths and the `timeseries_tools.py` module were replaced by `config.py` and
 `analysis/`.
 
+`lca_core.py` is the first toolkit (`LCAMeter` and helpers): replaced by `src/run_prob.py`, `src/tools/wordnet.py` and
+`src/tools/embeddings.py`. `LCA-Yoav/` is the first LCA and SVM experiment, which still imports it from here.
+
 | file | what it explored | where it went |
 |---|---|---|
 | `02_timeseries_clustering.ipynb` | first clustering of the curves with 5 signals | `02_results.ipynb` |

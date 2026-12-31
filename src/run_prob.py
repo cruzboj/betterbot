@@ -1,4 +1,4 @@
-"""Per-token and per-word values of a text under Qwen (the two tables lca_core makes): the tokens table has the
+"""Per-token and per-word values of a text under Qwen (the two tables that archive/lca_core.py used to make): the tokens table has the
 model's uncertainty at every token, the words table the LCA of the model's guesses at every content word.
 
 Run it (all texts in data/text_inputs/real/ -> data/prob_results/run_prob/tokens/ and .../words/):
